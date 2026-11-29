@@ -98,9 +98,12 @@ Integrantes
 | 0.14 | 20/09/2026 | - | Desarrollo de Style Guidelines, Information Architecture y sistemas de navegación y búsqueda |
 | 0.15 | 24/09/2026 | Rodrigo Alaya Cabrera | Diseño de wireframes, mockups y user flows para Landing Page, Web App, Mobile App e IoT |
 | 0.16 | 2/10/2026 | - | Desarrollo de prototipos de aplicaciones e integración del diseño UI/UX de la solución |
+| 0.17 — TB2 | 12/11/2026 | Equipo NaturaTech: Rodrigo Alaya Cabrera; Carlos Andrés Coca Lavado; Jocelyn Damaly Almerco Rojas; Ivan Jeanpierre La Madrid Lozano; Diego Sebastian Zuñiga Murillo. Atribución individual de revisión por confirmar | Actualización documental para semana 12: UX, flujos y prototipos; capítulo VII, SCM, Sprint 1, protocolo y fichas guía de validación, pauta de videos, Student Outcome, conclusiones, bibliografía y anexos. Distingue evidencia real de pendientes de entrega |
 <div style="break-after: page;"></div>
 
 ## Project Report Collaboration Insights
+
+**TB2 — semanas 8 a 12.** El corte de revisión del 12/11/2026 conserva el trabajo previo y agrega trazabilidad con la implementación actual. El historial del informe contiene ramas `main`, `develop` y `feature/*`, además del merge `a60165a` del 12/11. Esto acredita integración mediante Git, pero no una adopción completa de GitFlow ni Conventional Commits en todos los repositorios: también existen mensajes de carga manual y merges. La política para nuevos cambios se describe en 7.1.2 y los commits reales en 7.2.1.3. Las imágenes siguientes corresponden al hito previo; queda pendiente agregar un corte de analíticos de semanas 8–12 para no presentar estadísticas anteriores como evidencia nueva.
 
 Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-report.git
 
@@ -120,9 +123,10 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
 
 # Tabla de Contenidos
 
-- [Capítulo I: Introducción](#capítulo-i-introducción)
+- [Student Outcome](#student-outcome)
+- [Capítulo 1: Introducción](#capítulo-1-introducción)
   - [1.1. Startup Profile](#11-startup-profile)
-    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
+    - [1.1.1. Descripción de la startup](#111-descripción-de-la-startup)
     - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
   - [1.2. Solution Profile](#12-solution-profile)
     - [1.2.1. Antecedentes y problemática](#121-antecedentes-y-problemática)
@@ -132,7 +136,6 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
       - [1.2.2.3. Lean UX Hypothesis Statements](#1223-lean-ux-hypothesis-statements)
       - [1.2.2.4. Lean UX Canvas](#1224-lean-ux-canvas)
   - [1.3. Segmentos objetivo](#13-segmentos-objetivo)
-
 - [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
   - [2.1. Competidores](#21-competidores)
     - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
@@ -141,18 +144,18 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
     - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-  - [2.3. Needfinding](#23-needfinding)
+  - [2.3. Competidores](#23-competidores)
     - [2.3.1. User Personas](#231-user-personas)
+      - [User Persona: Interesados en comenzar a cuidar plantas](#user-persona-interesados-en-comenzar-a-cuidar-plantas)
+      - [User Persona: Personas con experiencia en el cuidado de plantas](#user-persona-personas-con-experiencia-en-el-cuidado-de-plantas)
     - [2.3.2. User Task Matrix](#232-user-task-matrix)
     - [2.3.3. Empathy Mapping](#233-empathy-mapping)
     - [2.3.4. As-is Scenario Mapping](#234-as-is-scenario-mapping)
-  - [2.4. Ubiquitous Language](#24-ubiquitous-language)
+  - [2.5. Ubiquitous Language](#25-ubiquitous-language)
 - [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
-  - [3.1. To-Be Scenario Mapping](#31-to-be-scenario-mapping)
-  - [3.2. User Stories](#32-user-stories)
-  - [3.3. Impact Mapping](#33-impact-mapping)
-  - [3.4. Product Backlog](#34-product-backlog)
-
+  - [3.1. User Stories](#31-user-stories)
+  - [3.2. Impact Mapping](#32-impact-mapping)
+  - [3.3. Product Backlog](#33-product-backlog)
 - [Capítulo IV: Strategic-Level Software Design](#capítulo-iv-strategic-level-software-design)
   - [4.1. Strategic-Level Attribute-Driven Design](#41-strategic-level-attribute-driven-design)
     - [4.1.1. Design Purpose](#411-design-purpose)
@@ -174,9 +177,8 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [4.3.2. Software Architecture Context Level Diagrams](#432-software-architecture-context-level-diagrams)
     - [4.3.3. Software Architecture Container Level Diagrams](#433-software-architecture-container-level-diagrams)
     - [4.3.4. Software Architecture Deployment Diagrams](#434-software-architecture-deployment-diagrams)
-
 - [Capítulo V: Tactical-Level Domain-Driven Design](#capítulo-v-tactical-level-domain-driven-design)
-  - [5.1. Bounded Context: <IAM>](#51-bounded-context-iam)
+  - [5.1. Bounded Context: IAM](#51-bounded-context-iam)
     - [5.1.1. Domain Layer](#511-domain-layer)
     - [5.1.2. Interface Layer](#512-interface-layer)
     - [5.1.3. Application Layer](#513-application-layer)
@@ -230,7 +232,7 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [5.6.6. Bounded Context Software Architecture Code Level Diagrams](#566-bounded-context-software-architecture-code-level-diagrams)
       - [5.6.6.1. Bounded Context Domain Layer Class Diagrams](#5661-bounded-context-domain-layer-class-diagrams)
       - [5.6.6.2. Bounded Context Database Design Diagram](#5662-bounded-context-database-design-diagram)
-  - [5.7. Bounded Context: <PlantGuidance>](#57-bounded-context-plantguidance)
+  - [5.7. Bounded Context: PlantGuidance](#57-bounded-context-plantguidance)
     - [5.7.1. Domain Layer](#571-domain-layer)
     - [5.7.2. Interface Layer](#572-interface-layer)
     - [5.7.3. Application Layer](#573-application-layer)
@@ -239,7 +241,6 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [5.7.6. Bounded Context Software Architecture Code Level Diagrams](#576-bounded-context-software-architecture-code-level-diagrams)
       - [5.7.6.1. Bounded Context Domain Layer Class Diagrams](#5761-bounded-context-domain-layer-class-diagrams)
       - [5.7.6.2. Bounded Context Database Design Diagram](#5762-bounded-context-database-design-diagram)
-
   - [5.8. Bounded Context: EcoRewards y Web3](#58-bounded-context-ecorewards-y-web3)
     - [5.8.1. Domain Layer](#581-domain-layer)
     - [5.8.2. Interface Layer](#582-interface-layer)
@@ -262,21 +263,22 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [6.2.5. Navigation Systems](#625-navigation-systems)
   - [6.3. Landing Page UI Design](#63-landing-page-ui-design)
     - [6.3.1. Landing Page Wireframe](#631-landing-page-wireframe)
-    - [6.3.2. Landing Page Mock-up](#532-landing-page-mock-up)
+    - [6.3.2. Landing Page Mock-up](#632-landing-page-mock-up)
   - [6.4. Applications UX/UI Design](#64-applications-uxui-design)
-    - [6.4.1. Web Applications Wireframes](#641-web-applications-wireframes)
-    - [6.4.2. Mobile Applications Wireframes](#642-mobile-applications-wireframes)
-    - [6.4.3. Web Applications Wireflow Diagrams](#web-applications-wireflow-diagrams)
-    - [6.4.4. Mobile Applications Wireflow Diagrams](#mobile-applications-wireflow-diagrams)
-    - [6.4.5. Applications Mock-ups](#542-applications-mock-ups)
-    - [6.4.6. Applications User Flow Diagrams](#643-applications-user-flow-diagrams)
+    - [6.4.1. Applications Wireframes](#641-applications-wireframes)
+      - [6.4.1.1. Web Applications Wireframes](#6411-web-applications-wireframes)
+      - [6.4.1.2. Mobile Applications Wireframes](#6412-mobile-applications-wireframes)
+    - [6.4.2. Applications Wireflow Diagrams](#642-applications-wireflow-diagrams)
+      - [6.4.2.1. Web Applications Wireflow Diagrams](#6421-web-applications-wireflow-diagrams)
+      - [6.4.2.2. Mobile Applications Wireflow Diagrams](#6422-mobile-applications-wireflow-diagrams)
+    - [6.4.3. Applications Mock-ups](#643-applications-mock-ups)
+    - [6.4.4. Applications User Flow Diagrams](#644-applications-user-flow-diagrams)
   - [6.5. Applications Prototyping](#65-applications-prototyping)
   - [6.6. IoT Device Design](#66-iot-device-design)
     - [6.6.1. Criterios de Diseño Físico e Introducción](#661-criterios-de-diseño-físico-e-introducción)
     - [6.6.2. Relación con la Arquitectura de Información y Guía de Estilos](#662-relación-con-la-arquitectura-de-información-y-guía-de-estilos)
     - [6.6.3. Diseño de Circuito (Hardware Architecture)](#663-diseño-de-circuito-hardware-architecture)
     - [6.6.4. Flujos de Interacción del Prototipo](#664-flujos-de-interacción-del-prototipo)
-
 - [Capítulo VII: Product Implementation, Validation & Deployment](#capítulo-vii-product-implementation-validation--deployment)
   - [7.1. Software Configuration Management](#71-software-configuration-management)
     - [7.1.1. Software Development Environment Configuration](#711-software-development-environment-configuration)
@@ -296,26 +298,49 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
   - [7.3. Validation Interviews](#73-validation-interviews)
     - [7.3.1. Diseño de Entrevistas](#731-diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas](#732-registro-de-entrevistas)
+      - [7.3.2.1. Ficha guía V-N01 — primera planta](#7321-ficha-guía-v-n01--primera-planta)
+      - [7.3.2.2. Ficha guía V-N02 — organización del primer cuidado](#7322-ficha-guía-v-n02--organización-del-primer-cuidado)
+      - [7.3.2.3. Ficha guía V-N03 — orientación y fotografía](#7323-ficha-guía-v-n03--orientación-y-fotografía)
+      - [7.3.2.4. Ficha guía V-E01 — colección e historial](#7324-ficha-guía-v-e01--colección-e-historial)
+      - [7.3.2.5. Ficha guía V-E02 — dispositivo y control](#7325-ficha-guía-v-e02--dispositivo-y-control)
+      - [7.3.2.6. Ficha guía V-E03 — seguimiento y recompensa](#7326-ficha-guía-v-e03--seguimiento-y-recompensa)
     - [7.3.3. Evaluaciones según heurísticas](#733-evaluaciones-según-heurísticas)
   - [7.4. Video About-the-Product](#74-video-about-the-product)
 - [Conclusiones](#conclusiones)
+- [Conclusiones y recomendaciones TB2](#conclusiones-y-recomendaciones-tb2)
+- [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
+- [Anexo A: Evidencia de Videos de Exposiciones — TB2](#anexo-a-evidencia-de-videos-de-exposiciones--tb2)
+- [Anexo B: Trazabilidad y criterio de cierre TB2](#anexo-b-trazabilidad-y-criterio-de-cierre-tb2)
+- [Anexo C: Procedencia de evidencia técnica](#anexo-c-procedencia-de-evidencia-técnica)
+
 <div style="break-after: page;"></div>
-
-
-
-
-
 
 ## Student Outcome
 
 El curso contribuye al cumplimiento del Student Outcome ABET:
 
-**ABET – EAC - Student Outcome 5**
+**ABET – EAC-Student Outcome 3**
 
-Criterio: : Capacidad de comunicarse efectivamente con un rango de audiencias.
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 5.
+**Criterio:** *Capacidad de comunicarse efectivamente con un rango de audiencias*. En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC-Student Outcome 3.
+
+**Complemento TB2.** Se mantienen las declaraciones de hitos anteriores en el cuadro histórico. El siguiente cuadro agrega el estado verificable para cada integrante; las actividades orales no se dan por realizadas antes de disponer de la grabación.
+
+| Criterio específico | Acciones realizadas / evidencia TB2 | Conclusiones |
+|---|---|---|
+| Comunicación oral — Rodrigo Alaya Cabrera | Exposición TB2 por registrar; guion de arquitectura, integración y resultados preparado en este documento. Añadir enlace y timing de su intervención real | El logro oral TB2 queda pendiente de evidencia; el guion no equivale a una exposición |
+| Comunicación oral — Carlos Andrés Coca Lavado | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar claridad y adaptación del lenguaje en la grabación |
+| Comunicación oral — Jocelyn Damaly Almerco Rojas | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar claridad y sustento de decisiones en la grabación |
+| Comunicación oral — Ivan Jeanpierre La Madrid Lozano | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar comunicación objetiva y respuesta a preguntas |
+| Comunicación oral — Diego Sebastian Zuñiga Murillo | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar comunicación de resultados y limitaciones |
+| Comunicación escrita — Rodrigo Alaya Cabrera | Historial de commits de integración y README de frontend/backend; merge `a60165a` del informe | Existe trazabilidad escrita entre artefactos técnicos y explicación; confirmar revisión final del informe TB2 |
+| Comunicación escrita — Carlos Andrés Coca Lavado | Aportes previos conservados; falta vincular un artefacto o revisión individual TB2 | No atribuir autoría nueva sin evidencia |
+| Comunicación escrita — Jocelyn Damaly Almerco Rojas | Aportes previos conservados; falta vincular un artefacto o revisión individual TB2 | Completar evidencia individual antes de cerrar el resultado |
+| Comunicación escrita — Ivan Jeanpierre La Madrid Lozano | Falta registrar artefacto, commit o revisión individual TB2 | Completar trazabilidad de su comunicación escrita |
+| Comunicación escrita — Diego Sebastian Zuñiga Murillo | Falta registrar artefacto, commit o revisión individual TB2 | Completar trazabilidad de su comunicación escrita |
+
+**Conclusión grupal TB2:** el informe articula necesidades, diseño, implementación y limitaciones para lectores técnicos y no técnicos. Esta mejora documental no acredita por sí sola participación individual ni logro oral de todos los miembros; ambos se cerrarán con las evidencias del Anexo A y las revisiones atribuidas.
 
 
 <div align="center">
@@ -407,7 +432,7 @@ Promovemos la ecología como prioridad, la innovación tecnológica como motor d
 |  Nombres y Apellidos |    Codigo   | Descripción | Foto | 
 |----------------------|-------------|-------------|------|
 | Jocelyn Damaly  Almerco Rojas | u20221G068  | Soy estudiante de Ingeniería de Software, con conocimientos en lenguajes como C++, SQL, HTML, CSS y JavaScript. Durante mi formación académica he fortalecido mis habilidades en análisis lógico, documentación técnica y diseño estructurado de software, además de adquirir conocimientos básicos en frameworks como Angular y Vue.js para el desarrollo frontend. Me interesa seguir desarrollando mis competencias en programación y participar en proyectos que me permitan aplicar buenas prácticas de desarrollo y mejorar la calidad de las soluciones tecnológicas. Me considero una persona responsable y comprometida con el aprendizaje continuo. |  ![Foto primero](Images/members/fotoJocy.png)  |
-| Diego Sebastian Zuñiga Murillo |U202310636  | Soy estudiante de la carrera de Ingeniería de Software, con interés en el diseño de arquitecturas de software, modelado de sistemas y la aplicación de buenas prácticas de desarrollo. A lo largo de mi formación he fortalecido mis habilidades en análisis técnico, gestión de requerimientos y trabajo colaborativo. Me motiva participar en proyectos innovadores que integren tecnologías emergentes para ofrecer soluciones eficientes y de alto impacto, manteniendo un firme compromiso con la calidad y la mejora continua. | ![Foto segundo](Images/members/fotoDiego.png)|
+| Diego Sebastian Zuñiga Murillo |  U202310636  | Soy estudiante de la carrera de Ingeniería de Software, con interés en el diseño de arquitecturas de software, modelado de sistemas y la aplicación de buenas prácticas de desarrollo. A lo largo de mi formación he fortalecido mis habilidades en análisis técnico, gestión de requerimientos y trabajo colaborativo. Me motiva participar en proyectos innovadores que integren tecnologías emergentes para ofrecer soluciones eficientes y de alto impacto, manteniendo un firme compromiso con la calidad y la mejora continua. | ![Foto segundo](Images/members/foto-segundo.png)|
 | Rodrigo Alaya Cabrera |  U202219481  | Soy una persona responsable, comprometida con mis objetivos y con gran disposición para aprender continuamente. Me adapto con facilidad al trabajo en equipo, aportando ideas y soluciones. Valoro mucho la eficiencia, la ética profesional y la mejora constante. Me esfuerzo por entregar siempre resultados de calidad, gestionando mis tareas con orden y enfoque. |  ![Foto Alaya](Images/members/fotoAlaya.JPG)  |
 | Carlos Andrés Coca Lavado  | U202313172  | Mi Nombre es Carlos Andrés Coca, tengo 20 años, actualmente me encuentro cursando el octavo ciclo de la carrera de Ingeniería de Software. Cuento con conocimientos en C++, Python y HTML. y desde muy joven me ha interesado el desarrollo Web. Teniendo en cuenta el gran impacto que presentan a día de hoy las novedosas soluciones presentadas. | ![Foto cuarto](Images/members/foto-cr7.jpg)  |
 <div style="break-after: page;"></div>
@@ -564,7 +589,7 @@ Creemos que la implementación de un sistema de recompensas basado en Web3 y Sma
 
 <div style="page-break-before: always;"></div>
 
-<h2>1.3. Segmentos objetivo</h2>
+## 1.3. Segmentos objetivo
 
 Según Revista Economía (2020), los peruanos realizaron más de cincuenta y un mil búsquedas en línea relacionadas con áreas verdes entre los meses de enero y octubre. De estas consultas, un sesenta y seis por ciento correspondía al mantenimiento y mejora de jardines en el hogar. Además, el sesenta y cuatro por ciento de las personas que realizaron estas búsquedas tenían entre treinta y cuatro y cincuenta años. Esta tendencia nos indica de manera clara que existen segmentos con poder adquisitivo dispuestos a adoptar soluciones tecnológicas para facilitar el cuidado de sus espacios naturales domésticos.
 
@@ -4726,7 +4751,7 @@ La demostración TP1 puede usar un conjunto de datos de prueba que represente la
 
 Las guías de estilo de la solución definen los criterios visuales, comunicacionales e interactivos que orientan el diseño de la experiencia digital de **NaturaTech** y de su producto **PlantSync**. Su finalidad es asegurar consistencia entre la identidad de marca, la interfaz de usuario y las funcionalidades ofrecidas en la landing page, la aplicación web, la aplicación móvil y los componentes vinculados al ecosistema IoT.
 
-<h3>6.1.1. General Style Guidelines</h3>
+### 6.1.1. General Style Guidelines
 
 <h4>Branding</h4>
 
@@ -4765,7 +4790,7 @@ El lenguaje utilizado en la solución será claro, cercano y fácil de comprende
 Este estilo comunicacional busca acompañar al usuario durante toda su experiencia, reforzando hábitos positivos de cuidado y promoviendo una interacción intuitiva con mensajes consistentes, comprensibles y alineados con el contexto vegetal de la plataforma.
 
 
-<h3>6.1.2. Web, Mobile and IoT Style Guidelines</h3>
+### 6.1.2. Web, Mobile and IoT Style Guidelines
 
 La solución ha sido diseñada bajo un enfoque visual minimalista, ordenado y adaptable, con el objetivo de facilitar la interacción del usuario en diferentes contextos de uso. Este enfoque abarca la landing page, la aplicación web, la aplicación móvil y los componentes visuales asociados a la integración con dispositivos IoT, manteniendo coherencia estética y funcional en todo el ecosistema digital.
 
@@ -4820,7 +4845,7 @@ El pie de página contendrá enlaces institucionales, medios de contacto, redes 
 
 La arquitectura de información de la solución establece la manera en que el contenido y las funcionalidades se estructuran, organizan, etiquetan y presentan dentro del ecosistema digital de NaturaTech y PlantSync. Su propósito es garantizar una experiencia fluida, comprensible y consistente en la landing page, la aplicación web, la aplicación móvil y los módulos asociados al monitoreo inteligente.
 
-<h3>6.2.1. Organization Systems</h3>
+### 6.2.1. Organization Systems
 
 La organización del contenido responde a un modelo combinado que integra estructuras jerárquicas, secuenciales y matriciales, permitiendo ordenar adecuadamente la información según la naturaleza de cada vista y según las tareas que el usuario necesita realizar dentro del sistema.
 
@@ -4851,7 +4876,7 @@ La solución emplea distintos esquemas de categorización según el tipo de info
 - **Cronológico**, para historiales de cuidado, tareas registradas, eventos recientes y datos de monitoreo.
 - **Por estado**, para clasificar condiciones normales, alertas, advertencias o situaciones pendientes de atención.
 
-<h3>6.2.2. Labeling Systems</h3>
+### 6.2.2. Labeling Systems
 
 El sistema de etiquetado ha sido definido para ser claro, directo y consistente en todos los puntos de interacción. El objetivo es que el usuario comprenda con rapidez el significado de cada sección, botón, estado o módulo, sin necesidad de interpretaciones complejas ni conocimientos técnicos previos.
 
@@ -4887,7 +4912,7 @@ El sistema de etiquetado ha sido definido para ser claro, directo y consistente 
 
 Las etiquetas se mantendrán uniformes entre web, móvil y componentes vinculados al monitoreo inteligente, lo que permite conservar continuidad semántica y facilitar el aprendizaje del sistema.
 
-<h3>6.2.3. SEO Tags and Meta Tags</h3>
+### 6.2.3. SEO Tags and Meta Tags
 
 Las metaetiquetas permiten describir estructuralmente el contenido de la solución y mejorar su visibilidad en motores de búsqueda. Aunque no son visibles para el usuario final, cumplen un papel importante en la indexación de la landing page y en el posicionamiento digital de la marca NaturaTech y del producto PlantSync.
 
@@ -4982,7 +5007,7 @@ Asimismo, se incorporarán filtros que permitan refinar los resultados según di
 
 Este sistema de búsqueda y filtrado resulta especialmente útil para usuarios con múltiples plantas registradas o con un uso más frecuente del monitoreo y del historial de cuidados, ya que permite identificar patrones, revisar eventos y acceder con rapidez a información relevante.
 
-<h3>6.2.5. Navigation Systems</h3>
+### 6.2.5. Navigation Systems
 
 La navegación de la solución ha sido diseñada con un enfoque intuitivo, flexible y adaptable a diferentes dispositivos. Su objetivo es ofrecer una experiencia ordenada, evitando la saturación visual y facilitando el acceso a contenidos, acciones y módulos relevantes dentro del ecosistema digital.
 
@@ -5018,7 +5043,7 @@ En esta sección se presenta una versión básica de nuestra landing page para n
 
 <a href="https://ibb.co/gb6myw0r"><img src="https://i.ibb.co/xK3XhGn2/wire3.png" alt="wire3" border="0"></a>
 
-### 5.3.2. Landing Page Mock-up
+### 6.3.2. Landing Page Mock-up
 
 A partir de nuestro wireframe, que representa una versión básica de la landing page, se desarrolló la versión final. Esta mantiene los mismos apartados definidos previamente, incorporando además los colores seleccionados y un lenguaje pensado para ser claro y amigable para el usuario.
 
@@ -5034,7 +5059,9 @@ A partir de nuestro wireframe, que representa una versión básica de la landing
 
 ## 6.4. Applications UX/UI Design
 
-#### 6.4.1. Web Applications Wireframes<br><br>
+### 6.4.1. Applications Wireframes
+
+#### 6.4.1.1. Web Applications Wireframes
 
 Los wireframes desarrollados para la aplicación web de BioPafi reflejan una planificación enfocada en el usuario, incorporando principios de diseño como la claridad visual, la jerarquía de la información, la consistencia y la inclusividad. Cada pantalla presenta una estructura ordenada y limpia, con encabezados visibles, elementos organizados según su nivel de importancia y una navegación lateral constante que facilita la orientación.
 
@@ -5112,7 +5139,7 @@ Interfaz destinada al control de actuadores como bomba para riego y las luces, d
 
 <a href="https://ibb.co/zV1FjB6J"><img src="https://i.ibb.co/WvQ0qMVt/actuators-drawio.png" alt="actuators-drawio" border="0"></a>
 
-#### 6.4.2. Mobile Applications Wireframes
+#### 6.4.1.2. Mobile Applications Wireframes
 
 - Login:  
 Pantalla de inicio de sesión que permite al usuario ingresar con correo (usuario) y contraseña; incluye logo, campos para credenciales, botón "Ingresar" y enlace para registrarse.
@@ -5168,7 +5195,9 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 
 
-<h4>Web Applications Wireflow Diagrams</h4>
+### 6.4.2. Applications Wireflow Diagrams
+
+#### 6.4.2.1. Web Applications Wireflow Diagrams
 
 <br><br>
 
@@ -5264,7 +5293,7 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 <br><br>
 
-<h4>Movil Applications Wireflow Diagrams</h4>
+#### 6.4.2.2. Mobile Applications Wireflow Diagrams
 
 <br><br>
 [Enlace del Miro](https://miro.com/app/board/uXjVHVl1p8U=/?share_link_id=982143810898)
@@ -5356,7 +5385,15 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 
 
-### 5.4.2. Applications Mock-ups
+### 6.4.3. Applications Mock-ups
+
+**Criterio de numeración TB2:** se conservan los wireflows en 6.4.2; mock-ups pasa a 6.4.3 y user flows a 6.4.4 para evitar dos secciones 6.4.2. Se mantiene su correspondencia con los apartados exigidos por la rúbrica.
+
+Los mock-ups existentes desarrollan el sistema visual de 6.1: jerarquía tipográfica, tonos botánicos, agrupación de información y acciones reconocibles. La implementación web utiliza **Vue 3 y PrimeVue 4**; el prototipo móvil es un artefacto de diseño y no acredita una app nativa publicada. Los nombres de frameworks alternativos de un enunciado no se incorporan como tecnologías usadas.
+
+La navegación reúne plantas, cuidados, información y perfil; las capacidades emergentes amplían esa organización con salud, asistente y recompensas. La acción principal debe ser visible también sin datos, los formularios conservan entradas ante fallos y las acciones sensibles requieren confirmación. Los estados loading, empty, error y success forman parte del diseño de interacción.
+
+**Criterios de aceptación inclusivos:** comprobar contraste WCAG AA —4,5:1 para texto normal y 3:1 para texto grande—, foco visible, recorrido por teclado, etiquetas de formularios y mensajes que no dependan únicamente del color. Las imágenes de diseño no certifican cumplimiento del DOM implementado. Para internacionalización se requiere cobertura `en_US` / `es_419`, formatos locales de fechas y números y ausencia de mensajes residuales en otro idioma; esa verificación sigue pendiente y no se declara implementada por mostrar dos etiquetas de idioma. Referencia: [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
 
 Los siguientes prototipos visuales se han desarrollado a partir de los wireframes documentados anteriormente, reflejando con precisión las interfaces y funcionalidades que los usuarios experimentarán al interactuar con la plataforma. Ambas versiones (web y móvil) se encuentran consolidadas en un único proyecto de Figma para facilitar la coherencia visual y la gestión unificada del diseño.
 
@@ -5514,7 +5551,16 @@ Pantalla de gestión de la cuenta de usuario donde se pueden modificar datos per
 
 <br><br>
 
-### 6.4.3. Applications User Flow Diagrams
+### 6.4.4. Applications User Flow Diagrams
+
+| User Persona / aplicación | User Goal | Happy Path | Unhappy Paths y recuperación |
+|---|---|---|---|
+| José Avendaño — web | Comenzar el cuidado de su primera planta sin conocimiento previo | Landing → registro → primera planta → tarea → confirmación | Correo inválido: error en campo; lista vacía: CTA; fallo de guardado: conservar datos y revisar lista antes de repetir |
+| José Avendaño — móvil, prototipo | Registrar y consultar una planta durante su rutina | Inicio → agregar planta → detalle → calendario | Sin datos: acceso a creación; permiso de cámara rechazado: alternativa de archivo cuando se implemente; campos incompletos: validación |
+| Mariana Mendoza — web | Organizar su colección y decidir cuidados con información | Login → planta → historial → tarea → estado actualizado | Sesión vencida: reautenticar; dato antiguo: advertir antigüedad; falla de IA: informar y permitir reintento, sin inventar resultados |
+| Mariana Mendoza — móvil, prototipo | Consultar condiciones y controlar cuidados de forma segura | Plantas → detalle → nodo → lectura → propuesta → confirmación | Nodo sin comunicación: no asumir telemetría; orden pendiente: esperar recibo; firma rechazada: permitir cancelar sin perder el resto del recorrido |
+
+Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, perfil y dispositivos. La tabla extiende su lectura con rutas de error para el contrato actual. Las vistas móviles y sus rutas se consideran prototipos hasta contar con implementación y ejecución móvil verificables.
 
 <h4>Web Platform</h4>
 
@@ -5727,6 +5773,13 @@ Pantalla de gestión de la cuenta de usuario donde se pueden modificar datos per
 
 ## 6.5. Applications Prototyping
 
+**Ampliación TB2.** Los enlaces Figma existentes permiten recorrer jerarquía, navegación y transiciones. La retroalimentación prevista incluye validación junto al campo, indicador de envío, confirmación de guardado y retorno consistente desde modales. El foco debe volver al control que abrió el diálogo y los mensajes deben poder percibirse sin depender de animación o color. Estas condiciones se validarán en la interfaz ejecutable; Figma no demuestra semántica accesible ni consumo de API.
+
+<p align="center"><img src="Images/mockups/DashBoard_Plantas.png" alt="Pantalla de diseño web asociada al recorrido de plantas del prototipo" width="650"></p>
+<p align="center"><img src="Images/mockups/mobile_mis_plantas.png" alt="Pantalla de diseño móvil asociada al recorrido de plantas del prototipo" width="300"></p>
+
+**Video de demostración web — Microsoft Stream:** **[PEGAR ENLACE REAL]**; mostrar registro, creación de planta, tarea y recuperación ante error. **Video de demostración móvil — Microsoft Stream:** **[PEGAR ENLACE REAL]**; mostrar listado, detalle, vinculación y perfil. Los enlaces interactivos se conservan a continuación. El video de entrevistas iniciales no se reutiliza como demostración de prototipo.
+
 Esta sección presenta el prototipo de la aplicación web orientada al cuidado de plantas mediante el uso de tecnología IoT, permitiendo al usuario monitorear y gestionar sus dispositivos desde un entorno más amplio y detallado. Las decisiones de interacción se basan en una arquitectura de información estructurada con un menú lateral persistente que facilita el acceso a módulos como plantas, guías, tareas, chatbot y configuración, así como al control IoT básico (el control total se tiene en la aplicación móvil). La navegación sigue un enfoque jerárquico y consistente con los User Flow Diagrams, permitiendo al usuario desplazarse entre vistas como el registro de plantas, visualización de detalles, historial de datos y control de dispositivos IoT. Asimismo, se integran interacciones como formularios, modales de confirmación y paneles de información que optimizan la gestión de acciones. Los flujos principales contemplan la consulta de información, la automatización de cuidados, la exploración de guías y la asistencia mediante el chatbot, garantizando una experiencia fluida, organizada y alineada con las necesidades del usuario en un entorno de escritorio. Todo esto está conectado con la landing page, a través del botón "Call to Action" que se tiene en el landing.
 
 link del prototipo de la aplicación web: [prototipo web](https://www.figma.com/proto/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=185-4&p=f&t=YaSL2qy6CTbiqSX6-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A4&starting-point-node-id=185%3A4&show-proto-sidebar=1)
@@ -5865,964 +5918,290 @@ A nivel físico y sistémico, el dispositivo ejecuta flujos de interacción auto
 
 # Capítulo VII: Product Implementation, Validation & Deployment
 
-## 7.1. Software Configuration Management
+Este capítulo documenta el avance TB2 con corte al **12 de noviembre de 2026**. Se contrastaron el informe, los repositorios locales de Web App y Web Service y el registro técnico de pruebas del 11 de noviembre. Se distingue entre implementación en código, ejecución local y comprobación contra servicios desplegados. Los videos están en preparación y las entrevistas de validación aún no se han realizado; sus guías no constituyen resultados de investigación.
 
-En este apartado se especifican las normas, directrices y procedimientos que se definieron mientras se desarrollaba NaturaTech, el entorno de soluciones de la startup NaturaTech. El objetivo de estas directrices es garantizar la integridad, la trazabilidad y la coherencia del software durante todo su ciclo de vida; desde su etapa inicial de desarrollo, a través de la integración y las pruebas, hasta el despliegue y el mantenimiento en producción.
+## 7.1. Software Configuration Management
 
 ### 7.1.1. Software Development Environment Configuration
 
-**Project Management**
-Herramientas utilizadas para la planificación, asignación de tareas y seguimiento de los Sprints del equipo.
+| Categoría | Producto | Versión / propósito en PlantSync | Acceso oficial |
+|---|---|---|---|
+| Project Management | GitHub | Repositorios, revisión de cambios e historial; no se encontró un tablero TB2 publicado en el informe | https://github.com |
+| Requirements Management | Markdown / GitHub | Épicas, User Stories, criterios de aceptación y Product Backlog del capítulo III | https://docs.github.com |
+| Product Design | Figma | Wireframes, mock-ups y prototipos web/móvil; servicio SaaS | https://www.figma.com |
+| Product Design | Miro / Lucidchart / Overflow | Event Storming, diagramas y recorridos enlazados en los capítulos anteriores | https://miro.com / https://www.lucidchart.com / https://overflow.io |
+| Software Development | Java / Spring Boot | Java 21, Spring Boot 3.5; API REST y monolito modular | https://adoptium.net / https://spring.io/projects/spring-boot |
+| Software Development | Vue / TypeScript / Vite | Vue 3, TypeScript 5 y Vite 5; cliente web | https://vuejs.org / https://www.typescriptlang.org / https://vite.dev |
+| Software Development | PrimeVue / Pinia / Vue Router | PrimeVue 4, componentes; estado de sesión y navegación | https://primevue.org / https://pinia.vuejs.org / https://router.vuejs.org |
+| Software Development | Node.js / Maven Wrapper | Node.js 22 en despliegue web; ejecución reproducible con wrapper Maven del backend | https://nodejs.org / https://maven.apache.org/wrapper/ |
+| Software Development | MySQL / Flyway / H2 | MySQL para persistencia, Flyway para migraciones y H2 para entorno local; no equivalen entre sí para validar migraciones | https://www.mysql.com / https://www.red-gate.com/products/flyway / https://h2database.com |
+| Software Development | Python | Simulador IoT HTTP; Python 3.12 en CI | https://www.python.org |
+| Software Development | Gemini API / web3j / Solidity | Análisis de imágenes y agente; acceso Ethereum y contrato GreenBadge | https://ai.google.dev / https://www.web3j.io / https://soliditylang.org |
+| Software Testing | Vitest / Vue Test Utils | Pruebas de componentes y flujos web | https://vitest.dev / https://test-utils.vuejs.org |
+| Software Testing | JUnit / Spring Boot Test / JaCoCo | Pruebas de servicios, integración y cobertura de instrucciones | https://junit.org / https://spring.io/projects/spring-boot / https://www.jacoco.org |
+| Software Deployment | GitHub Actions / Docker | Verificación de cambios y empaquetado del servicio | https://github.com/features/actions / https://www.docker.com |
+| Software Deployment | Render / Aiven / Netlify | API, base de datos MySQL y aplicación web respectivamente | https://render.com / https://aiven.io / https://www.netlify.com |
+| Software Documentation | Markdown / Mermaid / OpenAPI | Informe, arquitectura y contrato REST | https://www.markdownguide.org / https://mermaid.js.org / https://www.openapis.org |
 
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| Trello | Plataforma para la gestión ágil del proyecto, control de Sprints y seguimiento del Product Backlog mediante tableros Kanban/Scrum. | [https://trello.com/es](https://trello.com/es) |
-| Discord / WhatsApp | Aplicaciones de mensajería para la comunicación rápida y coordinación diaria entre los 5 miembros del equipo. | https://discord.gg/ |
-
-**Requirements Management**
-Herramientas enfocadas en la recolección, estructuración y trazabilidad de los requerimientos y el modelado del dominio.
-
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| Miro | Pizarra virtual colaborativa utilizada para las sesiones de Big Picture y Design-Level EventStorming. | [https://miro.com/](https://miro.com/) |
-| GitHub (Markdown) | Repositorio central utilizado para documentar los User Stories, Acceptance Criteria y el formato Gherkin. | https://github.com/ |
-
-**Product UX/UI Design**
-Plataformas empleadas para la investigación de usuarios, flujos de interacción y diseño visual de las interfaces.
-
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| UXPressia | Herramienta utilizada para elaborar los User Personas, Empathy Maps, Journey Maps e Impact Maps. | [https://uxpressia.com/](https://uxpressia.com/) |
-| Figma | Plataforma colaborativa de diseño para la creación de Wireframes, Mock-ups, Style Guidelines y Prototipos interactivos. | [https://www.figma.com/](https://www.figma.com/) |
-| Lucidchart | Empleada para la diagramación estructurada de los User Flows y Wireflows de la aplicación. | [https://lucid.app/](https://lucid.app/) |
-
-**Software Development**
-Entornos de Desarrollo Integrado (IDE) y lenguajes base utilizados para la codificación de las soluciones.
-
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| Visual Studio Code | IDE ligero y versátil utilizado principalmente para el desarrollo del Landing Page (HTML/CSS/JS) y la Web App (Angular). | [https://code.visualstudio.com/](https://code.visualstudio.com/) |
-| IntelliJ IDEA | Entorno de desarrollo avanzado utilizado para la programación del RESTful API Backend utilizando Spring Boot (Java). | [https://www.jetbrains.com/idea/](https://www.jetbrains.com/idea/) |
-| Android Studio | IDE oficial utilizado para el desarrollo de la Mobile Application nativa en Kotlin. | [https://developer.android.com/studio](https://developer.android.com/studio) |
-| Arduino IDE | Entorno utilizado para programar en C++ la lógica de los dispositivos IoT (Arduino UNO R4) y el manejo de sensores/actuadores. | [https://www.arduino.cc/en/software](https://www.arduino.cc/en/software) |
-
-**Software Testing**
-Herramientas aplicadas para asegurar la calidad del código, el correcto funcionamiento de los endpoints y las pruebas de usuario.
-
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| Postman | Plataforma utilizada para diseñar, probar y depurar las peticiones HTTP (GET, POST, PUT, DELETE) del RESTful API. | [https://www.postman.com/](https://www.postman.com/) |
-| JUnit / Mockito | Frameworks de pruebas implementados dentro del entorno de Spring Boot para realizar las pruebas unitarias (Unit Tests). | [https://junit.org/junit5/](https://junit.org/junit5/) |
-| Firebase App Distribution | Herramienta utilizada para distribuir versiones previas de la aplicación móvil al equipo para pruebas en dispositivos físicos. | [https://firebase.google.com/](https://firebase.google.com/) |
-
-**Software Deployment**
-Servicios en la nube y repositorios para la integración, despliegue y alojamiento de las soluciones tecnológicas.
-
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| Git / GitHub | Sistema de control de versiones bajo GitFlow y plataforma de alojamiento para gestionar el código fuente del proyecto. | [https://github.com](https://github.com) |
-| MS Azure | Servicio en la nube (Cloud Computing) de Microsoft utilizado para el despliegue rápido y escalable del Backend API y del Frontend | [https://portal.azure.com/auth/login](https://portal.azure.com) |
-| GitHub Pages | Plataforma de alojamiento en la nube orientada a frontend, utilizada para desplegar la Web Application y el Landing Page. | [https://docs.github.com/es/pages](https://docs.github.com/es/pages) |
-| MySQL | Sistema de gestión de bases de datos relacional alojado en la nube para persistir la información del ecosistema. | [https://www.mysql.com](https://www.mysql.com) |
-
-**Software Documentation**
-Herramientas utilizadas para documentar la arquitectura, los componentes técnicos y la especificación de los servicios.
-
-| Herramienta | Descripción | Enlace |
-| --- | --- | --- |
-| Swagger (OpenAPI) | Framework utilizado para generar de manera automatizada e interactiva la documentación de los endpoints del RESTful API. | [https://swagger.io/](https://swagger.io/) |
-| Structurizr | Herramienta de modelado (Diagram-as-Code) utilizada para diseñar la Arquitectura de Software bajo el estándar C4 Model. | [https://structurizr.com/](https://structurizr.com/) |
-| Vertabelo / Lucidchart | Software utilizado para el modelado visual de las bases de datos (Database Design Diagrams) de los Bounded Contexts. | [https://vertabelo.com/](https://vertabelo.com/) |
+Las versiones exactas de dependencias se toman de `pom.xml`, `package.json` y los archivos de bloqueo de cada repositorio. La presencia de una herramienta en el diseño no acredita una suscripción contratada ni su uso por todos los integrantes.
 
 ### 7.1.2. Source Code Management
 
-Repositorio principal [https://github.com/orgs/1ASI0728-2620-9077-NaturaTech/repositories](https://github.com/orgs/1ASI0728-2620-9077-NaturaTech/repositories)
+| Producto digital | Repositorio / evidencia | Alcance del corte |
+|---|---|---|
+| Informe | [NaturaTech-report](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-report) | Rama local `develop`; contiene capítulos, imágenes y prototipos |
+| Frontend Web | [NaturaTech-web-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-app) | Rama local `main`; Vue / TypeScript |
+| Backend RESTful API | [NaturaTech-web-service](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-service) | Rama local `main`; Spring Boot y contrato Solidity |
+| IoT Edge | [BioDemeter_Plantsync_Edge](https://github.com/BioDemeter-IoT/BioDemeter_Plantsync_Edge) | Repositorio antecedente aportado por el equipo; requiere comprobar compatibilidad con la API vigente |
+| IoT Wokwi | [BioDemeter_Plantsync_Wokwi](https://github.com/BioDemeter-IoT/BioDemeter_Plantsync_Wokwi) | Prototipo antecedente; no acredita un dispositivo conectado a Render |
+| Landing Page | Diseño en 6.3 y US01–US04 / US18–US24 | Falta registrar repositorio y URL propios si se entregará como producto independiente |
+| Mobile App | Prototipo Figma de 6.5 | No se identificó repositorio móvil ni binario verificable en los archivos examinados |
 
-**GitFlow:**
-Se utilizará el modelo GitFlow propuesto por Vincent Driessen para organizar el trabajo de desarrollo de forma estructurada.
+**Política de ramas.** Se propone consolidar GitFlow: `main` para versiones publicables, `develop` para integración, `feature/<story>-<description>` para trabajo aislado, `release/<version>` para estabilización y `hotfix/<description>` para correcciones urgentes. El historial del informe sí muestra `main`, `develop`, ramas `feature/*` y merges; no permite afirmar que todos los repositorios ya aplican el flujo completo. Antes de adoptar `release/*` se debe acordar protección de ramas y revisión de pull requests.
 
-Estructura de branches:
+**Versionamiento.** Se adopta como criterio de publicación Semantic Versioning 2.0.0: `MAJOR.MINOR.PATCH`; `v1.0.0` será una etiqueta de entrega cuando se cumplan sus criterios, no una etiqueta existente acreditada en este corte. Cambios incompatibles del contrato requieren incremento mayor; capacidades compatibles, menor; correcciones compatibles, parche.
 
-1. **Main branch**: Contendrá la versión estable de producción de la aplicación. Solo se fusionarán cambios probados y verificados.
-
-2. **Develop branch**: Incluirá las últimas funcionalidades completadas y en proceso de validación.
-
-3. **Feature branches**: Se utilizarán estas ramas para trabajar funcionalidades por separado y posteriormente fusionarlas con develop cuando se haya completado el trabajo. Se usará el prefijo `feature/<nombre-de-la-funcionalidad>`
-
-Las convenciones a utilizar para Release branches y Hotfix branches serán:
-
-**Release branches:**
-Se utilizarán para gestionar versiones estables de la aplicación que están listas para ser implementadas en producción. Su propósito es consolidar las características y mejoras de la rama develop que ya han sido verificadas y son aptas para el despliegue. Se adoptará el sistema de Versionado Semántico (Semantic Versioning) para nombrar las versiones, siguiendo el formato MAJOR.MINOR.PATCH.
-
-**Hotfix branches:**
-Estas ramas se crearán para solucionar errores críticos detectados en la rama main (producción) que afecten de manera importante el funcionamiento de la plataforma.
-
-**Semantic Versioning**: Se aplicará Semantic Versioning 2.0.0 para nombrar releases (por ejemplo: v1.0.0, v1.1.0, v2.0.0).
-
-**Commits**: Se seguirá la convención Conventional Commits para mantener claridad en el historial de cambios.
-
-`<type>[optional scope]: <description>`
-
-**Ejemplo:**
-`feat(auth): add user login validation`
-
-**Mensajes de Commit siguiendo la Convención Conventional Commits**
-Se adoptará el estándar de Conventional Commits en los mensajes de commit para garantizar una mayor claridad sobre las modificaciones efectuadas en el código.
-
-* **feat**: Implementación de nuevas funciones o características.
-* **fix**: Solución de errores o fallos.
-* **docs**: Actualizaciones o modificaciones en la documentación.
-* **style**: Ajustes de formato que no afectan al comportamiento del código.
-* **refactor**: Reestructuración del código sin alterar su funcionalidad.
-* **test**: Creación o modificación de pruebas.
-* **chore**: Actividades de mantenimiento o tareas menores.
+**Mensajes.** Para nuevos commits se establece `<type>(<scope>): <description>` con `feat`, `fix`, `docs`, `test`, `chore`, `refactor` y `build`. Los mensajes históricos se transcriben literalmente, incluso cuando no cumplen la convención. No se reescribe evidencia para aparentar uniformidad. Referencias: [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/), [SemVer](https://semver.org/spec/v2.0.0.html) y [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 ### 7.1.3. Source Code Style Guide & Conventions
 
+| Lenguaje / artefacto | Convención de trabajo | Comprobación |
+|---|---|---|
+| Java | Paquetes en minúsculas; clases `PascalCase`; métodos y campos `camelCase`; nombres de dominio en inglés; controladores delegan en servicios | Compilar con Java 21 y ejecutar Maven `verify`; revisar autorización de recursos en backend |
+| TypeScript / Vue | Componentes `PascalCase.vue`; tipos explícitos en contratos; funciones `camelCase`; separar servicios API, estado y presentación | Type checking, Vitest y build Vite; evitar `any` para respuestas del contrato |
+| Python | Módulos y funciones `snake_case`; clases `PascalCase`; configuración por entorno; tiempos de espera en comunicaciones | `unittest` del simulador y revisión de errores de red |
+| Solidity | Contrato `PascalCase`, funciones `camelCase`; permisos de emisión explícitos y dependencias fijadas | Compilación del contrato; todavía se requiere evidencia de pruebas EVM y despliegue Sepolia |
+| SQL / Flyway | Migraciones versionadas; no modificar una migración ya aplicada; cambios de esquema revisables | Pruebas MySQL y validación de esquema; H2 no reemplaza esta comprobación |
+| REST / JSON | Recursos en inglés, verbos HTTP semánticos, errores seguros y DTOs explícitos | OpenAPI, pruebas de autorización y consumo desde frontend |
+| Gherkin | `Feature`, `Scenario`, `Given`, `When`, `Then` en inglés; un comportamiento observable por escenario | Las especificaciones de 7.2.1.4 son propuestas; falta integrarlas con un runner BDD |
 
-
-Para asegurar la calidad, legibilidad y el mantenimiento a largo plazo de la solución IoT NaturaTech, se ha definido un marco de convenciones técnicas. Estas guías deben ser respetadas por los integrantes del equipo de desarrollo  en los diferentes componentes de la solución.
-
-
-<h4>Landing Page (HTML, CSS, JavaScript)</h4>
-
-* **HTML:** Cierre estricto de etiquetas, uso obligatorio de texto alt para accesibilidad y nombres de atributos en minúsculas.
-* **CSS:** Implementación de nomenclatura kebab-case para clases y mantenimiento de especificidad baja para facilitar cambios.
-* **JavaScript:** Desarrollo íntegro en inglés con variables en camelCase y clases siguiendo el estándar PascalCase.
-
-<h4>Web App (Vue)</h4>
-
-* **Tipado estricto:** Uso obligatorio de interfaces y tipos definidos para los datos del sensor, evitando el tipo "any".
-* **Componentes:** Definición de selectores con prefijos personalizados y nomenclatura de archivos alineada a las guías de Angular.
-* **Lógica de negocio:** Separación clara entre la lógica de los servicios y la gestión de la vista en los componentes.
-
-<h4>Mobile App (Dart)</h4>
-
-* **Nomenclatura:** Uso de snake_case para nombres de archivos y PascalCase para la definición de clases de Widgets.
-* **Organización:** Extracción de widgets complejos en componentes independientes para mejorar la legibilidad del árbol de widgets.
-
-
-<h4>Backend (Java)</h4>
-
-* **Estándares Java:** Uso de PascalCase para clases y camelCase para métodos, manteniendo el código y comentarios en inglés.
-* **Arquitectura REST:** Diseño de endpoints utilizando sustantivos en plural y siguiendo los verbos HTTP estándares.
-* **Persistencia:** Nomenclatura clara para entidades y repositorios que reflejen el modelo de datos IoT de NaturaTech.
-
-<h4>Testing & Documentación (Gherkin)</h4>
-
-* **Estructura Gherkin:** Seguimiento riguroso del formato Given - When - Then para la redacción de escenarios de prueba.
-* **Criterios de Aceptación:** Enfoque en el comportamiento del usuario y la respuesta del hardware ante cambios de humedad.
-* **Consistencia:** Redacción de escenarios en inglés para mantener la uniformidad con el resto del repositorio técnico.
+Las convenciones son criterios para revisión; no se declara conformidad automática con una guía externa que no esté configurada como verificador. Las claves, JWT, contraseñas, frases semilla y claves privadas quedan fuera del repositorio y de las capturas del informe.
 
 ### 7.1.4. Software Deployment Configuration
 
-Se siguieron estos pasos para el despliegue de la Landing Page en GitHub Pages:
+El despliegue vigente separa **Netlify → Render → Aiven MySQL**. Spring Boot conserva los contextos IAM, Profiles, PlantProfiles, IoT Management, CareScheduling y PlantGuidance; las capacidades de inteligencia y recompensas se implementan en módulos adicionales dentro del mismo servicio. Esta distribución es un monolito modular, no una evidencia de microservicios desplegados por contexto.
 
-1. El diseño y la estructura inicial de la interfaz de la Landing Page se generaron de forma iterativa utilizando v0 de Vercel, optimizando los componentes visuales mediante inteligencia artificial generativa basada en los requerimientos del proyecto.
+1. Revisar el commit de entrega en GitHub y ejecutar tipos, pruebas y build del frontend; ejecutar `./mvnw verify` en backend y las pruebas MySQL con el perfil correspondiente.
+2. Crear o seleccionar MySQL en Aiven. Configurar credenciales y TLS desde el panel privado; verificar conectividad, certificado y migraciones Flyway antes de permitir tráfico de usuarios.
+3. Conectar Render al repositorio del Web Service, usar el Dockerfile y la configuración de `render.yaml`. Configurar base de datos, JWT, origen CORS y proveedores como secretos del servicio. No incluir valores secretos en este informe.
+4. Desplegar un commit conocido, revisar logs de arranque y migraciones y comprobar salud. `autoDeployTrigger: off` en la configuración revisada impide asumir un despliegue automático de cada push: la publicación debe iniciarse o configurarse expresamente.
+5. Conectar Netlify al repositorio web, usar la configuración de `netlify.toml` y fijar `VITE_API_BASE_URL=https://plantsync-backend.onrender.com/api/v1`. Esta URL es pública; las claves Gemini y de emisión Web3 nunca pertenecen a variables `VITE_*`.
+6. Confirmar navegación SPA, CORS y registro/login desde Netlify. Ejecutar el recorrido con cuenta nueva y registrar commit, fecha y resultado.
+7. Habilitar cada integración después de comprobarla: Gemini con consulta y fotografía botánica; simulador con telemetría y recibo; Sepolia con firma de usuario, contrato y cuenta emisora autorizada.
 
-2.  Una vez finalizado el diseño en v0, el código fuente se exportó y conectó directamente a un repositorio específico en GitHub, el cual almacena el código del frontend de NaturaTech de manera segura y versionada.
+<p align="center"><img src="Images/cap4/C4/diagram_deploy.png" alt="Diagrama de despliegue del diseño arquitectónico original" width="850"></p>
 
-3. Dentro del panel de control de Vercel, se importó el repositorio de GitHub. La plataforma detectó automáticamente el framework y las configuraciones base del proyecto, estableciendo la rama principal (main) como la fuente de producción para los despliegues.
+La imagen conserva la arquitectura de diseño del capítulo IV. Sus proveedores y nodos deben contrastarse con la configuración vigente; no es una captura de la consola Render ni acredita despliegue físico. La siguiente vista explicita el entorno implementado y las conexiones aún sujetas a validación:
 
-4.  Con la integración activa, cada vez que se realiza un nuevo commit o push a la rama principal en GitHub, Vercel activa un flujo automático de compilación (build) y verificación de código, reduciendo la intervención manual.
-
-5. Tras completar con éxito el proceso de compilación, Vercel genera un enlace de producción único y seguro con protocolo HTTPS, permitiendo el acceso global e inmediato a la Landing Page de NaturaTech.
-
-[Enlace a la Landing Page V1 desplegada](https://v0-landingpage-seven-mu.vercel.app/en)
-
-[Enlace al FrontEnd V1 desplegado](https://bio-demeter-plant-sync-frontend.vercel.app/login)
-
-
-
+```mermaid
+flowchart LR
+  User[Usuario] --> Web[Web App / Netlify]
+  Web --> API[Spring Boot / Render]
+  API --> DB[(MySQL / Aiven)]
+  API -. proveedor por validar .-> AI[Gemini API]
+  Sim[Simulador IoT Python] -. HTTP autenticado .-> API
+  User -. firma .-> Wallet[Rabby Wallet / Sepolia]
+  Wallet -. verificacion .-> API
+  API -. emision por validar .-> Chain[GreenBadge / Sepolia]
+```
 
 ## 7.2. Solution Implementation
 
-Las evidencias de este apartado corresponden a la base implementada de NaturaTech: aplicaciones Vue y Flutter, Backend API en Java/Spring Boot con MySQL, Edge en Python/Flask con SQLite y firmware ESP32. Las extensiones descritas en el Capítulo V (diagnóstico visual y agente de IA con Google Gemini API, y recompensas Web3 con EcoRewards) son propuestas de integración y no se presentan aquí como implementadas ni desplegadas.
-
 ### 7.2.1. Sprint 1
 
+Se organiza la evidencia disponible bajo Sprint 1 conforme a la rúbrica TB2. La reconstrucción documental no sustituye un acta de planificación ni demuestra que todo el código se produjo dentro de un intervalo previamente acordado.
 
 #### 7.2.1.1. Sprint Planning 1
 
-
-<table border="1">
-  <tbody>
-    <tr>
-      <td><b>Sprint 1</b></td>
-      <td>implementacion de Landing Page, Backend, Frontend para Aplicación Web y Movil </td>
-    </tr>
-    <tr>
-      <td colspan="2"><b>Sprint Planning Background</b></td>
-    </tr>
-    <tr>
-      <td><b>Date</b></td>
-      <td>10/05/2026</td>
-    </tr>
-    <tr>
-      <td><b>Time</b></td>
-      <td>19:30 PM</td>
-    </tr>
-    <tr>
-      <td><b>Location</b></td>
-      <td>Reunión realizada mediante Discord</td>
-    </tr>
-    <tr>
-      <td><b>Prepared By</b></td>
-      <td>Equipo NaturaTech</td>
-    </tr>
-    <tr>
-      <td><b>Attendees (to planning meeting)</b></td>
-      <td>
-           Alaya Cabrera, Rodrigo<br>
-           Coca Lavado, Carlos Andrés<br>
-           Almerco Rojas, Jocelyn Damaly<br>
-           La Madrid Lozano, Ivan Jeanpierre<br>
-           Zuñiga Murillo, Diego Sebastian <br>
-  </td>
-    </tr>
-    <tr>
-      <td><b> Previous Sprint  Review</b></td>
-      <td> Al ser el primer sprint, no se realizo.
-      </td>
-    </tr>
-    <tr>
-      <td><b>Previous Sprint Retrospective</b></td>
-      <td>Al ser el primer sprint, no se realizo.</td>
-    </tr>
-    <tr>
-      <td colspan="2"><b>Sprint Goal & User Stories</b></td>
-    </tr>
-    <tr>
-      <td><b>Sprint 1 Goal</b></td>
-      <td>Our focus is on establishing the public presence of NaturaTech by deploying an informative and appealing landing page. We believe this delivers a clear first impression and drives early user engagement. This will be confirmed when the frontend application is successfully deployed and accessible to potential users, allowing them to explore the app's value proposition and core features, while the supporting backend services remain in a local development environment.</td>
-    </tr>
-    <tr>
-      <td><b>Sprint 1 Velocity</b></td>
-      <td> 68 Hours</td>
-    </tr>
-    <tr>
-      <td><b>Sum of Story Points</b></td>
-      <td> 39 Story Points
-      </td>
-    </tr>
-  </tbody>
-</table>
-
+| Campo | Contenido |
+|---|---|
+| Sprint # | Sprint 1 |
+| Date | Corte documental: 12/11/2026. Fecha de reunión: por registrar con el acta |
+| Time | Por registrar; no existe horario verificable de la reunión |
+| Location | Por registrar: enlace o ubicación de la sesión de planificación |
+| Prepared By | Equipo NaturaTech; responsable de acta pendiente de confirmación |
+| Attendees | Equipo previsto: Rodrigo Alaya Cabrera, Carlos Andrés Coca Lavado, Jocelyn Damaly Almerco Rojas, Ivan Jeanpierre La Madrid Lozano y Diego Sebastian Zuñiga Murillo. Asistencia efectiva pendiente de acta |
+| Sprint 0 Review Summary | El informe previo contiene problema, segmentos, historias, contextos DDD, C4 y prototipos. Esto describe artefactos disponibles, no una ceremonia registrada |
+| Sprint 0 Retrospective Summary | Hallazgos para planificación: alinear diseño con implementación, cerrar estados vacíos y separar pruebas locales de integraciones externas. Acuerdos de retrospectiva pendientes de registro |
+| Sprint 1 Goal | Criterio propuesto de cierre: completar 5/5 pasos con cuenta nueva —registro, login, planta, tarea y nodo— y conservar evidencia HTTP; validar por separado los tres flujos emergentes antes de declararlos operativos |
+| Sprint 1 Velocity | No calculable sin compromiso inicial y aceptación de historias completas |
+| Sum of Story Points | Subconjunto de trazabilidad de 7.2.1.2: 32 puntos del Product Backlog; no constituye velocidad ni compromiso histórico |
 
 #### 7.2.1.2. Sprint Backlog 1
 
-<br>
-<p align="center">
-  <img src="Images/cap7/chapter5-sprint1/sprintbacklog1.png" alt="execution" width="600">
-</p>
-<p align="center">
-     Sprint Backlog 1 - Elaboración propia
-</p>
+Se reutilizan los identificadores y estimaciones del Product Backlog. Los identificadores `TB2-Txx` organizan esta revisión y no se presentan como tickets históricos. No hay horas ni asignaciones individuales verificadas para estas tareas; el autor de un commit no reemplaza un registro de asignación. `Done` solo procede al satisfacer todos los criterios de la historia.
 
-Link al trello: https://trello.com/invite/b/69ed479188a27ae377d2c567/ATTI868dfd258366f94b4921e997ac3b2cc58A9652CC/sprintbacklog-1
+<p align="center"><img src="Images/cap3/Product_Backlog.png" alt="Product Backlog previo, referencia de priorización" width="850"></p>
 
-<h3>Sprint Backlog – Sprint 1</h3>
-<table border="1" cellspacing="0" cellpadding="5">
-<thead>
-<tr>
-<th colspan="8">Sprint 1</th>
-</tr>
-<tr>
-<th colspan="2">User Story</th>
-<th colspan="2">Work-Item / Task</th>
-<th rowspan="2">Description</th>
-<th rowspan="2">Estimation (Hours)</th>
-<th rowspan="2">Assigned To</th>
-<th rowspan="2">Status (To-do / In-Process / To-Review / Done)</th>
-</tr>
-<tr>
-<th>Id</th>
-<th>Title</th>
-<th>Id</th>
-<th>Title</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>US18</td>
-<td>Comparar planes de suscripción</td>
-<td>WI001</td>
-<td>Implementar comparación de planes</td>
-<td>Desarrollar la sección comparativa de planes de suscripción en el landing page para facilitar la elección del usuario.</td>
-<td>5</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US21</td>
-<td>Preguntas Frecuentes - FAQ</td>
-<td>WI002</td>
-<td>Implementar sección FAQ</td>
-<td>Desarrollar el componente interactivo de acordeón para visualizar las preguntas y respuestas comunes.</td>
-<td>4</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US22</td>
-<td>Visualización de Testimonios de Usuarios</td>
-<td>WI003</td>
-<td>Desarrollar carrusel de testimonios</td>
-<td>Implementar un carrusel dinámico en la landing page para mostrar experiencias breves de otros usuarios.</td>
-<td>4</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US04</td>
-<td>Redirección a plataformas desde el Landing Page</td>
-<td>WI004</td>
-<td>Configurar enlaces de redirección</td>
-<td>Añadir y validar los enlaces directos a la aplicación web y tiendas móviles en los botones principales.</td>
-<td>2</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US23</td>
-<td>Botones de llamado a la acción para Registro</td>
-<td>WI005</td>
-<td>Implementar botones CTA</td>
-<td>Diseñar y posicionar botones de "Empieza ahora" estratégicos para redireccionar al flujo de registro.</td>
-<td>3</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US24</td>
-<td>Acceso a Redes Sociales y Contacto en Footer</td>
-<td>WI006</td>
-<td>Desarrollar Footer</td>
-<td>Maquetar e implementar el pie de página con accesos a redes sociales y correo de soporte.</td>
-<td>3</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US20</td>
-<td>Selección de idioma</td>
-<td>WI007</td>
-<td>Implementar internacionalización</td>
-<td>Configurar la selección de múltiples idiomas y la librería de traducciones en la página web.</td>
-<td>6</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US01</td>
-<td>Visualización de beneficios botánicos en el Landing Page</td>
-<td>WI008</td>
-<td>Desarrollar sección de beneficios</td>
-<td>Maquetar la sección informativa sobre los beneficios psicológicos del cuidado de las plantas.</td>
-<td>5</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US29</td>
-<td>Acceder a perfil de planta</td>
-<td>WI010</td>
-<td>Desarrollar detalle de planta</td>
-<td>Crear la vista de detalle donde el usuario pueda acceder a la información actual de una planta en específico.</td>
-<td>5</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US06</td>
-<td>Registro de nueva planta y asignación de especie</td>
-<td>WI011</td>
-<td>Implementar registro de planta</td>
-<td>Desarrollar el formulario en la app móvil para registrar la planta y asignar automáticamente sus umbrales biológicos según la especie (ej. Portulacaria afra).</td>
-<td>7</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US11</td>
-<td>Subir fotos de una planta</td>
-<td>WI012</td>
-<td>Funcionalidad de carga de fotos</td>
-<td>Permitir a los usuarios subir e integrar imágenes de sus plantas para facilitar el monitoreo a lo largo del tiempo.</td>
-<td>6</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US12</td>
-<td>Eliminación de planta</td>
-<td>WI013</td>
-<td>Implementar borrado de planta</td>
-<td>Añadir la opción de eliminar y un modal de confirmación para retirar plantas del inventario personal.</td>
-<td>3</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US13</td>
-<td>Inicio sesión de usuario</td>
-<td>WI014</td>
-<td>Desarrollar inicio de sesión</td>
-<td>Implementar la autenticación de usuarios registrados mediante correo electrónico y contraseña.</td>
-<td>5</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US14</td>
-<td>Registrarse en la app</td>
-<td>WI015</td>
-<td>Implementar flujo de registro</td>
-<td>Desarrollar la creación de una cuenta nueva para que el usuario pueda acceder a las funcionalidades de la app.</td>
-<td>6</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-<tr>
-<td>US28</td>
-<td>Configuración de tareas</td>
-<td>WI016</td>
-<td>Funcionalidad de añadir tareas</td>
-<td>Permitir al usuario crear una determinada tarea para el cuidado de sus plantas</td>
-<td>4</td>
-<td>Equipo NaturaTech</td>
-<td>Done</td>
-</tr>
-</tbody>
-</table>
+**Tablero Sprint 1:** pendiente de agregar URL y captura del tablero real. La imagen anterior acredita el Product Backlog previo, no un tablero Sprint 1 actualizado.
+
+| User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---|---|
+| US01 | Visualización de beneficios botánicos en el Landing Page | TB2-T01 | Review landing benefits | Contrastar contenido de 6.3 con publicación real | No registrada | Por confirmar en acta | Diseño disponible; ejecución pendiente |
+| US04 | Redirección a plataformas desde el Landing Page | TB2-T02 | Verify entry links | Comprobar CTA web y enlaces móviles existentes | No registrada | Por confirmar en acta | Pendiente de prueba de landing |
+| US20 | Selección de idioma | TB2-T03 | Validate locale coverage | Probar `en_US` y `es_419` sin textos residuales | No registrada | Por confirmar en acta | Pendiente de validación |
+| US14 | Registrarse en la app | TB2-T04 | Verify registration | Cuenta QA aislada; creación persistida con 201 | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Ejecución HTTP acreditada; aceptación integral pendiente |
+| US13 | Inicio sesión de usuario | TB2-T05 | Verify authentication | Login y sesión `/me` con 200 | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Ejecución HTTP acreditada; aceptación integral pendiente |
+| US06 | Registro de nueva planta y asignación de especie | TB2-T06 | Complete plant onboarding | CTA, formulario y POST; falta verificar asignación automática de umbrales exigida por la historia | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | Parcial |
+| US28 | Configuración de tareas | TB2-T07 | Complete care scheduling | Crear cuidado y completar preservando notas | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | HTTP y pruebas locales acreditados |
+| US02 | Vinculación de dispositivo IoT con la cuenta | TB2-T08 | Link an owned node | Crear nodo asociado; falta flujo con cliente móvil y telemetría de extremo a extremo | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Parcial |
+| US11 | Subir fotos de una planta | TB2-T09 | Validate image analysis | Carga asíncrona, historial y error seguro del proveedor | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | Bloqueado para resultado real de IA |
+
+Los puntos del subconjunto son 2 + 1 + 3 + 5 + 3 + 5 + 5 + 5 + 3 = **32**. Esta suma proviene del capítulo III y no mide trabajo terminado. Las ampliaciones del agente y Web3 deben vincularse también a sus criterios del backlog antes de cerrar el sprint.
 
 #### 7.2.1.3. Development Evidence for Sprint Review
 
-> *Pendiente: agregar la tabla de commits y la evidencia de desarrollo del Sprint 1.*
+Los hashes y mensajes siguientes se consultaron directamente con `git log`. Se conserva su escritura original; todos los commits de código listados pertenecen a la rama local `main`. El contenido del informe se consulta en `develop`.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|---|---|---|---|---|---|
+| NaturaTech-web-app | main | `9bc0325` | `build: update API base URL to Render deployment` | Sin cuerpo | 2026-11-11 |
+| NaturaTech-web-app | main | `0f5f2eb` | `fix: add new bottons in the flow of creation a new plant` | Sin cuerpo | 2026-11-11 |
+| NaturaTech-web-app | main | `9be1433` | `doc: Agreggate a new princiapl readme` | Sin cuerpo | 2026-11-12 |
+| NaturaTech-web-service | main | `09944af` | `fix: add new rules from deployment in render` | Sin cuerpo | 2026-11-11 |
+| NaturaTech-web-service | main | `5a96dfc` | `fix: fix the agent of gemini` | Sin cuerpo | 2026-11-11 |
+| NaturaTech-web-service | main | `4078ffb` | `doc: Change a principal readme` | Sin cuerpo | 2026-11-12 |
+| NaturaTech-report | develop | `a60165a` | `Merge pull request #26 from 1ASI0728-2620-9077-NaturaTech/main` | `compare` | 2026-11-12 |
+
+Estos commits acreditan cambios versionados; no prueban por sí solos que Render o Netlify hayan publicado exactamente ese SHA ni que una integración externa responda correctamente.
 
 #### 7.2.1.4. Testing Suite Evidence for Sprint Review
 
-<br>
+El registro técnico del 11/11/2026 informa **99 pruebas frontend aprobadas**, type checking y build correctos. En backend, `mvn verify` finalizó con **88 pruebas ejecutadas y 4 pruebas MySQL omitidas**, y **85,47 % de cobertura de instrucciones** frente a un umbral de 80 %. No se vuelven a presentar esos resultados como una nueva ejecución del 12/11 ni como cobertura de todos los requisitos.
 
-<table align="center" border="1" cellspacing="0" cellpadding="5">
-  <thead>
-    <tr>
-      <th><strong>Repository</strong></th>
-      <th><strong>Branch</strong></th>
-      <th><strong>Commit Id</strong></th>
-      <th><strong>Commit Message</strong></th>
-      <th><strong>Commit Message Body</strong></th>
-      <th><strong>Commited on (Date)</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/landingpage</td>
-      <td>main</td>
-      <td>402c09a</td>
-      <td>Initialize plant care chat application</td>
-      <td>Initialize plant care chat application</td>
-      <td>15/05/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/landingpage</td>
-      <td>main</td>
-      <td>f258006</td>
-      <td>fix: resolve Framer Motion TypeScript ease type errors</td>
-      <td>Add 'as const' to all 'ease' string properties in 6 files</td>
-      <td>15/05/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>971e533</td>
-      <td>fix: landing page link</td>
-      <td>-</td>
-      <td>16/05/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>089d404</td>
-      <td>docs: student Outcome</td>
-      <td>-</td>
-      <td>16/05/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>d92c564</td>
-      <td>docs: source code management</td>
-      <td>documentación el modelo GitFlow (main, develop, feature, release, hotfix), el uso de Semantic Versioning para releases y los Conventional Commits.También se incorpora la imagen Images/cap7/others/gitflow.png como ilustración del flujo de trabajo.</td>
-      <td>09/04/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>2325750</td>
-      <td>docs: added the sprint review</td>
-      <td>-</td>
-      <td>15/05/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>0ffed64</td>
-      <td>docs: add insights</td>
-      <td>-</td>
-      <td>26/04/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>ec635bb</td>
-      <td>docs: add template</td>
-      <td>Added template for project report</td>
-      <td>14/05/26</td>
-    </tr>
-    <tr>
-      <td>https://github.com/1ASI0728-2620-9077-NaturaTech/report</td>
-      <td>develop</td>
-      <td>77e853f</td>
-      <td>file: add member photos</td>
-      <td>-</td>
-      <td>26/04/26</td>
-    </tr>
-  </tbody>
-</table>
+| Nivel | Evidencia en código | Alcance / limitación |
+|---|---|---|
+| Unit Tests | `GeminiClientTest`, `ChatControllerTest`, `CreatePlantDatesTest`, `UserCommandServiceImplTest` | Errores de proveedor, contratos y lógica; no demuestran respuesta real de Google |
+| Integration Tests | `IntegrationSecurityTest`, `IamIntegrationTest`, `ProfilesIntegrationTest`, `SchemaContractTest` | Integración y autorización según el entorno de pruebas |
+| MySQL | `MySqlMigrationTest` | Requiere ejecución específica con MySQL/Docker; cuatro pruebas omitidas en el registro citado |
+| Rewards | `TelemetryEligibilityTest`, `SepoliaClientTest`, `RewardWorkerTest` | Reglas y adaptadores; no acreditan una transacción real en Sepolia |
+| Frontend | Suite Vitest / Vue Test Utils | Modales, errores, onboarding y flujo de firma con proveedor sustituido en pruebas; no sustituye un E2E con Rabby |
+| Acceptance Tests | Especificaciones Gherkin siguientes | Propuestas documentales; no se encontraron `.feature` ni Step Definitions ejecutables en el backend revisado |
+
+**Especificación propuesta `registration.feature` — US14 / US13.** Su incorporación como prueba ejecutable requiere un runner BDD y Step Definitions; no se atribuye una clase inexistente.
+
+```gherkin
+Feature: User registration and authentication
+  As a new plant owner
+  I want to create an account and sign in
+  So that I can manage my own plants
+
+  Scenario: Register with an unused email
+    Given an email that does not belong to an existing account
+    And registration data that satisfies the API validation rules
+    When I submit the registration request
+    Then the API response status should be 201
+    And I should be able to sign in with the registered credentials
+    And the current user endpoint should return my own profile
+
+  Scenario: Reject invalid credentials
+    Given an existing user account
+    When I sign in with an incorrect password
+    Then access should be denied
+    And no authenticated session should be created
+    And no password or internal exception should appear in the response
+```
+
+**Especificación propuesta `plant-onboarding.feature` — US06.** Relacionada con `CreatePlantDatesTest` y la revisión de autorización; no sustituye la prueba de los umbrales automáticos de US06.
+
+```gherkin
+Feature: First plant onboarding
+  As an authenticated plant owner
+  I want to create my first plant
+  So that I can organize its care
+
+  Scenario: Create the first plant from an empty collection
+    Given I am authenticated and have no plants
+    When I open the first plant creation form
+    And I submit valid plant information and a visible watering date
+    Then the API response status should be 201
+    And the plant should belong to my profile
+    And the plant list should display the created plant
+
+  Scenario: Preserve input when the request fails
+    Given I have filled in the plant creation form
+    When the creation request fails
+    Then the form should keep my input
+    And it should explain the error without exposing internal details
+    And it should allow me to review the collection before retrying
+```
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|---|---|---|---|---|---|
+| NaturaTech-web-service | main | `5a96dfc` | `fix: fix the agent of gemini` | Sin cuerpo; incluye cambios bajo `src/test` | 2026-11-11 |
+| NaturaTech-web-service | main | `09944af` | `fix: add new rules from deployment in render` | Sin cuerpo; incluye cambios bajo `src/test` | 2026-11-11 |
+
+La tabla conserva mensajes `fix:` porque son los reales. No existe un commit `test:` dedicado que deba inventarse para completar la evidencia.
 
 #### 7.2.1.5. Execution Evidence for Sprint Review
 
-<br>
+| Recorrido | Resultado registrado el 11/11/2026 | Qué falta demostrar |
+|---|---|---|
+| Registro → login → sesión | HTTP 201 / 200 / 200 | Video continuo en navegador con commit desplegado |
+| Crear planta → crear tarea → completar | HTTP 201 / 201 / 200 | Recorrido visual completo y relectura después de nueva sesión |
+| Crear y listar nodo | HTTP 201 / 200 | Lectura reciente, recepción de comando y corte por tiempo |
+| Asistente | Conversación 201; consulta 502 `GEMINI_UNAVAILABLE` | Respuesta real tras corregir configuración del proveedor |
+| Análisis de imagen | 202 seguido de `FAILED / ANALYSIS_PROVIDER_FAILED` | Fotografía botánica válida y resultado interpretado; el archivo usado fue el logo |
+| Billetera | Consulta y desafío 200 | Firma Rabby real, rechazo/cambio de cuenta y emisión autorizada |
+| Landing, idioma, términos | Diseño e historias disponibles | Publicación identificada, ambos idiomas y enlaces legales efectivos |
 
-En el Sprint 1 se alcanzó un desarrollo completo en la implementación y maquetación de la Landing Page, asegurando la presencia digital del proyecto. Además, se logró avanzar significativamente en el desarrollo del frontend y las pantallas principales de la aplicación móvil para la gestión de usuarios y plantas.
+<p align="center"><img src="Images/mockups/DashBoard_Plantas.png" alt="Diseño de referencia de Mis plantas; no es captura de la prueba HTTP" width="700"></p>
+<p align="center"><img src="Images/mockups/Tareas.png" alt="Diseño de referencia de tareas de cuidado" width="700"></p>
 
-<br>
-
-<ul>
-  <li>US01 Visualización de beneficios botánicos en el Landing Page</li>
-  <li>US18 Comparar planes de suscripción</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage2.png" alt="execution landing page 1" width="800">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage3.png" alt="execution landing page 2" width="800">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage7.png" alt="execution landing page 2" width="800">
-</p>
-<br>
-
-<ul>
-  <li>US21 Preguntas Frecuentes - FAQ</li>
-  <li>US22 Visualización de Testimonios de Usuarios</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage4.png" alt="execution landing page 3" width="800">
-</p>
-<br>
-
-<ul>
-  <li>US04 Redirección a plataformas desde el Landing Page</li>
-  <li>US23 Botones de llamado a la acción para Registro</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage1.png" alt="execution landing page 5" width="800">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/FrontEnd1.jpeg" alt="execution landing page 5" width="800">
-</p>
-<br>
-
-<ul>
-  <li>US20 Selección de idioma</li>
-  <li>US24 Acceso a Redes Sociales y Contacto en Footer</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage8.png" alt="execution landing page footer" width="800">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/LandingPage5.png" alt="execution landing page footer" width="800">
-</p>
-<br>
-
-<ul>
-  <li>US13 Inicio sesión de usuario</li>
-  <li>US14 Registrarse en la app</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/FrontEnd1.jpeg" alt="execution frontend auth" width="350">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/AppMovil2.png" alt="execution frontend auth" width="350">
-</p>
-<br>
-
-<ul>
-  <li>US06 Registro de nueva planta desde la app móvil</li>
-  <li>US11 Subir fotos de una planta</li>
-  <li>US28 Configuración de tareas</li>
-  <li>US12 Eliminación de planta</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/AppMovil.png" alt="execution frontend plant management" width="350">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/FrontEnd8.jpeg" alt="execution frontend plant management" width="350">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/FrontEnd6.jpeg" alt="execution frontend plant management" width="350">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/FrontEnd4.jpeg" alt="execution frontend plant management" width="350">
-</p>
-<br>
-
-<ul>
-  <li>US29 Acceder a perfil de planta</li>
-</ul>
-
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/FrontEnd6.jpeg" alt="execution frontend profiles" width="350">
-</p>
-<br>
+**Sprint Review — Microsoft Stream:** **[PEGAR AQUÍ EL ENLACE REAL]**. **Fecha, duración y SHA mostrado:** **[COMPLETAR AL PUBLICAR]**. Grabar una cuenta nueva, los estados vacíos, formularios, persistencia, manejo de fallos y estado real de las integraciones. Las imágenes anteriores son artefactos de diseño existentes, no capturas de ejecución de Render.
 
 #### 7.2.1.6. Services Documentation Evidence for Sprint Review
 
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/BackEnd1.jpeg" alt="execution frontend profiles" width="350">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/BackEnd2.jpeg" alt="execution frontend profiles" width="350">
-</p>
-<br>
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/BackEnd3.jpeg" alt="execution frontend profiles" width="350">
-</p>
-<br>
+Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los fragmentos JSON siguientes ilustran campos del contrato y omiten datos personales; no son transcripciones de usuarios reales. Cuando el cuerpo completo no está acreditado se indica expresamente, en lugar de inventar un esquema.
 
-<h3>Endpoints implementados</h3>
+| Endpoint | Verbo HTTP | Descripción / Acción | Parámetros / Request Body | Response de ejemplo (JSON) + HTTP |
+|---|---|---|---|---|
+| `/plants` | POST | Crear planta propia | `name`, `species`, `acquisitionDate`, `nextWateringDate`, `humidity`, `profileId` | 201; recurso planta, fragmento `{"id":1}` |
+| `/tasks` | POST | Programar cuidado | `action`, `scheduledDate`, `plantId`, `profileId`, `humidity`, `notes` | 201; recurso tarea, fragmento `{"id":1}` |
+| `/tasks/{id}/complete` | PATCH | Completar cuidado | ID propio; cuerpo vacío permitido | 200; recurso actualizado; consultar esquema completo en OpenAPI |
+| `/iot/nodes` | POST | Registrar nodo vinculado | `nodeCode`, `plantId`, `profileId` | 201; nodo creado, fragmento `{"nodeCode":"SIM-001"}` |
+| `/iot/nodes/{nodeCode}/link-plant` | PATCH | Vincular nodo existente | `{"plantId":1}` | Recurso actualizado; confirmar código y esquema en OpenAPI de la versión publicada |
+| `/agent/conversations` | POST | Crear conversación | Sesión autenticada; sin datos personales arbitrarios | 201 `{"id":"<conversation-id>"}` |
+| `/agent/conversations/{id}/messages` | POST | Consultar al agente | `{"content":"How should I care for this plant?","plantId":1}` | Respuesta según contrato; en la prueba registrada: 502, código `GEMINI_UNAVAILABLE` |
+| `/plant-analyses` | POST | Enviar fotografía | `multipart/form-data`: parte `image`, `plantId` opcional y cabecera `Idempotency-Key` | 202; `{"id":"<analysis-id>","status":"<initial-status>"}`; consultar después su ID |
+| `/plant-analyses/{id}` | GET | Consultar estado | ID propio | 200; estado del análisis, fragmento `{"status":"FAILED"}` en fallo |
+| `/wallet/challenges` | POST | Solicitar desafío de firma | `{"address":"<public-address>","chainId":11155111}` | 200; desafío y mensaje a firmar; no enviar claves privadas |
+| `/wallet/verify` | POST | Verificar firma | `{"challengeId":"<id>","signature":"<signature>"}` | Resultado de vinculación; pendiente de prueba con billetera real |
+| `/capabilities` | GET | Consultar capacidades | Sin cuerpo | 200; fragmento `{"assistant":true,"rewards":false}`; habilitación no implica disponibilidad del proveedor |
 
-<table>
-  <thead>
-    <tr>
-      <th>Endpoint</th>
-      <th>Acciones soportadas</th>
-      <th>Parámetros</th>
-      <th>Ejemplo de Request</th>
-      <th>Ejemplo de Response</th>
-      <th>Documentación (URL)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>/plants</td>
-      <td>GET, POST, PUT, DELETE</td>
-      <td>id (path), userId, name, species, humidity, imageUrl</td>
-      <td><code>POST /plants</code><br>{ "name": "Cactus", "species": "Suculenta", "userId": 1 }</td>
-      <td>{ "id": 10, "name": "Cactus", "userId": 1 }</td>
-      <td>http://localhost:3000/api-docs</td>
-    </tr>
-    <tr>
-      <td>/tasks</td>
-      <td>GET, POST, PUT</td>
-      <td>userId, plantId, date, action</td>
-      <td><code>GET /tasks?userId=1</code></td>
-      <td>[{ "id": 3, "action": "Fertilizar", "date": "2025-05-17" }]</td>
-      <td>http://localhost:3000/api-docs</td>
-    </tr>
-    <tr>
-      <td>/users</td>
-      <td>GET, POST, PUT</td>
-      <td>id (path), email, password, name</td>
-      <td><code>POST /users</code><br>{ "email": "javier@example.com", "password": "123456" }</td>
-      <td>{ "id": 1, "name": "Javier", "email": "javier@example.com" }</td>
-      <td>http://localhost:3000/api-docs</td>
-    </tr>
-    <tr>
-      <td>/api/v1/profiles</td>
-      <td>Profiles</td>
-      <td>GET</td>
-      <td>Get all profiles</td>
-      <td>Ninguno</td>
-      <td><pre><code>{
-  "name": "Monstera Deliciosa",
-  "species": "Planta Trepadora",
-  "acquisitionDate": "2024-04-01",
-  "humidity": "Media",
-  "nextWateringDate": "2024-05-14",
-  "imageUrl": "https://static.wixstatic.com/media/b4df8d_29038c38771f4c67aa279995240d5717~mv2.jpg",
-  "notificationsEnabled": true,
-  "profileId": 1,
-  "id": 1
-}</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/profiles</td>
-      <td>Profiles</td>
-      <td>POST</td>
-      <td>Create a new profile</td>
-      <td>Body: profile data</td>
-      <td><pre><code>{
-  "id": 1,
-  "personName": "javier",
-  "subscriptionPLan": "PREMIUM",
-  "UserId": 1
-}</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/profiles/{profileId}</td>
-      <td>Profiles</td>
-      <td>GET</td>
-      <td>Get a profile by ID</td>
-      <td>Path: profileId</td>
-      <td><pre><code>{
-  "id": 1,
-  "personName": "javier",
-  "subscriptionPLan": "PREMIUM",
-  "UserId": 1
-}</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/tasks</td>
-      <td>Tasks</td>
-      <td>GET</td>
-      <td>Get all tasks</td>
-      <td>Ninguno</td>
-      <td><pre><code>[
-  {
-    "id": 1,
-    "date": "2025-06-16",
-    "action": "Regar planta",
-    "completed": false,
-    "plantId": 2
-  }
-]</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/tasks</td>
-      <td>Tasks</td>
-      <td>POST</td>
-      <td>Create a new task</td>
-      <td>Body: task data</td>
-      <td><pre><code>{
-  "id": 1,
-  "date": "2025-06-16",
-  "action": "Regar planta",
-  "completed": false,
-  "plantId": 2
-}</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/tasks/{taskId}</td>
-      <td>Tasks</td>
-      <td>DELETE</td>
-      <td>Delete task</td>
-      <td>Path: taskId</td>
-      <td><pre><code>Task with id successfully deleted</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/plants</td>
-      <td>Plants</td>
-      <td>POST</td>
-      <td>Create a new plant</td>
-      <td>Body: plant data</td>
-      <td><pre><code>{
-  "name": "Monstera Deliciosa",
-  "species": "Planta Trepadora",
-  "acquisitionDate": "2024-04-01",
-  "humidity": "Media",
-  "nextWateringDate": "2024-05-14",
-  "imageUrl": "https://static.wixstatic.com/media/b4df8d_29038c38771f4c67aa279995240d5717~mv2.jpg",
-  "notificationsEnabled": true,
-  "profileId": 1,
-  "id": 1
-}</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/plants/{plantId}</td>
-      <td>Plants</td>
-      <td>PUT</td>
-      <td>Update a plant</td>
-      <td>Path: plantId, Body: plant</td>
-      <td><pre><code>{
-  "name": "Monstera Deliciosa",
-  "species": "Planta Trepadora",
-  "acquisitionDate": "2024-04-01",
-  "humidity": "Media",
-  "nextWateringDate": "2024-05-14",
-  "imageUrl": "https://static.wixstatic.com/media/b4df8d_29038c38771f4c67aa279995240d5717~mv2.jpg",
-  "notificationsEnabled": true,
-  "profileId": 1,
-  "id": 1
-}</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/plants/{plantId}</td>
-      <td>Plants</td>
-      <td>DELETE</td>
-      <td>Delete plant</td>
-      <td>Path: plantId</td>
-      <td><pre><code>Plant with id successfully deleted</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/plants</td>
-      <td>Plants</td>
-      <td>GET</td>
-      <td>Get all plants</td>
-      <td>Ninguno</td>
-      <td><pre><code>[
-{
-    "name": "Monstera Deliciosa",
-    "species": "Planta Trepadora",
-    "acquisitionDate": "2024-04-01",
-    "humidity": "Media",
-    "nextWateringDate": "2024-05-14",
-    "imageUrl": "https://static.wixstatic.com/media/b4df8d_29038c38771f4c67aa279995240d5717~mv2.jpg",
-    "notificationsEnabled": true,
-    "profileId": 1,
-    "id": 1
-  }
-]</code></pre></td>
-    </tr>
-    <tr>
-      <td>/api/v1/profiles</td>
-      <td>Profiles</td>
-      <td>GET</td>
-      <td>Get all profiles</td>
-      <td>Ninguno</td>
-      <td>
-        {
-          "name": "Monstera Deliciosa",
-          "species": "Planta Tropical",
-          "humidity": "Media",
-          "nextWateringDate": "2024-08-01",
-          "imageUrl": "https://static.wixstatic.com/media/example.jpg",
-          "notificationsEnabled": true,
-          "profileId": 1,
-          "id": 1
-        }
-      </td>
-    </tr>
-    <tr>
-      <td>/api/v1/profiles</td>
-      <td>Profiles</td>
-      <td>POST</td>
-      <td>Create a new profile</td>
-      <td>Body: profile data</td>
-      <td>
-        {
-          "id": 1,
-          "personName": "javier",
-          "subscriptionPlan": "PREMIUM",
-          "userId": 1
-        }
-      </td>
-    </tr>
-    <tr>
-      <td>/api/v1/authentication/sign-up</td>
-      <td>Authentication</td>
-      <td>POST</td>
-      <td>Sign-up</td>
-      <td>Body: name, email, password, subscriptionPlan</td>
-      <td>
-        {
-          "name": "string",
-          "email": "string",
-          "password": "string",
-          "subscriptionPlan": "string"
-        }
-      </td>
-    </tr>
-    <tr>
-      <td>/api/v1/authentication/sign-in</td>
-      <td>Authentication</td>
-      <td>POST</td>
-      <td>Sign-in</td>
-      <td>Body: email, password</td>
-      <td>
-        {
-          "email": "string",
-          "password": "string"
-        }
-      </td>
-    </tr>
-  </tbody>
-</table>
+**OpenAPI / Swagger UI:** revisar configuración `springdoc` del commit publicado y registrar su URL accesible **[PEGAR URL VERIFICADA]**. No se encontró captura local de Swagger que pueda presentarse como evidencia. **Captura y commit de documentación:** **[AGREGAR DESPUÉS DE VERIFICAR]**. Los commits de 7.2.1.3 identifican la implementación consultada, no una publicación específica de Swagger.
 
 #### 7.2.1.7. Software Deployment Evidence for Sprint Review
 
-Durante este Sprint se realizo el despliegue al 100% del FrontEnd y de la Landing Page de NaturaTech
+| Producto | URL / proveedor | Evidencia disponible | Pendiente para entrega |
+|---|---|---|---|
+| Web App | https://plantsync-app.netlify.app | URL proporcionada por el equipo y usada en el contrato de integración | Captura Netlify con build, commit y fecha; E2E de navegador |
+| API | https://plantsync-backend.onrender.com | Pruebas HTTP registradas el 11/11/2026 | Captura Render con deployment y SHA de la versión revisada |
+| Base de datos | Aiven MySQL; conexión privada | Configuración del proyecto y confirmación del equipo | Captura sin credenciales, TLS, migraciones aplicadas y recuperación probada |
+| IoT | Simulador externo que consume la API | Código y configuración de simulación | Proceso ejecutándose, lectura reciente y recibos de comandos |
+| Web3 | Ethereum Sepolia, chain ID 11155111 | Contrato y adaptador en código; desafío de firma | Dirección del contrato y transacción confirmada verificable |
 
-FrontEnd:
-
-Configuración en vercel para el despliegue del FrontEnd:
-
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/DeployFrontEnd.jpeg" alt="execution frontend profiles" width="350">
-</p>
-
-LandingPage:
-
-Configuración en vercel para el despliegue de la Landing Page:
-
-<p align="center">
-  <img src="Images/cap7/EvidenceTesting/DeployLandingPage.jpeg" alt="execution frontend profiles" width="350">
-</p>
+GitHub Actions verifica código; Netlify construye el cliente desde su repositorio. No se afirma CD automático de Render, ya que la configuración revisada desactiva su disparador. Falta anexar capturas de paneles cloud: las imágenes C4 existentes no las reemplazan. Las variables privadas se documentan por nombre y propósito en los repositorios, nunca por valor.
 
 #### 7.2.1.8. Team Collaboration Insights during Sprint
 
-Se podra visualizar los commit y contribuciones hechas por los integrantes.
+La revisión identifica a `ALAYA1803` como autor de los commits recientes de frontend y backend, y a Rodrigo Alaya como autor del merge del informe del 12/11. En el historial previo aparecen otros identificadores, incluido `DekayTheOne`; falta confirmar su correspondencia con integrantes antes de atribuirles tareas. El trabajo de diseño, pruebas, comunicación y revisión no puede medirse únicamente por cantidad de commits.
 
-Report Insights:
+| Integrante | Evidencia individual TB2 disponible | Complemento requerido |
+|---|---|---|
+| Rodrigo Alaya Cabrera | Commits recientes de integración, correcciones y documentación; merge del informe | PRs revisados y segmento de exposición con timing |
+| Carlos Andrés Coca Lavado | Participación previa descrita en Student Outcome; no se identificó atribución individual TB2 verificable | Cuenta GitHub, cambios y exposición TB2 |
+| Jocelyn Damaly Almerco Rojas | Participación previa descrita en Student Outcome; no se identificó atribución individual TB2 verificable | Cuenta GitHub, cambios y exposición TB2 |
+| Ivan Jeanpierre La Madrid Lozano | Integrante registrado en portada; falta evidencia individual TB2 | Cuenta GitHub, artefactos y exposición TB2 |
+| Diego Sebastian Zuñiga Murillo | Integrante registrado en portada; falta evidencia individual TB2 | Cuenta GitHub, artefactos y exposición TB2 |
 
-<p align="center">
-  <img src="Images/cap7/insights/TB1/InsightsReport.png" alt="execution frontend profiles" width="350">
-</p>
+<p align="center"><img src="Images/insights/insight1.png" alt="GitHub Insights histórico del informe, no actualización TB2" width="650"></p>
 
-FrontEnd Insights:
-
-<p align="center">
-  <img src="Images/cap7/insights/TB1/InsightsFrontEnd.png" alt="execution frontend profiles" width="350">
-</p>
-
-BackEnd Insights:
-
-<p align="center">
-  <img src="Images/cap7/insights/TB1/InsightsBackEnd.png" alt="execution frontend profiles" width="350">
-</p>
-
-Landing Page Insights:
-
-<p align="center">
-  <img src="Images/cap7/insights/TB1/InsightsLanding.png" alt="execution frontend profiles" width="350">
-</p>
+La captura corresponde a la evidencia histórica ya incluida. Para TB2 se debe agregar un corte de Contributors/Pulse que muestre el intervalo de semanas 8–12 y los repositorios pertinentes, sin reasignar autorías ni inventar revisiones.
 
 ## 7.3. Validation Interviews
+
+**Estado:** el equipo confirmó que las entrevistas TB2 aún no cuentan con registros reales. Esta sección contiene el protocolo y seis fichas guía —tres por segmento— para conducirlas. Los textos de resultados están identificados como **ejemplos orientativos**, no como testimonios recogidos. Deben reemplazarse con observaciones, citas consentidas y tiempos de las grabaciones antes de entregar resultados de validación.
 
 ### 7.3.1. Diseño de Entrevistas
 
@@ -6869,7 +6248,7 @@ Preguntas para personas con experiencia en el cuidado de plantas en el hogar:
 8. ¿El control de actuadores con modo automático (según umbrales por planta) y manual te da la flexibilidad que buscas? ¿Agregarías algún modo adicional?
 9. ¿Te parece útil que el dispositivo tenga una pantalla LCD física para leer métricas sin abrir la app, y botones para cambiar modos localmente?
 10. ¿Qué funcionalidad añadirías para llevar el monitoreo a un nivel más profesional?
-11. ¿Recomendarías NaturaTech a otros aficionados avanzados? ¿Por qué?
+11. ¿Recomendarías PlantSync a otros aficionados avanzados? ¿Por qué?
 
 Preguntas para personas con poca experiencia o iniciantes en el cuidado de plantas en el hogar:
 
@@ -6885,7 +6264,6 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
 10. ¿Qué fue lo que más te gustó de la aplicación?
 11. ¿Hay algo que te pareció complicado o confuso?
 12. ¿La recomendarías a alguien que está empezando como tú?
-
 
 
 ### 7.3.2. Registro de Entrevistas
@@ -6928,7 +6306,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-  <img src="Images/cap7/entrevistadevalidacion/entrevista1.png" alt="Screenshot Entrevista 2" width="1000">
+  <img src="images/entrevistadevalidacion/entrevista1.png" alt="Screenshot Entrevista 2" width="1000">
     </td>
   </tr>
 </table>
@@ -7010,7 +6388,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-  <img src="Images/cap7/entrevistadevalidacion/Entrevista Principiantes 1.png" alt="Screenshot Entrevista 2" width="1000">
+  <img src="images/entrevistadevalidacion/Entrevista Principiantes 1.png" alt="Screenshot Entrevista 2" width="1000">
     </td>
   </tr>
 </table>
@@ -7134,7 +6512,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="Images/cap7/entrevistadevalidacion/EntrevistaAppIoTExperto1.png" alt="Entrevista de la aplicación móvil con el primer experto en plantas" width="600">
+<img src="images/entrevistadevalidacion/EntrevistaAppIoTExperto1.png" alt="Entrevista de la aplicación móvil con el primer experto en plantas" width="600">
     </td>
   </tr>
 </table>
@@ -7171,7 +6549,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="Images/cap7/entrevistadevalidacion/EntrevistaAppIoTExperto2.png" alt="Entrevista de la aplicación móvil con el segundo experto en plantas" width="600">
+<img src="images/entrevistadevalidacion/EntrevistaAppIoTExperto2.png" alt="Entrevista de la aplicación móvil con el segundo experto en plantas" width="600">
     </td>
   </tr>
 </table>
@@ -7210,7 +6588,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="Images/cap7/entrevistadevalidacion/EntrevistaAppIoTPrincipiante1.jpeg" alt="Entrevista de la aplicación móvil con el primer principiante en plantas" width="600">
+<img src="images/entrevistadevalidacion/EntrevistaAppIoTPrincipiante1.jpeg" alt="Entrevista de la aplicación móvil con el primer principiante en plantas" width="600">
     </td>
   </tr>
 </table>
@@ -7248,298 +6626,70 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="Images/cap7/entrevistadevalidacion/EntrevistaAppIoTPrincipiante2.jpeg" alt="Entrevista de la aplicación móvil con el primer principiante en plantas" width="600">
+<img src="images/entrevistadevalidacion/EntrevistaAppIoTPrincipiante2.jpeg" alt="Entrevista de la aplicación móvil con el primer principiante en plantas" width="600">
     </td>
   </tr>
 </table>
 
-
-  
-
 ### 7.3.3. Evaluaciones según heurísticas
 
-<h4>UX Heuristics & Principles Evaluation</h4>
+**UX Heuristics & Principles Evaluation — Usability – Inclusive Design – Information Architecture**
 
-**Usability – Inclusive Design – Information Architecture**
+**CARRERA:** Ingeniería de Software. **CURSO:** Arquitecturas de Software Emergentes. **SECCIÓN:** 9077. **PROFESOR:** Jara Palacios, Marino Humberto. **AUDITOR:** revisión documental de NaturaTech; integrantes evaluadores por registrar al ejecutar la sesión. **CLIENTE(S):** participantes TB2 por registrar.
 
-| Aspecto | Detalle |
-|---------|---------|
-| **CARRERA** | Ingeniería de Software |
-| **CURSO** | Arquitecturas De Software Emergentes |
-| **SECCIÓN** | 1ASI0728 |
-| **AUDITOR** | NaturaTech Team |
-| **CLIENTE(S)** | Agricultores y técnicos agrícolas participantes en sesiones de validación |
+**SITE o APP A EVALUAR:** PlantSync Web App, sus diseños y la evidencia técnica registrada. **TAREAS A EVALUAR incluidas:** acceso, primera planta, creación de cuidados, vinculación de nodo, recuperación del asistente/análisis y comprensión de requisitos de recompensas. **No incluidas:** evaluación de una app móvil ejecutable, precisión clínica/botánica de IA, hardware físico, treinta días de seguimiento y éxito de una transacción Web3 real.
 
----
+Esta es una evaluación preliminar basada en revisión técnica y de diseño, no una lista de hallazgos obtenidos de entrevistas inexistentes. La severidad expresa impacto; no se reduce a 1 o 2 para producir una valoración positiva.
 
-<h4>SITE o APP A EVALUAR</h4>
-
-**Landing Page:** NaturaTech - Solución IoT para monitoreo inteligente de plantas  
-**Aplicaciones Web:** Dashboard de monitoreo, Panel de control de sensores  
-**Aplicaciones Móviles:** App móvil de monitoreo en tiempo real
-
----
-
-<h4>TAREAS A EVALUAR</h4>
-
-El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
-
-1. Registro de un nuevo usuario (agricultor)
-2. Configuración de un dispositivo IoT (sensor) en la aplicación
-3. Visualización de métricas en tiempo real (humedad, temperatura, pH)
-4. Búsqueda y filtrado de datos históricos de sensores
-5. Generación de reportes personalizados
-6. Recepción y gestión de alertas automáticas
-7. Navegación entre vistas de múltiples plantas/espacios
-8. Acceso a guías y recomendaciones de cuidado
-9. Descarga y exportación de datos en formato CSV/PDF
-10. Configuración de preferencias de usuario y notificaciones
-
-No están incluidas en esta versión de la evaluación las siguientes tareas:
-
-1. Integración con sistemas de riego automático
-2. Análisis predictivo avanzado con machine learning
-3. Gestión de múltiples usuarios por cuenta (colaboradores)
-4. Sincronización con servicios de terceros
-5. Administración de suscripciones y planes premium
-
----
-
-<h4>ESCALA DE SEVERIDAD</h4>
-
-Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
+**ESCALA DE SEVERIDAD**
 
 | Nivel | Descripción |
-|-------|-------------|
-| **1** | **Problema superficial:** Puede ser fácilmente superado por el usuario u ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
-| **2** | **Problema menor:** Puede ocurrir un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente release. |
-| **3** | **Problema mayor:** Ocurre frecuentemente o los usuarios no son capaces de resolverlo. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
-| **4** | **Problema muy grave:** Un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+|---|---|
+| 1 | Problema superficial o poco frecuente; corrección si hay disponibilidad |
+| 2 | Problema menor, superable; prioridad baja para el siguiente release |
+| 3 | Problema mayor, frecuente o difícil de resolver; prioridad alta |
+| 4 | Problema muy grave que impide continuar; corregir antes del lanzamiento del flujo afectado |
 
----
+**TABLA RESUMEN**
 
-<h4>TABLA RESUMEN</h4>
+| # | Problema | Escala de severidad | Heurística / Principio violado |
+|---|---|---|---|
+| H01 | Cuenta nueva sin acceso claro a creación, reportado antes de la corrección de onboarding | 4 | Usability: control y libertad; Information Architecture: usabilidad |
+| H02 | El asistente y el análisis no completan su resultado por fallo del proveedor en la prueba registrada | 4 | Usability: recuperación ante errores y visibilidad del estado |
+| H03 | Omitir próximo riego provocaba error 500 al crear planta | 3 | Usability: prevención y explicación de errores |
+| H04 | Vincular nodo puede interpretarse como tener telemetría activa si no se diferencia su estado | 3 | Information Architecture: claridad; Usability: correspondencia con el mundo real — riesgo por validar |
+| H05 | No se cuenta con medición de contraste, teclado y foco de los recorridos completos | Por determinar | Inclusive Design: experiencia comparable — verificación pendiente, no incumplimiento confirmado |
 
-| # | Problema | Escala de Severidad | Heurística/Principio Violada(o) |
-|---|----------|---------------------|--------------------------------|
-| 1 | No hay un botón visible para regresar al dashboard desde la vista de detalle de sensores | 3 | Usability: Libertad y control del usuario |
-| 2 | Las unidades de medida (°C, %, ppm) no están claramente especificadas en algunos gráficos | 2 | Information Architecture: ¿Es comprensible? |
-| 3 | Las leyendas de los gráficos de tendencias utilizan colores sin suficiente contraste | 3 | Inclusive Design: Accesibilidad visual |
-| 4 | El formulario de configuración de alertas no valida los valores mínimos y máximos en tiempo real | 2 | Usability: Prevención de errores |
-| 5 | Falta información de contexto sobre qué significan los rangos de pH recomendados para diferentes plantas | 3 | Information Architecture: ¿Es findable? |
-| 6 | Los mensajes de error al fallar la conexión con un sensor no sugieren acciones correctivas | 3 | Usability: Reconocimiento de errores y recuperación |
-| 7 | La aplicación móvil no muestra indicadores visuales claros del estado de conectividad del dispositivo IoT | 3 | Usability: Visibilidad del estado del sistema |
-| 8 | Las imágenes de plantas en la galería de guías de cuidado no tienen atributo "alt" | 3 | Inclusive Design: Proporciona experiencias comparables |
-| 9 | El campo de búsqueda de plantas históricas no ofrece autocompletado ni sugerencias | 2 | Usability: Flexibilidad y eficiencia |
-| 10 | Los estilos de botones principales y secundarios no son visualmente diferenciables | 2 | Usability: Consistencia y estándares |
+**DESCRIPCIÓN DE PROBLEMAS**
 
----
+**H01 — Severidad 4.** El usuario había reportado listas vacías sin botones/formularios para crear datos, lo que bloqueaba el inicio. El código actualizado añade CTAs y modales. Referencia de diseño: `Images/mockups/DashBoard_Plantas.png`, presentada en 7.2.1.5; no representa una captura del fallo. **Recomendación y cierre:** grabar con cuenta nueva los accesos “Agregar mi primera planta”, “Vincular nuevo dispositivo” y “Crear tarea”, y demostrar persistencia. Estado: corregido en código, pendiente de validación visual desplegada.
 
-<h4>DESCRIPCIÓN DETALLADA DE PROBLEMAS</h4>
+**H02 — Severidad 4.** Se registró `GEMINI_UNAVAILABLE` y un análisis terminado en fallo. La existencia de un formulario de carga no resuelve la interrupción. Referencia conceptual: `Images/mockups/chatbot1.png`. **Recomendación y cierre:** corregir credenciales/configuración, comunicar un error seguro, conservar contexto y ofrecer reintento explícito; comprobar consulta y fotografía real. No hay screenshot del error disponible en `Images/`; debe capturarse durante el Sprint Review.
 
-<h5>PROBLEMA #1: No hay un botón visible para regresar al dashboard desde la vista de detalle de sensores</h5>
+**H03 — Severidad 3.** La API publicada devolvía 500 al omitir próximo riego; el formulario ahora lo hace visible y el backend tiene una corrección. Referencia de diseño: `Images/mockups/addplant.png`. **Recomendación y cierre:** desplegar la corrección y probar fecha válida, ausencia y formato inválido; devolver validación comprensible y conservar datos.
 
-**Severidad:** 3  
-**Heurística Violada:** Usability - Libertad y control del usuario
+**H04 — Severidad propuesta 3, pendiente de observación.** Registrar `SIM-001` no inicia el proceso que envía lecturas. Referencia de diseño: `Images/mockups/mobile/iot_connection.png`. **Recomendación:** separar vinculación, última comunicación y antigüedad de lectura; no anunciar una orden como ejecutada antes del recibo. Confirmar esta interpretación con participantes expertos.
 
-<h5>Problema</h5>
+**H05 — Sin severidad asignada.** Los diseños no permiten certificar accesibilidad del DOM final. **Recomendación:** medir contraste, navegar solo con teclado, comprobar foco en modales y lectura de errores; registrar criterio WCAG, componente, evidencia y severidad únicamente si se detecta una barrera.
 
-Cuando el usuario accede a la vista detallada de un sensor específico para revisar histórico o configurar alertas, no existe un botón o control claramente visible que le permita regresar al dashboard principal. El usuario debe utilizar el botón de atrás del navegador o cerrar la vista, lo que interrumpe la fluidez de la experiencia y puede causar pérdida de datos no guardados en formularios.
-
-**Ubicación:** Landing Page → Dashboard → Detalle de Sensor (sin opción clara de regreso)
-
-<h5>Recomendación</h5>
-
-Implementar un botón de navegación "Volver al Dashboard" en la parte superior izquierda de la vista de detalle, o incluir una barra de navegación consistente que permita al usuario transitar libremente entre vistas. Utilizar iconografía estándar (flecha hacia atrás o ícono de "home") para que sea reconocible inmediatamente.
-
----
-
-<h5>PROBLEMA #2: Las unidades de medida no están claramente especificadas en algunos gráficos</h5>
-
-**Severidad:** 2  
-**Heurística Violada:** Information Architecture - ¿Es comprensible?
-
-<h5>Problema</h5>
-
-En los gráficos de tendencias de humedad y temperatura, las etiquetas del eje Y no siempre incluyen la unidad de medida (°C, %, ppm). Aunque algunos usuarios pueden inferirlo por contexto, usuarios nuevos o aquellos sin experiencia técnica pueden confundirse sobre qué representa exactamente cada valor mostrado.
-
-**Ubicación:** Dashboard → Gráficos de Tendencias; App Móvil → Vista de Métricas en Tiempo Real
-
-<h5>Recomendación</h5>
-
-Añadir etiquetas claras de unidades de medida a todos los ejes de gráficos. Por ejemplo: "Temperatura (°C)", "Humedad Relativa (%)", "Conductividad Eléctrica (dS/m)". Considerar incluir también un tooltip informativo al pasar el cursor sobre el eje.
-
----
-
-<h5>PROBLEMA #3: Las leyendas de gráficos de tendencias utilizan colores sin suficiente contraste</h5>
-
-**Severidad:** 3  
-**Heurística Violada:** Inclusive Design - Accesibilidad visual
-
-<h5>Problema</h5>
-
-Algunos de los colores utilizados en las leyendas de los gráficos de tendencias (especialmente en líneas de datos secundarias) no cumplen con el estándar WCAG AA de contraste mínimo 4.5:1 para texto pequeño. Usuarios con daltonismo o baja visión tienen dificultad para distinguir entre serie de datos, especialmente en dispositivos móviles o pantallas con brillo bajo.
-
-**Ubicación:** Dashboard → Gráficos; App Móvil → Visualización de múltiples plantas simultáneamente
-
-<h5>Recomendación</h5>
-
-Revisar la paleta de colores utilizada y asegurar que todos los colores cumplan con WCAG AA mínimo. Considerar la inclusión de patrones o texturas adicionales además de color para diferenciar series de datos. Realizar pruebas con simuladores de daltonismo (como Coblis) para validar la accesibilidad.
-
----
-
-<h5>PROBLEMA #4: El formulario de configuración de alertas no valida valores en tiempo real</h5>
-
-**Severidad:** 2  
-**Heurística Violada:** Usability - Prevención de errores
-
-<h5>Problema</h5>
-
-Al configurar alertas personalizadas, el usuario debe completar campos para temperatura mínima y máxima. Sin embargo, el sistema solo valida estos valores después de presionar "Guardar", permitiendo configuraciones inválidas (como temperatura mínima mayor que máxima). Esto obliga al usuario a completar el flujo nuevamente después de recibir el error.
-
-**Ubicación:** Dashboard → Configuración de Alertas; App Móvil → Ajustes de Notificaciones
-
-<h5>Recomendación</h5>
-
-Implementar validación en tiempo real mientras el usuario introduce valores. Mostrar un mensaje de advertencia inmediatamente si detecta valores inconsistentes (ej: "La temperatura mínima no puede ser mayor que la máxima"). Deshabilitar el botón "Guardar" hasta que todos los valores sean válidos.
-
----
-
-<h5>PROBLEMA #5: Falta contexto sobre rangos de pH recomendados para diferentes plantas</h5>
-
-**Severidad:** 3  
-**Heurística Violada:** Information Architecture - ¿Es findable?
-
-<h5>Problema</h5>
-
-Aunque la aplicación muestra el valor actual de pH del suelo en tiempo real, no hay información accesible desde la interfaz que indique cuáles son los rangos óptimos de pH para la planta específica que el usuario está monitoreando. Los usuarios deben buscar esta información en fuentes externas, lo que reduce la utilidad de la solución como herramienta educativa.
-
-**Ubicación:** Dashboard → Vista de Planta; App Móvil → Tarjeta de pH
-
-<h5>Recomendación</h5>
-
-Incluir un ícono informativo (?) junto al valor de pH que al hacer clic despliegue información como: "Rango óptimo para [Nombre de Planta]: 6.0 - 7.0". Alternativamente, integrar esta información en la sección de "Guías de Cuidado" asociada a cada planta, con navegación clara desde la métrica hacia la guía.
-
----
-
-<h5>PROBLEMA #6: Mensajes de error no sugieren acciones correctivas</h5>
-
-**Severidad:** 3  
-**Heurística Violada:** Usability - Reconocimiento de errores y recuperación
-
-<h5>Problema</h5>
-
-Cuando la conexión con un dispositivo IoT se pierde, el sistema muestra un mensaje genérico como "Error de conexión" o "No se pudo sincronizar datos". Estos mensajes no ofrecen orientación al usuario sobre por qué ocurrió el problema o qué pasos específicos tomar para resolverlo (verificar conexión WiFi, reiniciar el dispositivo, etc.).
-
-**Ubicación:** Dashboard → Estado del Dispositivo; App Móvil → Notificación de Desconexión
-
-<h5>Recomendación</h5>
-
-Mejorar los mensajes de error para incluir: (1) explicación clara del problema, (2) causas probables, (3) pasos de resolución específicos. Por ejemplo: "El sensor no responde. Verifique que: el dispositivo está encendido, conectado a WiFi con SSID 'YourNetwork', y está a menos de 10 metros del router. Intente reiniciar el sensor si el problema persiste."
-
----
-
-<h5>PROBLEMA #7: Falta indicadores visuales claros del estado de conectividad del dispositivo IoT</h5>
-
-**Severidad:** 3  
-**Heurística Violada:** Usability - Visibilidad del estado del sistema
-
-<h5>Problema</h5>
-
-En la aplicación móvil, no hay una indicación visual consistente y evidente que muestre el estado de conectividad de cada sensor. El usuario debe inferir el estado basándose en la presencia o ausencia de datos, lo que puede llevar a confusion sobre si los datos son recientes o desactualizados, especialmente durante períodos sin cambios en las métricas.
-
-**Ubicación:** App Móvil → Tarjetas de Plantas/Sensores; Dashboard Web → Vista de Dispositivos
-
-<h5>Recomendación</h5>
-
-Implementar indicadores visuales claros como: (1) un semáforo de colores (verde = conectado, amarillo = desconectado recientemente, rojo = offline), (2) un ícono de WiFi con variación de intensidad, o (3) una etiqueta de texto con timestamp de última sincronización ("Actualizado hace 2 minutos"). Estos indicadores deben ser prominentes y actualizarse en tiempo real.
-
----
-
-<h5>PROBLEMA #8: Las imágenes de plantas no tienen atributo "alt"</h5>
-
-**Severidad:** 3  
-**Heurística Violada:** Inclusive Design - Proporciona experiencias comparables
-
-<h5>Problema</h5>
-
-En la galería de guías de cuidado y en las tarjetas de plantas del dashboard, las imágenes utilizadas para identificar plantas no incluyen atributo "alt" (texto alternativo). Usuarios que utilizan lectores de pantalla no pueden identificar qué planta se está mostrando, lo que hace la aplicación inaccesible para personas con discapacidad visual.
-
-**Ubicación:** Landing Page → Galería de Plantas; Dashboard → Catálogo de Plantas; App Móvil → Vista de Identidad de Planta
-
-<h5>Recomendación</h5>
-
-Añadir atributos "alt" descriptivos a todas las imágenes. Ejemplo: `alt="Planta de Tomate con flores amarillas"` o `alt="Sensor de humedad de suelo colocado en maceta"`. El texto debe ser conciso pero descriptivo, permitiendo que usuarios de lectores de pantalla comprendan completamente el contenido.
-
----
-
-<h5>PROBLEMA #9: Campo de búsqueda no ofrece autocompletado ni sugerencias</h5>
-
-**Severidad:** 2  
-**Heurística Violada:** Usability - Flexibilidad y eficiencia
-
-<h5>Problema</h5>
-
-Al buscar plantas o históricos en la base de datos, el campo de búsqueda es un input de texto simple sin autocompletado, sugerencias de coincidencia o historial de búsquedas previas. Usuarios que no recuerdan exactamente el nombre de una planta o sensor deben escribir toda la búsqueda correctamente, lo que reduce la eficiencia especialmente en dispositivos móviles.
-
-**Ubicación:** Dashboard → Campo de Búsqueda; App Móvil → Búsqueda de Datos Históricos
-
-<h5>Recomendación</h5>
-
-Implementar un sistema de autocompletado que sugiera opciones mientras el usuario escribe (ej: empieza a escribir "to" y sugiere "Tomate", "Tomillo"). Incluir un historial de búsquedas recientes que el usuario pueda seleccionar con un clic. Considerar búsqueda difusa (fuzzy search) para tolerar pequeños errores de escritura.
-
----
-
-<h5>PROBLEMA #10: Los estilos de botones principales y secundarios no son diferenciables</h5>
-
-**Severidad:** 2  
-**Heurística Violada:** Usability - Consistencia y estándares
-
-<h5>Problema</h5>
-
-En varios formularios y vistas, los botones principales (como "Guardar" o "Enviar") y los botones secundarios (como "Cancelar") tienen estilos visuales muy similares, lo que puede causar que usuarios seleccionen accidentalmente la opción incorrecta. Esta inconsistencia en la jerarquía visual viola los estándares de diseño de interfaz.
-
-**Ubicación:** Dashboard → Formularios de Configuración; App Móvil → Diálogos de Confirmación
-
-<h5>Recomendación</h5>
-
-Establecer una jerarquía visual clara entre botones:
-- **Botón primario:** Color de marca (ej: verde), relleno sólido, texto blanco, sombra sutil
-- **Botón secundario:** Borde únicamente, color de texto neutral, sin relleno
-- **Botón de peligro (delete):** Color rojo, relleno sólido, para acciones destructivas
-
-Documentar estas decisiones en el Design System/Style Guide y aplicarlas consistentemente en toda la solución.
-
----
-
-<h4>CONCLUSIONES Y PRÓXIMOS PASOS</h4>
-
-De los 10 problemas identificados, **7 se clasifican con severidad 3** (mayor) y requieren atención prioritaria antes del siguiente release. Los problemas con mayor impacto en la experiencia del usuario son:
-
-- **Libertad de navegación** (Problema #1): Afecta la fluidez de uso
-- **Accesibilidad visual** (Problema #3): Excluye usuarios con discapacidad visual
-- **Contexto de información** (Problema #5): Reduce utilidad educativa
-- **Recuperación de errores** (Problema #6): Frustra a usuarios con problemas técnicos
-- **Visibilidad del estado** (Problema #7): Genera incertidumbre sobre datos
-- **Accesibilidad para lectores de pantalla** (Problema #8): Incumple normativas de accesibilidad
-- **Jerarquía visual** (Problema #10): Aumenta riesgo de errores del usuario
-
-Se recomienda priorizar la resolución de estos problemas en el siguiente sprint, especialmente los relacionados con **accesibilidad (inclusivity)** ya que son requisitos normativos.
-
+<p align="center"><img src="Images/mockups/addplant.png" alt="Referencia de diseño del formulario de planta para evaluar H03" width="650"></p>
+<p align="center"><img src="Images/mockups/mobile/iot_connection.png" alt="Referencia móvil de vinculación IoT para discutir claridad de estados" width="300"></p>
 
 ## 7.4. Video About-the-Product
 
-Video de presentación del producto NaturaTech, que resume la propuesta de valor, los flujos principales de usuario (web, móvil e IoT) y la arquitectura de la solución.
+El video presentará el problema de organizar cuidados, la propuesta de PlantSync y un recorrido comprensible para ambos segmentos. El tono será cercano y concreto, con subtítulos y texto legible. El modelo de negocio se explicará conforme a los planes del informe, sin presentar cobros ni resultados ambientales no verificados. Los testimonios se incorporarán únicamente después de las entrevistas y con consentimiento.
 
-| Description | Details |
-|-------------|---------|
-| **Duración** | _Por completar_ |
-| **URL Microsoft** | _Por completar_ |
-| **URL YouTube** | _Por completar_ |
-| **Imagen** | _Por completar_ |
+**Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20PRODUCT%20-%20NATURATECH.mp4?d=w273c141c09274f70a5dda85fb7e3caf9&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kZ4H0j"**. 
 
+| Tiempo propuesto | Contenido | Evidencia a mostrar |
+|---|---|---|
+| 00:00:00–00:00:20 | Problema y segmentos | Rutina de cuidados y propuesta de valor |
+| 00:00:20–00:00:55 | Primer uso | Registro, planta y tarea con interfaz real |
+| 00:00:55–00:01:25 | Capacidades emergentes | IA, dispositivo y recompensas; diferenciar lo operativo de la visión de producto |
+| 00:01:25–00:01:45 | Valor percibido | Testimonio autorizado si ya existe; de lo contrario, explicación del beneficio esperado |
+| 00:01:45–00:02:00 | Modelo de negocio y CTA | Planes del proyecto y acceso a la aplicación |
 
-<div style="break-after: page;"></div>
+Duración objetivo: **02:00**, dentro del rango solicitado; los tiempos son pauta de edición, no timings de un archivo existente. Como referencia visual se conserva el dashboard de 7.2.1.5; no se etiqueta como fotograma del video.
 
 # Conclusiones
 A partir del desarrollo del documento, se puede concluir que el proyecto propone una solución con un objetivo definido y con posibilidades concretas de generar un impacto positivo en el cuidado de las plantas y la sostenibilidad ambiental. La propuesta va más allá de realizar un simple seguimiento de las especies, ya que contempla aspectos como el registro y manejo de información, el análisis de las condiciones del entorno y el uso de herramientas inteligentes para facilitar la toma de decisiones. De esta manera, el sistema adquiere tanto un valor académico como práctico, debido a que busca facilitar la experiencia del usuario y contribuir a un mejor cuidado de las plantas.
@@ -7548,28 +6698,68 @@ De igual manera, la organización planteada para el sistema demuestra un adecuad
 
 Finalmente, el uso de tecnologías como la inteligencia artificial y el análisis de datos constituye uno de los aspectos más relevantes de la propuesta. Estas herramientas permiten aprovechar la información disponible para identificar determinadas condiciones, ofrecer recomendaciones que respondan a las necesidades de cada planta y brindar un mayor apoyo al usuario al momento de tomar decisiones. En consecuencia, el proyecto no se limita a funcionar como un mecanismo de monitoreo, sino que plantea una solución con características inteligentes que puede contribuir a automatizar determinadas tareas y, a la vez, fomentar prácticas más adecuadas y sostenibles en el cuidado de las plantas.
 
+## Conclusiones y recomendaciones TB2
+
+El avance convierte parte de la propuesta de los capítulos I–VI en una aplicación web conectada con una API y persistencia cloud. Las pruebas HTTP acreditan registro, acceso y creación de recursos básicos. Esto demuestra viabilidad técnica inicial para organizar cuidados, pero no demuestra todavía que los usuarios olviden menos tareas, que sus plantas mejoren ni que exista demanda de pago.
+
+| Planteamiento Lean UX | Resultado contrastable al corte | Conclusión / siguiente experimento |
+|---|---|---|
+| El principiante necesita orientación comprensible para comenzar | Onboarding y formularios implementados; registro y creación comprobados por HTTP | Evaluar con José como arquetipo y participantes del segmento; medir éxito sin ayuda |
+| La persona experimentada necesita organizar cuidados y consultar información | Tareas, plantas e historial contemplados en diseño y código | Evaluar con el arquetipo Mariana y tareas de colección; medir localización, tiempo y errores |
+| La inteligencia y telemetría pueden apoyar decisiones | Adaptadores implementados; falla de Gemini registrada y ciclo IoT completo pendiente | No aceptar aún la hipótesis: validar proveedor, lectura reciente y comprensión del resultado |
+| Las recompensas pueden motivar continuidad | Flujo de requisitos y desafío de firma disponibles | Validar firma, contrato y seguimiento; no atribuir adherencia de 30 días a una demostración corta |
+
+Para Sprint 2 se prioriza: resolver y volver a probar Gemini; ejecutar el simulador con autenticación, telemetría y recibos; completar Rabby/Sepolia; correr migraciones sobre MySQL; realizar E2E de navegador y revisión accesible; publicar evidencia del commit desplegado. En producto, realizar las seis entrevistas, analizar también comentarios negativos y decidir mejoras según impacto. La cobertura técnica de 85,47 % es un indicador de pruebas de instrucciones, no un porcentaje de producto terminado.
+
+Las conclusiones generales anteriores expresan el potencial de la solución. Las conclusiones TB2 limitan las afirmaciones de logro a la evidencia presentada y dejan abiertas las hipótesis de valor que necesitan observación de usuarios.
+
+## Video About-the-Team
+
+**Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20TEAM%20-%20NATURATECH.mp4?d=w52af4ade7a1b4f47bd02ccf2fee76768&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uu0wpk"**.
+
+
+
+| Tiempo propuesto | Participación | Contenido |
+|---|---|---|
+| 00:00:00–00:01:00 | Equipo | Problema, segmentos y propuesta PlantSync |
+| 00:01:00–00:02:30 | Equipo | Evolución del diseño a la implementación; arquitectura y contratos |
+| 00:02:30–00:04:00 | Equipo | Qué funcionó, fallos encontrados y límites de la evidencia |
+| 00:04:00–00:05:00 | Equipo | Acuerdos de mejora para Sprint 2 y organización del trabajo |
+| 00:05:00–00:06:00 | Rodrigo Alaya Cabrera | Aporte personal y evidencia seleccionada |
+| 00:06:00–00:07:00 | Carlos Andrés Coca Lavado | Aporte personal y evidencia seleccionada |
+| 00:07:00–00:08:00 | Jocelyn Damaly Almerco Rojas | Aporte personal y evidencia seleccionada |
+| 00:08:00–00:09:00 | Ivan Jeanpierre La Madrid Lozano | Aporte personal y evidencia seleccionada |
+| 00:09:00–00:10:00 | Diego Sebastian Zuñiga Murillo | Aporte personal y evidencia seleccionada |
+
 # Bibliografía
 
-- ISO/IEC/IEEE 42010:2011. Systems and software engineering — Architecture description.
-- Cohn, M. User Stories Applied: For Agile Software Development. Addison-Wesley, 2004.
-- Evans, E. Domain-Driven Design: Tackling Complexity in the Heart of Software. Addison-Wesley, 2003.
-- Nielsen, J. Usability Engineering. Morgan Kaufmann, 1993.
-- Microsoft Learn. Design thinking and UX best practices for product teams.
-- Universidad Peruana de Ciencias Aplicadas. Guías del curso de Arquitecturas de Software Emergentes.
+Cervantes, H., & Kazman, R. (2016). *Designing software architectures: A practical approach*. Addison-Wesley Professional. https://www.informit.com/store/designing-software-architectures-a-practical-approach-9780134390857
+
+Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/en/v1.0.0/
+
+Driessen, V. (2010, 5 de enero). *A successful Git branching model*. https://nvie.com/posts/a-successful-git-branching-model/
+
+Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley Professional. https://www.domainlanguage.com/ddd/
+
+Google. (s. f.). *Gemini API documentation*. https://ai.google.dev/gemini-api/docs
+
+Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O’Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
+
+Nielsen, J. (1994, 24 de abril). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+Preston-Werner, T. (s. f.). *Semantic versioning 2.0.0*. https://semver.org/spec/v2.0.0.html
+
+Universidad Peruana de Ciencias Aplicadas. (2026). *Trabajo final: 1ASI0728 Arquitecturas de Software Emergentes, 2026-20* [Enunciado del curso, versión 1.0]. Documento proporcionado por el equipo; archivo `Trabajo Final_1ASI0728_202620.md`.
+
+World Wide Web Consortium. (2024, 12 de diciembre). *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/2024/REC-WCAG22-20241212/
+
+NaturaTech. (2026). *NaturaTech-report* [Repositorio de informe]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-report
+
+NaturaTech. (2026). *NaturaTech-web-app* [Código fuente]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-app
+
+NaturaTech. (2026). *NaturaTech-web-service* [Código fuente]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-service
+
+Las fuentes del dominio botánico requieren incorporarse junto con las recomendaciones concretas que respalden. En este corte no se afirma exactitud diagnóstica ni se presentan resultados ambientales como hechos medidos.
 
 # Anexos
 
-## Anexo A: Evidencias del proceso de diseño
-- Wireframes y mockups de la solución web, móvil e IoT.
-- Diagramas de arquitectura, EventStorming y bounded contexts.
-- Capturas de prototipos y esquemas de navegación.
-
-## Anexo B: Evidencias de colaboración y control de versiones
-- Repositorio del proyecto en GitHub.
-- Registro de commits, pull requests y avances del equipo.
-- Evidencias del trabajo colaborativo durante el sprint inicial.
-
-## Anexo C: Material complementario del producto
-- Descripción del flujo principal de usuario.
-- Resumen funcional y técnico de PlantSync.
-- Recursos visuales utilizados en la presentación final del proyecto.
