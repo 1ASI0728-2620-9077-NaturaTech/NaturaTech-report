@@ -20,7 +20,7 @@ NRC
 **Informe del Trabajo Final**
 
 
-Docente: 
+Docente:
 
 **Jara Palacios, Marino Humberto**
 
@@ -28,7 +28,7 @@ Equipo:
 
 **NaturaTech**
 
-Proyecto: 
+Proyecto:
 
 **PlantSync**
 
@@ -68,7 +68,7 @@ Integrantes
 </table>
 
 <br>
-  
+
 **Fecha de publicación:** septiembre de 2026
 
 **Período 202620**
@@ -99,11 +99,15 @@ Integrantes
 | 0.15 | 24/09/2026 | Rodrigo Alaya Cabrera | Diseño de wireframes, mockups y user flows para Landing Page, Web App, Mobile App e IoT |
 | 0.16 | 2/10/2026 | - | Desarrollo de prototipos de aplicaciones e integración del diseño UI/UX de la solución |
 | 0.17 — TB2 | 12/11/2026 | Equipo NaturaTech: Rodrigo Alaya Cabrera; Carlos Andrés Coca Lavado; Jocelyn Damaly Almerco Rojas; Ivan Jeanpierre La Madrid Lozano; Diego Sebastian Zuñiga Murillo. Atribución individual de revisión por confirmar | Actualización documental para semana 12: UX, flujos y prototipos; capítulo VII, SCM, Sprint 1, protocolo y fichas guía de validación, pauta de videos, Student Outcome, conclusiones, bibliografía y anexos. Distingue evidencia real de pendientes de entrega |
+| 0.18 — TF1 | 29/11/2026 | Revisión documental solicitada por Rodrigo Alaya Cabrera | Incorporación del papel de tecnologías emergentes y propuesta obligatoria de n8n en 4.1.1; documentación de Sprint 2 basada en cuatro repositorios, actualización del alcance móvil y landing, conclusiones de cierre y anexo de evidencia y faltantes verificables |
+| 0.19 — TF1 | 29/11/2026 | Revisión integral solicitada por Rodrigo Alaya Cabrera | Cierre de redacción de los siete capítulos en README.md: To-Be, requisitos alineados al contrato, ADD, arquitectura actual, diccionario táctico y diagramas derivados de código/SQL, UX implementada, síntesis de entrevistas y pruebas nuevas web/backend/Flutter. Índice y referencias locales revisados |
 <div style="break-after: page;"></div>
 
 ## Project Report Collaboration Insights
 
-**TB2 — semanas 8 a 12.** El corte de revisión del 12/11/2026 conserva el trabajo previo y agrega trazabilidad con la implementación actual. El historial del informe contiene ramas `main`, `develop` y `feature/*`, además del merge `a60165a` del 12/11. Esto acredita integración mediante Git, pero no una adopción completa de GitFlow ni Conventional Commits en todos los repositorios: también existen mensajes de carga manual y merges. La política para nuevos cambios se describe en 7.1.2 y los commits reales en 7.2.1.3. Las imágenes siguientes corresponden al hito previo; queda pendiente agregar un corte de analíticos de semanas 8–12 para no presentar estadísticas anteriores como evidencia nueva.
+**TF1 — corte del 29/11/2026.** La revisión incorpora los repositorios de móvil y landing y documenta cambios posteriores a TB2 en 7.2.2.3. Los hashes y mensajes se obtuvieron del historial local; no se actualizaron capturas de Contributors/Pulse ni se comprobaron revisiones de pull requests. La contribución individual y las ceremonias deben sustentarse con sus registros originales, sin extender a todo el equipo la autoría de los commits seleccionados.
+
+**TB2 — semanas 8 a 12.** El corte de revisión del 12/11/2026 conserva el trabajo previo y agrega trazabilidad con la implementación actual. El historial del informe contiene ramas `main`, `develop` y `feature/*`, además del merge `a60165a` del 12/11. Esto acredita integración mediante Git, pero no una adopción completa de GitFlow ni Conventional Commits en todos los repositorios: también existen mensajes de carga manual y merges. La política para nuevos cambios se describe en 7.1.2 y los commits reales en 7.2.1.3. Las imágenes siguientes corresponden al hito previo. El corte TF1 utiliza los hashes y autorías del historial local documentados en 7.2.2, sin presentar esas capturas como analíticos nuevos.
 
 Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-report.git
 
@@ -123,7 +127,7 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
 
 # Tabla de Contenidos
 
-- [Student Outcome](#student-outcome)
+  - [Student Outcome](#student-outcome)
 - [Capítulo 1: Introducción](#capítulo-1-introducción)
   - [1.1. Startup Profile](#11-startup-profile)
     - [1.1.1. Descripción de la startup](#111-descripción-de-la-startup)
@@ -140,22 +144,24 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
   - [2.1. Competidores](#21-competidores)
     - [2.1.1. Análisis competitivo](#211-análisis-competitivo)
     - [2.1.2. Estrategias y tácticas frente a competidores](#212-estrategias-y-tácticas-frente-a-competidores)
-  - [2.2. Entrevistas](#22-entrevistas)
+    - [2.2. Entrevistas](#22-entrevistas)
     - [2.2.1. Diseño de entrevistas](#221-diseño-de-entrevistas)
     - [2.2.2. Registro de entrevistas](#222-registro-de-entrevistas)
     - [2.2.3. Análisis de entrevistas](#223-análisis-de-entrevistas)
-  - [2.3. Competidores](#23-competidores)
+  - [2.3. Needfinding](#23-needfinding)
     - [2.3.1. User Personas](#231-user-personas)
       - [User Persona: Interesados en comenzar a cuidar plantas](#user-persona-interesados-en-comenzar-a-cuidar-plantas)
       - [User Persona: Personas con experiencia en el cuidado de plantas](#user-persona-personas-con-experiencia-en-el-cuidado-de-plantas)
     - [2.3.2. User Task Matrix](#232-user-task-matrix)
     - [2.3.3. Empathy Mapping](#233-empathy-mapping)
-    - [2.3.4. As-is Scenario Mapping](#234-as-is-scenario-mapping)
-  - [2.5. Ubiquitous Language](#25-ubiquitous-language)
+      - [2.3.4. As-is Scenario Mapping](#234-as-is-scenario-mapping)
+  - [2.4. Ubiquitous Language](#24-ubiquitous-language)
 - [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
-  - [3.1. User Stories](#31-user-stories)
-  - [3.2. Impact Mapping](#32-impact-mapping)
-  - [3.3. Product Backlog](#33-product-backlog)
+  - [3.1. To-Be Scenario Mapping](#31-to-be-scenario-mapping)
+  - [3.2. User Stories](#32-user-stories)
+    - [3.2.1. Technical Stories del contrato implementado](#321-technical-stories-del-contrato-implementado)
+  - [3.3. Impact Mapping](#33-impact-mapping)
+  - [3.4. Product Backlog](#34-product-backlog)
 - [Capítulo IV: Strategic-Level Software Design](#capítulo-iv-strategic-level-software-design)
   - [4.1. Strategic-Level Attribute-Driven Design](#41-strategic-level-attribute-driven-design)
     - [4.1.1. Design Purpose](#411-design-purpose)
@@ -177,7 +183,7 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [4.3.2. Software Architecture Context Level Diagrams](#432-software-architecture-context-level-diagrams)
     - [4.3.3. Software Architecture Container Level Diagrams](#433-software-architecture-container-level-diagrams)
     - [4.3.4. Software Architecture Deployment Diagrams](#434-software-architecture-deployment-diagrams)
-- [Capítulo V: Tactical-Level Domain-Driven Design](#capítulo-v-tactical-level-domain-driven-design)
+- [Capítulo V: Tactical-Level Software Design](#capítulo-v-tactical-level-software-design)
   - [5.1. Bounded Context: IAM](#51-bounded-context-iam)
     - [5.1.1. Domain Layer](#511-domain-layer)
     - [5.1.2. Interface Layer](#512-interface-layer)
@@ -250,7 +256,6 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
     - [5.8.6. Bounded Context Software Architecture Code Level Diagrams](#586-bounded-context-software-architecture-code-level-diagrams)
       - [5.8.6.1. Bounded Context Domain Layer Class Diagrams](#5861-bounded-context-domain-layer-class-diagrams)
       - [5.8.6.2. Bounded Context Database Design Diagram](#5862-bounded-context-database-design-diagram)
-    - [5.8.7. Flujo de elegibilidad y emisión](#587-flujo-de-elegibilidad-y-emisión)
 - [Capítulo VI: Solution UI/UX Design](#capítulo-vi-solution-uiux-design)
   - [6.1. Style Guidelines](#61-style-guidelines)
     - [6.1.1. General Style Guidelines](#611-general-style-guidelines)
@@ -258,7 +263,7 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
   - [6.2. Information Architecture](#62-information-architecture)
     - [6.2.1. Organization Systems](#621-organization-systems)
     - [6.2.2. Labeling Systems](#622-labeling-systems)
-    - [6.2.3. SEO Tags and Meta Tags](#623-seo-tags-and-meta-tags)
+    - [6.2.3. SEO Tags, Meta Tags and ASO Elements](#623-seo-tags-meta-tags-and-aso-elements)
     - [6.2.4. Searching Systems](#624-searching-systems)
     - [6.2.5. Navigation Systems](#625-navigation-systems)
   - [6.3. Landing Page UI Design](#63-landing-page-ui-design)
@@ -295,29 +300,32 @@ Link del repositorio: https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTec
       - [7.2.1.6. Services Documentation Evidence for Sprint Review](#7216-services-documentation-evidence-for-sprint-review)
       - [7.2.1.7. Software Deployment Evidence for Sprint Review](#7217-software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint](#7218-team-collaboration-insights-during-sprint)
+    - [7.2.2. Sprint 2](#722-sprint-2)
+      - [7.2.2.1. Sprint Planning 2](#7221-sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2](#7222-sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review](#7223-development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review](#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review](#7225-execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review](#7226-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review](#7227-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint](#7228-team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews](#73-validation-interviews)
     - [7.3.1. Diseño de Entrevistas](#731-diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas](#732-registro-de-entrevistas)
-      - [7.3.2.1. Ficha guía V-N01 — primera planta](#7321-ficha-guía-v-n01--primera-planta)
-      - [7.3.2.2. Ficha guía V-N02 — organización del primer cuidado](#7322-ficha-guía-v-n02--organización-del-primer-cuidado)
-      - [7.3.2.3. Ficha guía V-N03 — orientación y fotografía](#7323-ficha-guía-v-n03--orientación-y-fotografía)
-      - [7.3.2.4. Ficha guía V-E01 — colección e historial](#7324-ficha-guía-v-e01--colección-e-historial)
-      - [7.3.2.5. Ficha guía V-E02 — dispositivo y control](#7325-ficha-guía-v-e02--dispositivo-y-control)
-      - [7.3.2.6. Ficha guía V-E03 — seguimiento y recompensa](#7326-ficha-guía-v-e03--seguimiento-y-recompensa)
     - [7.3.3. Evaluaciones según heurísticas](#733-evaluaciones-según-heurísticas)
   - [7.4. Video About-the-Product](#74-video-about-the-product)
 - [Conclusiones](#conclusiones)
-- [Conclusiones y recomendaciones TB2](#conclusiones-y-recomendaciones-tb2)
-- [Video About-the-Team](#video-about-the-team)
+  - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
-- [Anexo A: Evidencia de Videos de Exposiciones — TB2](#anexo-a-evidencia-de-videos-de-exposiciones--tb2)
-- [Anexo B: Trazabilidad y criterio de cierre TB2](#anexo-b-trazabilidad-y-criterio-de-cierre-tb2)
-- [Anexo C: Procedencia de evidencia técnica](#anexo-c-procedencia-de-evidencia-técnica)
+  - [Anexo A: Procedencia de evidencia TF1](#anexo-a-procedencia-de-evidencia-tf1)
+  - [Anexo B: Evidencias de entrega que requieren cierre](#anexo-b-evidencias-de-entrega-que-requieren-cierre)
 
 <div style="break-after: page;"></div>
 
 ## Student Outcome
+
+**Actualización TF1.** La documentación de Sprint 2 comunica el alcance de cuatro productos y diferencia implementación, ejecución local y despliegue. El apartado 4.1.1 explica tecnologías emergentes para una audiencia académica y justifica n8n mediante un proceso concreto. Estos son artefactos de comunicación escrita del proyecto; la atribución por integrante y la comunicación oral TF1 deben completarse con revisiones e intervenciones verificables. Se conserva a continuación el registro histórico del equipo, sin inventar testimonios ni declarar el logro individual de todos sus miembros.
 
 El curso contribuye al cumplimiento del Student Outcome ABET:
 
@@ -325,25 +333,17 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 **Criterio:** *Capacidad de comunicarse efectivamente con un rango de audiencias*. En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC-Student Outcome 3.
 
-**Complemento TB2.** Se mantienen las declaraciones de hitos anteriores en el cuadro histórico. El siguiente cuadro agrega el estado verificable para cada integrante; las actividades orales no se dan por realizadas antes de disponer de la grabación.
+**Evidencia escrita por integrante y alcance de comunicación oral.** El historial del repositorio del informe permite identificar los siguientes aportes. Las declaraciones históricas del cuadro posterior se conservan como registro del equipo. Los enlaces de About-the-Team y del producto están al cierre; no se asignan timings ni resultados de exposición individual que no se hayan contrastado.
 
-| Criterio específico | Acciones realizadas / evidencia TB2 | Conclusiones |
+| Integrante | Evidencia escrita localizable | Relación con el criterio de comunicación |
 |---|---|---|
-| Comunicación oral — Rodrigo Alaya Cabrera | Exposición TB2 por registrar; guion de arquitectura, integración y resultados preparado en este documento. Añadir enlace y timing de su intervención real | El logro oral TB2 queda pendiente de evidencia; el guion no equivale a una exposición |
-| Comunicación oral — Carlos Andrés Coca Lavado | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar claridad y adaptación del lenguaje en la grabación |
-| Comunicación oral — Jocelyn Damaly Almerco Rojas | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar claridad y sustento de decisiones en la grabación |
-| Comunicación oral — Ivan Jeanpierre La Madrid Lozano | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar comunicación objetiva y respuesta a preguntas |
-| Comunicación oral — Diego Sebastian Zuñiga Murillo | Exposición TB2 por registrar; completar aporte explicado, audiencia y timing | Evaluar comunicación de resultados y limitaciones |
-| Comunicación escrita — Rodrigo Alaya Cabrera | Historial de commits de integración y README de frontend/backend; merge `a60165a` del informe | Existe trazabilidad escrita entre artefactos técnicos y explicación; confirmar revisión final del informe TB2 |
-| Comunicación escrita — Carlos Andrés Coca Lavado | Aportes previos conservados; falta vincular un artefacto o revisión individual TB2 | No atribuir autoría nueva sin evidencia |
-| Comunicación escrita — Jocelyn Damaly Almerco Rojas | Aportes previos conservados; falta vincular un artefacto o revisión individual TB2 | Completar evidencia individual antes de cerrar el resultado |
-| Comunicación escrita — Ivan Jeanpierre La Madrid Lozano | Falta registrar artefacto, commit o revisión individual TB2 | Completar trazabilidad de su comunicación escrita |
-| Comunicación escrita — Diego Sebastian Zuñiga Murillo | Falta registrar artefacto, commit o revisión individual TB2 | Completar trazabilidad de su comunicación escrita |
+| Rodrigo Alaya Cabrera | Commits de los cuatro productos seleccionados en 7.2.2.3 y documentación técnica de sus README | Explica integración entre clientes, API y proveedores y conecta los artefactos con el informe |
+| Jocelyn Damaly Almerco Rojas | `e3ef3a5`, 12/11/2026, docs: Modificación del cap 7; `13af159`, 05/10/2026, actualización de bounded contexts | Documentación de implementación y organización del diseño para lectura técnica |
+| Diego Sebastian Zuñiga Murillo | `de7c962`, 12/11/2026, Update README.md; `c290c69`, 12/11/2026, Add files via upload | Evolución del informe y sus archivos; el mensaje no basta para atribuirle pruebas o exposición |
+| Carlos Andrés Coca Lavado | `e851d69`, 05/10/2026, feat: update Student Outcome | Desarrollo del registro escrito de acciones y resultados del equipo |
+| Ivan Jeanpierre La Madrid Lozano | Perfil y declaraciones históricas conservadas en el informe | No se identificó una autoría inequívoca en el historial consultado; no se le atribuyen commits de otras cuentas |
 
-**Conclusión grupal TB2:** el informe articula necesidades, diseño, implementación y limitaciones para lectores técnicos y no técnicos. Esta mejora documental no acredita por sí sola participación individual ni logro oral de todos los miembros; ambos se cerrarán con las evidencias del Anexo A y las revisiones atribuidas.
-
-
-<div align="center">
+**Conclusión grupal de cierre.** El informe comunica necesidades, requisitos, diseño y evidencia de implementación para lectores técnicos y académicos. La trazabilidad escrita se apoya en artefactos versionados. La contribución oral se sustenta en los materiales audiovisuales aportados por el equipo y requiere contrastar las intervenciones individuales antes de certificar el logro de cada participante.
 
 <table>
     <thead>
@@ -418,18 +418,18 @@ Nuestra startup, NatureTech, se establece con la misión de ofrecer soluciones t
 
 Nuestro producto, PlantSync, es un servicio digital accesible desde aplicaciones web y móvil que facilita a los usuarios el seguimiento y cuidado de sus plantas. Proporciona información en tiempo real sobre las condiciones ambientales, recomendaciones personalizadas de riego y fertilización, alertas automáticas, guías de cuidado e identificación de plantas mediante fotografías. Nuestro compromiso es fomentar la responsabilidad ambiental mientras contribuimos a la sostenibilidad.
 
-**Misión**:  
+**Misión**:
 Nuestra misión es facilitar el cuidado de plantas en el hogar mediante soluciones tecnológicas accesibles e inteligentes. Nos comprometemos a proporcionar herramientas personalizadas que permitan a nuestros usuarios mantener sus plantas saludables mientras fortalecen su conexión con el medio ambiente.
 
-**Visión**:  
+**Visión**:
 En un período de cinco años, NatureTech alcanzará la posición de vanguardia en el mercado de soluciones tecnológicas para el cuidado de plantas en el hogar. PlantSync se consolidará como la aplicación de referencia para entusiastas de la jardinería hogareña en América Latina, quienes buscan mantener sus plantas saludables y vibrantes. Nos destacaremos por la excelencia, la asequibilidad y la originalidad de nuestras soluciones.
 
-**Valores**:  
+**Valores**:
 Promovemos la ecología como prioridad, la innovación tecnológica como motor de cambio y la eficiencia operativa como resultado. Nos comprometemos con la confiabilidad de nuestros sistemas, la prevención de contaminacion y la protección de la vida en cualquier entorno y medio.
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-|  Nombres y Apellidos |    Codigo   | Descripción | Foto | 
+|  Nombres y Apellidos |    Codigo   | Descripción | Foto |
 |----------------------|-------------|-------------|------|
 | Jocelyn Damaly  Almerco Rojas | u20221G068  | Soy estudiante de Ingeniería de Software, con conocimientos en lenguajes como C++, SQL, HTML, CSS y JavaScript. Durante mi formación académica he fortalecido mis habilidades en análisis lógico, documentación técnica y diseño estructurado de software, además de adquirir conocimientos básicos en frameworks como Angular y Vue.js para el desarrollo frontend. Me interesa seguir desarrollando mis competencias en programación y participar en proyectos que me permitan aplicar buenas prácticas de desarrollo y mejorar la calidad de las soluciones tecnológicas. Me considero una persona responsable y comprometida con el aprendizaje continuo. |  ![Foto primero](Images/members/fotoJocy.png)  |
 | Diego Sebastian Zuñiga Murillo |  U202310636  | Soy estudiante de la carrera de Ingeniería de Software, con interés en el diseño de arquitecturas de software, modelado de sistemas y la aplicación de buenas prácticas de desarrollo. A lo largo de mi formación he fortalecido mis habilidades en análisis técnico, gestión de requerimientos y trabajo colaborativo. Me motiva participar en proyectos innovadores que integren tecnologías emergentes para ofrecer soluciones eficientes y de alto impacto, manteniendo un firme compromiso con la calidad y la mejora continua. | ![Foto segundo](Images/members/foto-segundo.png)|
@@ -441,91 +441,29 @@ Promovemos la ecología como prioridad, la innovación tecnológica como motor d
 
 ### 1.2.1. Antecedentes y problemática
 
-La relación entre los seres humanos y las plantas ha evolucionado de una mera dependencia de subsistencia a una conexión profunda de bienestar psicológico y salud social. En la actualidad, tener plantas en el hogar no es solo una decisión estética; responde a una necesidad de reducir el cortisol y el estrés urbano, actuando como un mecanismo de autorregulación emocional. Diversas fuentes psicológicas destacan que el "fanatismo" por las plantas surge del instinto de cuidado y la gratificación de ver un ser vivo prosperar bajo nuestra responsabilidad. No obstante, existe una contradicción fundamental: mientras que el 80% de la biomasa terrestre es vegetal, la mayoría de los ciudadanos urbanos carecen de la alfabetización biológica para mantener este plexo vivo en sus hogares.
+El proyecto aborda la organización del cuidado de plantas domésticas. Las entrevistas registradas en el capítulo II describen necesidades de orientación, recordatorios y consulta de condiciones de la planta. Para una persona principiante, el problema es comprender qué cuidado realizar y mantener una rutina. Para una persona con experiencia, se añade la necesidad de organizar varias plantas y consultar información sin depender de registros dispersos.
 
-La horticultura terapéutica demuestra que el acto de cultivar mejora la salud física y mental, reduciendo la depresión y la ansiedad. Sin embargo, la entrada de estos "cuidados verdes" en el hogar se ve amenazada por la falta de tiempo, la incapacidad de diagnosticar enfermedades a simple vista y la pérdida de motivación a largo plazo. Para cuidar a los humanos, las plantas primero deben ser cuidadas, y es aquí donde surge la problemática: el usuario moderno se enfrenta a una fragmentación de cuidados y a una sobrecarga cognitiva al intentar buscar soluciones genéricas en internet cuando su planta enferma.
+| Dimensión 5W+2H | Delimitación de PlantSync |
+|---|---|
+| Who — quién | Personas principiantes y experimentadas en el cuidado doméstico de plantas; sus perfiles se desarrollan en 1.3 y 2.3 |
+| What — qué | Dificultad para centralizar datos, programar cuidados, consultar historial y relacionar observaciones con acciones |
+| Where — dónde | Interacción desde navegador y teléfono; plantas del entorno doméstico representadas mediante fichas y nodos asociados |
+| When — cuándo | Registro inicial, planificación de una tarea, revisión de datos y consulta de una duda o fotografía |
+| Why — por qué | El registro manual y las consultas aisladas separan información que el cuidador necesita revisar conjuntamente |
+| How — cómo se aborda | Landing de presentación, web y móvil conectados con una API que administra plantas, tareas, telemetría, orientación y recompensas |
+| How much — alcance cuantificable | Cuatro proyectos de producto revisados y cinco integrantes identificados en la carátula; no se cuenta con una medición longitudinal de supervivencia, ahorro de agua o retorno económico |
 
-Esta desconexión genera una brecha de éxito. Existe una necesidad imperativa de herramientas disruptivas que funcionen como mediadoras de cuidados, permitiendo que la tecnología IoT, combinada con la Inteligencia Artificial (Computer Vision y Agentes Autónomos) y la gamificación descentralizada (Web3), actúe como un puente para que el usuario pueda entender, delegar y ser recompensado por el cuidado de su micro-ecosistema doméstico de forma remota y precisa.
+La solución implementada concentra identidad, propiedad y reglas en una API Spring Boot. Vue y Flutter proporcionan los recorridos de gestión, mientras que la landing presenta el producto. El análisis fotográfico y el asistente consumen Gemini desde el servidor; el simulador IoT permite representar lecturas y recibos; el módulo de recompensas incorpora firma de billetera y emisión de medallas en Sepolia según su configuración.
 
-<h4>WHO (Quién)</h4>
+El alcance no garantiza supervivencia de plantas ni precisión diagnóstica. La IA ofrece orientación y sus propuestas de acciones requieren confirmación y validaciones deterministas. Las medallas representan el cumplimiento de reglas de telemetría definidas por el proyecto; no constituyen moneda ni una certificación de salud vegetal.
 
-+ **Afectados directos:** Entusiastas del cuidado de plantas, divididos en novatos (quienes sufren mayor frustración emocional por no saber identificar visualmente las enfermedades de sus plantas) y experimentados (quienes buscan automatización precisa y delegación de tareas); ambos dependen de su intuición o de cronogramas manuales que a menudo fallan por falta de datos objetivos y tiempo.
-
-+ **Beneficiarios indirectos:** El ecosistema doméstico y la salud mental del usuario, dado que las plantas actúan como mediadoras de bienestar y agentes de "salutogénesis".
-
-<h4>WHAT (Qué)</h4>
-
-+ **El problema:** Una alta tasa de mortalidad botánica debido a la incapacidad humana para interpretar las señales bióticas en tiempo real, sumado a la falta de constancia en el mantenimiento a largo plazo.
-
-+ **El objeto técnico:** Un ecosistema integrado por nodos IoT, algoritmos de Inteligencia Artificial (Visión Computacional para diagnóstico visual y un LLM para la toma de decisiones autónoma) y Smart Contracts desplegados en redes Blockchain de prueba.
-
-+ **El servicio:** Una plataforma multiplataforma que ofrece monitoreo de telemetría, diagnóstico de enfermedades por fotografía (Computer Vision), un Agente Virtual que ejecuta acciones físicas a distancia (Action-oriented AI), y un sistema de gamificación que premia la constancia con medallas digitales (Eco-Tokens en Web3).
-
-<h4>WHERE (Dónde)</h4>
-
-+ **Espacio físico:** Hogares urbanos, departamentos con iluminación natural inconsistente y oficinas donde el microclima no siempre es apto para la vida vegetal.
-
-+ **Entorno digital:** La interacción ocurre en la capa física, en la nube (procesamiento de datos y APIs de Inteligencia Artificial), en redes descentralizadas (Testnets Web3) y en las interfaces de usuario (Mobile y Web).
-
-<h4>WHEN (Cuándo)</h4>
-
-+ **Temporalidad del problema:** El riesgo de daño es continuo, intensificándose durante jornadas laborales extensas. La confusión visual surge en el momento en que la planta empieza a cambiar de coloración o a marchitarse.
-
-+ **Ciclo de vida:** Desde la adquisición de la planta hasta su mantenimiento a largo plazo (fase de delegación al Agente Autónomo y recolección de recompensas Web3).
-
-+ **Momento de la alerta:** Inmediato al detectar anomalías en la telemetría IoT o tras el análisis fotográfico realizado por el usuario.
-
-<h4>WHY (Por qué)</h4>
-
-+ **Justificación:** Existe una "separación de sociedad y naturaleza" que ha dejado a los humanos sin la capacidad de entender las necesidades de las plantas visual o ambientalmente.
-
-+ **Causa raíz:** La falta de herramientas accesibles que transformen datos y fotos en diagnósticos exactos, la incapacidad de ejecutar acciones automáticas a distancia de forma conversacional, y la falta de un incentivo tangible (gamificación) que fomente el hábito del cuidado constante.
-
-+ **Motivación psicológica:** El fracaso botánico genera percepción de incapacidad. Inversamente, recibir un Eco-Token digital tras salvar una planta genera un refuerzo positivo de dopamina que consolida el hábito.
-
-<h4>HOW (Cómo)</h4>
-
-+ **Diferencia entre estado óptimo y problema:** En el estado de problema, existe una "asimetría de información": el usuario percibe la planta como "sana" visualmente o no sabe cómo interpretar una mancha, buscando respuestas erróneas en la web. En el estado óptimo, la brecha se cierra: el usuario simplemente toma una foto, la Visión Computacional diagnostica la enfermedad con precisión, y el Agente Autónomo de IA toma el control de los actuadores IoT (riego, luz UV) para corregir el entorno, todo mientras el usuario acumula Smart Contracts (Eco-Tokens) por sus buenos resultados.
-
-+ **Patrón de aparición:** El problema no es aleatorio; sigue patrones cíclicos. Estos se dividen en:
-  + **Patrones circadianos:** Déficits de luz en horarios específicos del día debido a la rotación solar y sombras urbanas (edificios).
-  + **Patrones estacionales:** Variaciones en la intensidad lumínica según la época del año.
-  + **Patrones de actividad humana:** La falta de cuidado coincide con las jornadas laborales de 8 a 10 horas o periodos de viaje, momentos en los que el usuario se desconecta físicamente de la planta.
-
-<h4>HOW MUCH (Cuánto)</h4>
-
-+ **Frecuencia y Gravedad de los Problemas:**
-  + **Mortalidad:** Aproximadamente el 35% de las plantas mueren en hogares por cuidados inadecuados.
-  + **Impacto diario:** Se detectan de 3 a 5 fluctuaciones críticas de luz al día que requieren intervención automática o manual.
-+ **Implicación económica:**
-  + Tomando como referencia a esta tienda online [https://www.teslaelectronic.com.pe/tarjetas-arduino/](https://www.teslaelectronic.com.pe/tarjetas-arduino/), el desglose de costos de IoT es el siguiente, tomando como costo máximo **S/.237**: 
-  
-  | Componente | Costo unitario | Descripción |
-  |---|---|---|
-  |Arduino UNO R4 WiFi|S/.129|Placa arduino|
-  |Sensor de Humedad de Suelo Capacitivo v2.0|S/.15|Mide la humedad en la tierra que detecta el sensor|
-  |Módulo detector de radiación UVB con ML8511|S/.68|Mide la luz ultravioleta que llega al sensor|
-  |Módulo sensor de luz BH1750|S/.15|Mide la luz que llega al sensor|
-  |Sensor DHT11 Temperatura y Humedad KY-015|S/.10|Mide la temperatura y humedad del ambiente|
-  
-  +  Tomando como referencia a esta plataforma de reclutamiento [https://jobicy.com/salaries/pe/software-developer#salary-section](https://jobicy.com/salaries/pe/software-developer#salary-section), y tomando en cuenta el equipo de 7 desarrolladores junior, el desglose de desarrollo sería el siguiente, tomando como costo máximo :
-  
-  |Herramienta|Costo unitario mensual|Descripción|
-  |-|-|-|
-  |Capital humano | 8750$ | 15000$ (salario anual junior estimado) ÷ 12 meses * 7 integrantes
-  | AWS App Runner (Backend) | 15$| Despliegue del RESTful API (Spring Boot/ASP.NET Core).
-  | Vercel Pro (Frontend) | 20$ | Hosting de alta disponibilidad para la Web Application (Angular/Vue).|
-  | Figma Profesional | 20$ | Licencias para el diseño de Wireframes, Mock-ups y Prototipos.
-  | UXPressia Pro | 36$ | Elaboración de User Personas, Journey Maps e Impact Maps.
-  | Lucid Suite Individual| 18$ | Diagramas C4 Model, UML y Database Design. | 
-  | Jira Standard | 7.91$ | Gestión de Product Backlog y Sprints.|
-  
+**Recursos y costos.** Los archivos revisados documentan configuración para Netlify, Render y MySQL/Aiven, además de Gemini y acceso RPC a Sepolia. No incluyen facturas, tarifas contratadas ni un presupuesto aprobado. Por ello no se presentan precios de hardware, licencias o remuneraciones como costos reales del proyecto. El prototipo de dispositivo de 6.6 se conserva como artefacto de diseño y no como evidencia de una compra o instalación física.
 
 ### 1.2.2. Lean UX Process
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-Nuestra plataforma integral de cuidado botánico fue diseñada para lograr que los usuarios mantengan la salud de sus plantas de forma óptima, eliminando la carga cognitiva del cuidado mediante tecnologías disruptivas. Hemos observado que los servicios actuales del mercado no interpretan efectivamente las señales bióticas, carecen de diagnósticos visuales precisos y no fomentan la constancia a largo plazo, causando una tasa de mortalidad del 35% y alta frustración. ¿Cómo podríamos mejorar nuestra plataforma para que nuestros clientes tengan más éxito basándonos en la reducción del 50% de la pérdida de plantas domésticas y el aumento significativo de la interacción diaria de los usuarios?
+Nuestra plataforma integral de cuidado botánico fue diseñada para lograr que los usuarios mantengan la salud de sus plantas de forma óptima, eliminando la carga cognitiva del cuidado mediante tecnologías disruptivas. Hemos observado que los servicios actuales del mercado no interpretan efectivamente las señales bióticas, carecen de diagnósticos visuales precisos y no fomentan la constancia a largo plazo, dificultando la organización y continuidad de los cuidados. ¿Cómo podríamos mejorar nuestra plataforma para que nuestros clientes tengan más éxito evaluando la facilidad para registrar plantas, organizar cuidados y consultar orientación?
 
 **Aspectos Específicos:**
 + **Domain:** Smart Gardening integrando IoT, Inteligencia Artificial Activa y Tecnologías Descentralizadas (Web3).
@@ -542,7 +480,7 @@ Nuestra plataforma integral de cuidado botánico fue diseñada para lograr que l
 1. **Creemos que nuestros clientes tienen la necesidad de:** Mantener sus plantas saludables sin requerir conocimientos botánicos avanzados ni invertir tiempo excesivo en diagnósticos manuales.
 2. **Estas necesidades pueden resolverse con:** Una plataforma que integre sensores ambientales, diagnósticos fotográficos con Inteligencia Artificial, y un Agente Autónomo que accione sistemas de luz o riego, complementado con recompensas gamificadas en Web3.
 3. **Nuestro clientes iniciales son (o serán):** Entusiastas novatos que han sufrido la muerte de sus plantas por no saber qué enfermedad tenían.
-4. **El valor número uno que un cliente quiere obtener de nuestro servicio es:** La supervivencia garantizada de sus plantas. Beneficios adicionales: Diagnóstico exacto sin esfuerzo mediante la cámara, automatización de tareas vía chat y colección de medallas digitales exclusivas (Eco-Tokens).
+4. **El valor número uno que un cliente quiere obtener de nuestro servicio es:** Organizar y comprender los cuidados de sus plantas. Beneficios adicionales: orientación por fotografía, propuestas supervisadas desde el asistente y seguimiento de medallas digitales. Es una hipótesis de valor, no una garantía de resultados biológicos.
 5. **Obtendremos la mayoría de nuestros clientes a través de:** La Landing Page del proyecto y marketing de contenidos destacando el uso de IA aplicada a la ecología hogareña.
 6. **Ganaremos dinero mediante:** La venta de los nodos hardware IoT y suscripciones premium para interacciones ilimitadas con el Agente de Inteligencia Artificial.
 7. **Nuestra competencia principal en el mercado será:** Aplicaciones genéricas de recordatorios de riego e identificadores básicos de plantas. Les ganaremos debido a: La integración total entre diagnóstico visual, ejecución autónoma en el hogar y gamificación criptográfica.
@@ -627,7 +565,7 @@ Personas con amplia experiencia y colecciones botánicas que buscan optimizar el
 
 ## 2.1. Competidores
 
-En la presente sección se analizaron a los principales competidores que representan el liderazgo actual en software de cuidado botánico e integración básica de hardware. El análisis permite identificar la brecha tecnológica que NaturaTech cubrirá mediante la implementación de tecnologías emergentes (Visión Computacional, Agentes Autónomos de IA integrados con IoT, y Smart Contracts sobre Web3), estableciendo una propuesta de valor única en el mercado y cumpliendo con los requerimientos de una arquitectura moderna y distribuida[cite: 3].
+En la presente sección se analizaron a los principales competidores que representan el liderazgo actual en software de cuidado botánico e integración básica de hardware. El análisis permite identificar la brecha tecnológica que NaturaTech cubrirá mediante la implementación de tecnologías emergentes (Visión Computacional, Agentes Autónomos de IA integrados con IoT, y Smart Contracts sobre Web3), estableciendo una propuesta de valor única en el mercado y cumpliendo con los requerimientos de una arquitectura moderna y distribuida.
 
 ### 2.1.1. Análisis competitivo
 
@@ -656,7 +594,7 @@ En la presente sección se analizaron a los principales competidores que represe
   <tr>
     <td rowspan="2"><b>Perfil</b></td>
     <td><b>Overview</b></td>
-    <td>Ecosistema que combina Agentes Autónomos de IA con IoT para ejecutar acciones físicas, diagnósticos por visión computacional consumiendo servicios de terceros y un sistema de gamificación descentralizado (Web3)[cite: 3].</td>
+    <td>Ecosistema que combina Agentes Autónomos de IA con IoT para ejecutar acciones físicas, diagnósticos por visión computacional consumiendo servicios de terceros y un sistema de gamificación descentralizado (Web3).</td>
     <td>Sensor físico que mide humedad, fertilidad, luz y temperatura, vinculado a una app pasiva.</td>
     <td>App móvil de suscripción con guías, identificación y planes de cuidado manuales.</td>
     <td>App de inventario botánico con recordatorios de riego y seguimiento fotográfico.</td>
@@ -686,7 +624,7 @@ En la presente sección se analizaron a los principales competidores que represe
   <tr>
     <td rowspan="3"><b>Perfil de Producto</b></td>
     <td><b>Productos &amp; Servicios</b></td>
-    <td>App Móvil, Nodos IoT, Agente Autónomo IA (LLM integrado), Diagnóstico visual (API externa) y Billetera de Eco-Tokens (Web3)[cite: 3].</td>
+    <td>App Móvil, Nodos IoT, Agente Autónomo IA (LLM integrado), Diagnóstico visual (API externa) y Billetera de Eco-Tokens (Web3).</td>
     <td>Sensor físico y app móvil de lectura.</td>
     <td>App móvil con escáner e IA de reconocimiento interno.</td>
     <td>App móvil gratuita de recordatorios.</td>
@@ -708,7 +646,7 @@ En la presente sección se analizaron a los principales competidores que represe
   <tr>
     <td rowspan="4"><b>Análisis SWOT</b></td>
     <td><b>Fortalezas</b></td>
-    <td>La IA no solo aconseja, actúa. Fuerte retención de usuarios gracias a la acuñación de NFTs y Eco-Tokens basados en telemetría real desplegados sobre Web3[cite: 3].</td>
+    <td>La IA no solo aconseja, actúa. Fuerte retención de usuarios gracias a la acuñación de NFTs y Eco-Tokens basados en telemetría real desplegados sobre Web3.</td>
     <td>Hardware confiable y gran autonomía de batería.</td>
     <td>Marca líder y excelente interfaz de usuario.</td>
     <td>Simplicidad de uso y alta retención emocional.</td>
@@ -746,9 +684,9 @@ Fortalezas de la competencia:
 *   **Vera:** Simplicidad excepcional y experiencia de usuario (UX) fluida y altamente emocional.
 
 Nuestras fortalezas (NaturaTech):
-*   **Visión Computacional de Alta Precisión:** Uso de un servicio externo especializado (API de terceros) para garantizar un diagnóstico exacto de hojas amarillas, hongos o marchitez a partir de fotografías[cite: 3].
-*   **Agente Autónomo de IA (Action-Oriented AI):** El LLM interpreta el contexto y envía comandos directos vía protocolos como MQTT a la capa física IoT[cite: 3]. La IA no solo brinda recomendaciones, sino que ejecuta acciones en el mundo real.
-*   **Gamificación Verde (Web3):** Uso de Smart Contracts para evaluar la telemetría histórica y acuñar (mint) Eco-Tokens o medallas NFT si el usuario mantiene niveles óptimos, desplegando la solución bajo plataformas Web3[cite: 3].
+*   **Análisis visual orientativo:** Uso de Gemini desde el backend para obtener observaciones sobre fotografías, con resultados inconclusos y errores explícitos cuando no se puede completar el análisis.
+*   **Agente de IA con acciones supervisadas:** El LLM interpreta el contexto y genera propuestas que el usuario debe confirmar; el servidor valida condiciones y el dispositivo consulta comandos por HTTP. El seguimiento distingue propuesta, confirmación, entrega y ejecución.
+*   **Gamificación Verde (Web3):** Uso de Smart Contracts para evaluar la telemetría histórica y acuñar (mint) Eco-Tokens o medallas NFT si el usuario mantiene niveles óptimos, desplegando la solución bajo plataformas Web3.
 
 Estrategias:
 *   Evolucionar el concepto de "App de jardinería" hacia un modelo de "Care-to-Earn", superando la retención puramente emocional de la competencia mediante recompensas digitales tangibles en la blockchain.
@@ -783,14 +721,14 @@ Oportunidades clave por competidor:
 *   **Vera:** Potencial para establecer canales de venta B2B (viveros, tiendas).
 
 Nuestras oportunidades (NaturaTech):
-*   Liderar el nicho emergente de Agentes de IA Físicos, combinando Server Side, Cloud e IoT bajo una arquitectura multicomponente[cite: 3].
+*   Liderar el nicho emergente de Agentes de IA Físicos, combinando Server Side, Cloud e IoT bajo una arquitectura multicomponente.
 *   Crear la primera economía circular botánica donde los tokens obtenidos por un buen cuidado tengan utilidad real.
 
 Estrategias:
 *   Desarrollar alianzas estratégicas con viveros y tiendas ecológicas para que los "Eco-Tokens" acuñados por los Smart Contracts sirvan como moneda de cambio o descuento en el mundo físico.
 
 Tácticas:
-*   Desplegar los Smart Contracts en redes Testnet (como Polygon o Ethereum) para asegurar transacciones fluidas y preparar el terreno para integraciones B2B con tiendas de plantas[cite: 3].
+*   Desplegar los Smart Contracts en redes Testnet (como Polygon o Ethereum) para asegurar transacciones fluidas y preparar el terreno para integraciones B2B con tiendas de plantas.
 *   Habilitar un *marketplace* in-app donde la gamificación Web3 se traduzca en semillas, fertilizantes o actualizaciones para el hardware IoT.
 
 **Afrontando las amenazas de nuestros competidores**
@@ -809,7 +747,7 @@ Estrategias:
 *   Diseñar una arquitectura resiliente y asíncrona entre el backend y los servicios de terceros para evitar bloqueos en el flujo del usuario.
 
 Tácticas:
-*   Implementar mecanismos de *fallback* e hilos asíncronos en la comunicación MQTT hacia los nodos IoT en caso de que el LLM sufra retrasos de red.
+*   Mantener estados consultables y errores comprensibles en la comunicación HTTP con dispositivos y proveedores; el fallo de IA no debe originar comandos.
 *   Educar al usuario mediante la interfaz sobre cómo sus medallas NFT representan un historial verificado de su habilidad botánica, fomentando la competencia sana y el status dentro de la comunidad de NaturaTech.
 
 <div style="page-break-before: always;"></div>
@@ -877,7 +815,7 @@ Se diseñaron dos sets de preguntas orientados a recolectar datos demográficos,
 <div style="break-after: page;"></div>
 
 ### 2.2.2. Registro de entrevistas
-Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede visualizar el video de las entrevistas en el siguiente enlace: 
+Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede visualizar el video de las entrevistas en el siguiente enlace:
 
 **[Hacer clic aquí para ver el video de las entrevistas](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202219481_upc_edu_pe/IQB9oQbZhBX7RoBPiVA2usHiAaafYcwj3awpWjlGIKXH0w0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=UsbHgV)**
 
@@ -1000,12 +938,11 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
 </table>
 
 
-
 <br>
 
 
 <h4>Expertos cuidadores de plantas:</h4>
- 
+
 <table cellpadding="8" cellspacing="0">
   <tbody>
     <tr>
@@ -1166,7 +1103,7 @@ Ambos segmentos muestran interés en utilizar tecnología para facilitar el cuid
 
 Por ello, NaturaTech podría priorizar un núcleo funcional compuesto por reconocimiento de plantas mediante fotografías, diagnóstico asistido por inteligencia artificial, recomendaciones personalizadas, alertas de cuidado y monitoreo mediante sensores IoT. Posteriormente, podrían incorporarse funciones complementarias como automatización avanzada, control remoto, historial de cuidados y gamificación mediante Eco-Tokens o medallas digitales. De esta manera, la solución podría atender tanto a usuarios principiantes que necesitan acompañamiento como a usuarios experimentados que buscan mayor eficiencia y control en el cuidado de sus plantas.
 
-## 2.3. Competidores
+## 2.3. Needfinding
 
 Después de realizar las entrevistas y detectar los problemas, necesidades y expectativas del público objetivo, se procede a construir los User Persona y otros elementos relacionados con la experiencia del usuario antes de interactuar con la solución propuesta.
 
@@ -1310,89 +1247,70 @@ Segmento 2: Mariana Mendoza
 ![AS IS SEGMENTO 2](https://imgur.com/Uqkp5xK.jpg)
 
 
-## 2.5. Ubiquitous Language
+## 2.4. Ubiquitous Language
 
-En esta sección se define el glosario de términos y conceptos utilizados en el dominio del negocio de NaturaTech. Para mantener una comunicación clara y sin ambigüedades entre los stakeholders y el equipo de desarrollo, los términos principales se definen en inglés (con su equivalente en español) y excluyen jerga técnica de ingeniería de software, enfocándose puramente en el ecosistema botánico, la automatización y la gamificación verde[cite: 3].
+El glosario fija el significado de los conceptos de cuidado utilizados en requisitos e implementación. Las denominaciones se presentan en inglés y español para facilitar su relación con el código.
 
-<table>
-  <thead>
-    <tr>
-      <th>Término (Inglés / Español)</th>
-      <th>Tipo</th>
-      <th>Definición en el dominio de NaturaTech</th>
-      <th>Ejemplo de uso</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Plant Profile (Perfil de Planta)</strong></td>
-      <td>Dominio</td>
-      <td>Representación digital de una planta física en el sistema, que contiene su información biológica, especie y el hardware asociado a ella.</td>
-      <td>"El <em>Plant Profile</em> de la Monstera está vinculado al nodo de la sala."</td>
-    </tr>
-    <tr>
-      <td><strong>Sensor Node (Nodo Sensor)</strong></td>
-      <td>Sistema</td>
-      <td>Dispositivo físico instalado en el entorno de la planta que captura datos ambientales en tiempo real (humedad, temperatura, luz).</td>
-      <td>"El <em>Sensor Node</em> detectó una caída crítica de humedad en el sustrato."</td>
-    </tr>
-    <tr>
-      <td><strong>Autonomous Actuator (Actuador Autónomo)</strong></td>
-      <td>Sistema</td>
-      <td>Componente de hardware (ej. bomba de riego, lámpara UV) con permisos para ejecutar acciones correctivas en el mundo físico basándose en decisiones inteligentes.</td>
-      <td>"El <em>Autonomous Actuator</em> inició el riego por goteo durante 5 minutos."</td>
-    </tr>
-    <tr>
-      <td><strong>Visual Diagnosis (Diagnóstico Visual)</strong></td>
-      <td>Evento / Dominio</td>
-      <td>Proceso de análisis de una fotografía botánica para identificar la especie exacta y detectar automáticamente enfermedades, hongos o marchitez.</td>
-      <td>"El <em>Visual Diagnosis</em> confirmó que las hojas amarillas son por exceso de riego."</td>
-    </tr>
-    <tr>
-      <td><strong>Autonomous Agent (Agente Autónomo)</strong></td>
-      <td>Actor (Sistema)</td>
-      <td>Asistente virtual inteligente capaz de interpretar comandos en lenguaje natural y tomar decisiones proactivas para accionar mecanismos físicos sin intervención manual.</td>
-      <td>"El usuario pidió luz, y el <em>Autonomous Agent</em> encendió la lámpara UV."</td>
-    </tr>
-    <tr>
-      <td><strong>Telemetry (Telemetría)</strong></td>
-      <td>Dominio</td>
-      <td>Flujo continuo de datos ambientales capturados por el nodo sensor, que sirve como historial de salud y base para las recompensas.</td>
-      <td>"Revisando la <em>Telemetry</em>, la planta mantuvo niveles óptimos por 30 días."</td>
-    </tr>
-    <tr>
-      <td><strong>Eco-Token (Eco-Token)</strong></td>
-      <td>Dominio / Recompensa</td>
-      <td>Recompensa digital y descentralizada otorgada al usuario por mantener la telemetría de su planta en niveles óptimos de forma ininterrumpida.</td>
-      <td>"El usuario ganó 50 <em>Eco-Tokens</em> por un mes de cuidado perfecto."</td>
-    </tr>
-    <tr>
-      <td><strong>Achievement Badge (Medalla de Logro / NFT)</strong></td>
-      <td>Dominio / Recompensa</td>
-      <td>Certificado digital único y de propiedad del usuario que valida un hito importante en la supervivencia o cuidado de especies exóticas.</td>
-      <td>"Se acuñó un <em>Achievement Badge</em> en la billetera del usuario por revivir su orquídea."</td>
-    </tr>
-    <tr>
-      <td><strong>Threshold Policy (Política de Umbral)</strong></td>
-      <td>Política</td>
-      <td>Regla agronómica que establece los límites saludables de un entorno; si se vulnera, dispara la intervención inmediata del Agente Autónomo.</td>
-      <td>"La <em>Threshold Policy</em> indica que si la luz baja de 200 lux, se debe activar la lámpara."</td>
-    </tr>
-    <tr>
-      <td><strong>Care Log (Historial de Cuidados)</strong></td>
-      <td>Dominio</td>
-      <td>Registro cronológico e inmutable de todas las acciones realizadas sobre una planta, ya sean manuales del usuario o automatizadas por el agente.</td>
-      <td>"El <em>Care Log</em> muestra que el actuador regó la planta el martes pasado."</td>
-    </tr>
-  </tbody>
-</table>
+| Término | Definición en PlantSync | Ejemplo |
+|---|---|---|
+| Plant profile — ficha de planta | Registro de nombre, especie, fechas y parámetros de una planta de un propietario | Consultar la próxima fecha de riego de una planta |
+| Care task — tarea de cuidado | Actividad programada con acción, fecha y notas, que puede registrarse como completada | Programar fertilización y conservar su cumplimiento |
+| Care history — historial de cuidados | Registro de actividades realizadas sobre una planta | Revisar cuándo se completó un riego |
+| Sensor node — nodo sensor | Dispositivo registrado y vinculado a una planta; en el alcance técnico revisado puede ser representado por el simulador | Asociar un código de nodo con una planta propia |
+| Reading — lectura | Conjunto fechado de valores recibidos de un nodo | Revisar humedad, temperatura y fecha de la última lectura |
+| Care threshold — umbral de cuidado | Límite configurado que sirve para evaluar condiciones o validar acciones | Rechazar un riego cuando la humedad no lo requiere |
+| Image analysis — análisis de imagen | Trabajo que produce observaciones y orientación sobre una fotografía; puede ser inconcluso | Consultar el resultado de una imagen enviada |
+| Action proposal — propuesta de acción | Sugerencia acotada que requiere confirmación antes de convertirse en comando | Confirmar o cancelar una propuesta de riego |
+| Actuator command — comando de actuador | Solicitud con seguimiento de estado dirigida a un dispositivo | Diferenciar un comando recibido de uno ejecutado |
+| Care challenge — reto de cuidado | Período de evaluación de telemetría según reglas aprobadas | Consultar los días elegibles de un reto de 30 días |
+| Green badge — medalla verde | Reconocimiento digital representado por GreenBadge en la red de pruebas Sepolia cuando la emisión está habilitada | Consultar la confirmación de una medalla |
+| Verified wallet — billetera verificada | Dirección vinculada a la cuenta después de un desafío de firma | Verificar la dirección desde la web con Rabby |
 
-<div style="page-break-before: always;"></div>
-
+La expresión Eco-Token aparece en artefactos iniciales y preguntas de entrevista como idea de gamificación. La implementación final revisada utiliza medallas GreenBadge; no existe una economía de tokens fungibles ni un canje comercial acreditado.
 
 # Capítulo III: Requirements Specification
 
-## 3.1. User Stories
+## 3.1. To-Be Scenario Mapping
+
+El escenario To-Be organiza la experiencia habilitada por los clientes implementados. Se compara con la gestión manual descrita en el As-Is: dispersión de información, dificultad para recordar cuidados y dependencia de búsquedas externas. Las filas de pensamiento y sentimiento expresan objetivos de experiencia del diseño, no citas ni emociones medidas en las entrevistas.
+
+**Segmento principiante — primera planta y primer cuidado**
+
+| Fila / fase | Conocer el producto | Crear la cuenta y la planta | Organizar un cuidado | Consultar orientación | Revisar el progreso |
+|---|---|---|---|---|---|
+| Doing | Recorre producto, funciones y video de la landing | Se registra, inicia sesión y completa los datos de una planta | Crea una tarea con acción, fecha y notas | Selecciona una foto o consulta al asistente con contexto de planta | Consulta tareas y registra la finalización de un cuidado |
+| Thinking — objetivo de diseño | Entender para qué sirve PlantSync | Reconocer qué datos necesita registrar | Identificar el próximo cuidado | Comprender la respuesta y sus límites | Reconocer qué se hizo y qué sigue pendiente |
+| Feeling — objetivo de diseño | Interés y claridad sobre la propuesta | Confianza al conservar los datos | Sensación de orden | Acompañamiento sin promesas de diagnóstico exacto | Continuidad en su rutina |
+| Cambio frente al As-Is | Presentación unificada | Ficha persistida en una cuenta | Fecha y tarea explícitas | Orientación dentro del flujo de gestión | Historial consultable |
+| Soporte implementado | Landing HTML y acceso web | IAM, Profiles y PlantProfiles | Task y clientes web/Flutter | intelligence, análisis y conversación | Consultas de tareas e historial |
+
+**Segmento experimentado — colección, datos y acciones supervisadas**
+
+| Fila / fase | Localizar una planta | Asociar un dispositivo | Consultar condiciones | Decidir un cuidado | Revisar trazabilidad |
+|---|---|---|---|---|---|
+| Doing | Consulta su jardín y abre la ficha | Registra o vincula un nodo propio | Revisa lecturas y su fecha | Registra una tarea o revisa una propuesta del asistente; confirma o cancela | Consulta el comando y, si está habilitado, el progreso del reto |
+| Thinking — objetivo de diseño | Encontrar la información de una planta concreta | Reconocer a qué planta corresponde el nodo | Distinguir dato reciente de ausencia de mediciones | Conservar control sobre la acción | Diferenciar solicitud, recibo y ejecución |
+| Feeling — objetivo de diseño | Orden en la colección | Confianza en la asociación | Claridad para decidir | Control de la intervención | Confianza sustentada en estados visibles |
+| Cambio frente al As-Is | Información agrupada por planta | Identidad del nodo persistida | Lecturas consultables | Confirmación y reglas del servidor | Seguimiento de tareas, comandos y retos |
+| Soporte implementado | Clientes web y móvil | iot y ResourceAccess | SensorReading y consultas | AgentService y Task | Propuestas, recibos y rewards |
+
+Los recorridos de IA, actuadores y recompensas dependen de las capacidades habilitadas por la API. El simulador representa el dispositivo en el alcance revisado. La experiencia no presupone hardware físico, suscripciones de correo ni firma nativa de billetera en Flutter.
+
+```mermaid
+flowchart LR
+ A[Landing] --> B[Cuenta]
+ B --> C[Planta]
+ C --> D[Tarea e historial]
+ C --> E[Foto o consulta]
+ C --> F[Nodo y lecturas]
+ E --> G[Propuesta supervisada]
+ G --> H{Confirmacion}
+ H -->|Aceptar| I[Validacion y comando]
+ H -->|Cancelar| J[Conservar conversacion]
+ F --> I
+```
+
+## 3.2. User Stories
 
 <table border="1">
   <tbody>
@@ -1581,14 +1499,9 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
     </tr>
     <tr>
       <td>US10</td>
-      <td>Integración de API de IA</td>
-      <td>
-        <strong>Como</strong> Developer, <strong>quiero</strong> conectar un LLM al frontend, <strong>para</strong> procesar consultas botánicas de forma ágil.
-      </td>
-      <td>
-        <strong>Escenario 1: Generación de respuesta en el cliente.</strong><br>
-        <strong>Dado que</strong> el usuario envía un mensaje, <strong>cuando</strong> el frontend procesa la solicitud directamente con la API de IA, <strong>entonces</strong> la interfaz renderiza una respuesta coherente basada en conocimiento botánico.
-      </td>
+      <td>Integración de IA mediante el backend</td>
+      <td><strong>Como</strong> Developer, <strong>quiero</strong> consumir las capacidades de IA mediante la API del servidor, <strong>para</strong> centralizar credenciales, autorización y tratamiento de errores.</td>
+      <td><strong>Dado que</strong> un cliente autenticado realiza una consulta autorizada, <strong>cuando</strong> el backend utiliza el proveedor configurado, <strong>entonces</strong> devuelve el resultado o un error seguro sin exponer sus credenciales. <br><br><strong>Dado que</strong> el proveedor no está configurado, <strong>cuando</strong> se consulta la capacidad, <strong>entonces</strong> se informa su indisponibilidad.</td>
       <td>EP06</td>
     </tr>
     <tr>
@@ -2035,16 +1948,9 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
     </tr>
     <tr>
       <td>US45</td>
-      <td>Gestionar notificaciones push en mobile</td>
-      <td>
-        <strong>Como</strong> usuario, <strong>quiero</strong> activar o desactivar las notificaciones de la app móvil, <strong>para</strong> controlar las alertas que recibo.
-      </td>
-      <td>
-        <strong>Escenario 1: Notificaciones activadas.</strong><br>
-        <strong>Dado que</strong> el usuario accede al perfil, <strong>cuando</strong> activa el toggle de notificaciones, <strong>entonces</strong> el sistema habilita las notificaciones push para la aplicación móvil.<br><br>
-        <strong>Escenario 2: Notificaciones desactivadas.</strong><br>
-        <strong>Dado que</strong> el usuario accede al perfil, <strong>cuando</strong> desactiva el toggle de notificaciones, <strong>entonces</strong> el sistema deshabilita las notificaciones push para la aplicación móvil.
-      </td>
+      <td>Gestionar notificaciones locales en móvil</td>
+      <td><strong>Como</strong> usuario, <strong>quiero</strong> activar o desactivar los avisos locales de cuidados, <strong>para</strong> controlar los recordatorios del teléfono.</td>
+      <td><strong>Dado que</strong> el usuario habilita los avisos y concede el permiso necesario, <strong>cuando</strong> se programa un recordatorio, <strong>entonces</strong> el servicio local puede mostrarlo. <br><br><strong>Dado que</strong> los avisos están habilitados, <strong>cuando</strong> el usuario los desactiva, <strong>entonces</strong> se conserva la preferencia y se cancelan los avisos locales. No se declara un servicio push remoto implementado.</td>
       <td>EP02</td>
     </tr>
     <tr>
@@ -2061,57 +1967,50 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
     </tr>
     <tr>
       <td>US47</td>
-      <td>Diagnóstico mediante Visión Computacional</td>
-      <td>
-        <strong>Como</strong> usuario, <strong>quiero</strong> que la aplicación analice una fotografía de mi planta mediante IA, <strong>para</strong> obtener un diagnóstico automático de posibles enfermedades.
-      </td>
-      <td>
-        <strong>Escenario 1: Diagnóstico exitoso.</strong><br>
-        <strong>Dado que</strong> el usuario sube una foto de una hoja con manchas, <strong>cuando</strong> el backend procesa la imagen con la API externa de botánica, <strong>entonces</strong> el sistema muestra la patología detectada y sugiere el tratamiento.
-      </td>
+      <td>Análisis orientativo de fotografías</td>
+      <td><strong>Como</strong> usuario, <strong>quiero</strong> analizar una fotografía de mi planta mediante IA, <strong>para</strong> consultar observaciones y orientación de cuidado.</td>
+      <td><strong>Dado que</strong> se envía una imagen válida con una clave de solicitud, <strong>cuando</strong> el servidor la acepta, <strong>entonces</strong> entrega un trabajo identificable cuyo estado puede consultarse. <br><br><strong>Dado que</strong> el trabajo termina, <strong>cuando</strong> el usuario consulta su resultado, <strong>entonces</strong> obtiene observaciones y recomendaciones, un resultado inconcluso o un error seguro. No se garantiza precisión diagnóstica.</td>
       <td>EP06</td>
     </tr>
     <tr>
       <td>US48</td>
-      <td>Ejecución de acciones vía Agente Autónomo</td>
-      <td>
-        <strong>Como</strong> usuario ocupado, <strong>quiero</strong> ordenar acciones físicas a través del chat interactivo con el asistente, <strong>para</strong> que la IA actúe directamente sobre los dispositivos IoT.
-      </td>
-      <td>
-        <strong>Escenario 1: Comando ejecutado por IA.</strong><br>
-        <strong>Dado que</strong> el usuario escribe "mi planta necesita luz" en el chat, <strong>cuando</strong> el LLM interpreta la intención, <strong>entonces</strong> el Agente envía la orden de encendido al hardware IoT y responde confirmando la acción.
-      </td>
+      <td>Acciones supervisadas desde el asistente</td>
+      <td><strong>Como</strong> usuario, <strong>quiero</strong> revisar y confirmar propuestas de acciones de cuidado desde el asistente, <strong>para</strong> conservar el control sobre mis dispositivos.</td>
+      <td><strong>Dado que</strong> existe una propuesta vigente sobre una planta propia, <strong>cuando</strong> su propietario confirma, <strong>entonces</strong> el servidor valida nodo, lecturas y límites antes de crear el comando. <br><br><strong>Dado que</strong> la propuesta caducó o las condiciones no permiten la acción, <strong>cuando</strong> se confirma, <strong>entonces</strong> la API rechaza la operación sin ejecutar un nuevo comando. Una propuesta puede cancelarse antes de confirmarse.</td>
       <td>EP06</td>
     </tr>
     <tr>
       <td>US49</td>
-      <td>Acuñación (Minting) de Eco-Tokens en Web3</td>
-      <td>
-        <strong>Como</strong> usuario constante, <strong>quiero</strong> recibir un Eco-Token (NFT) automáticamente en mi billetera, <strong>para</strong> ser recompensado tras mantener la telemetría de mi planta en niveles óptimos durante 30 días.
-      </td>
-      <td>
-        <strong>Escenario 1: Entrega de recompensa.</strong><br>
-        <strong>Dado que</strong> la base de datos confirma 30 días continuos de salud óptima, <strong>cuando</strong> se cumple el plazo, <strong>entonces</strong> el sistema ejecuta el Smart Contract para crear un Eco-Token en la blockchain y notifica al usuario.
-      </td>
+      <td>Emisión de medallas GreenBadge en Sepolia</td>
+      <td><strong>Como</strong> usuario constante, <strong>quiero</strong> reclamar una medalla para mi billetera verificada cuando mi reto sea elegible, <strong>para</strong> conservar un reconocimiento digital de cuidado.</td>
+      <td><strong>Dado que</strong> un reto cumple las reglas de telemetría y existe una billetera verificada, <strong>cuando</strong> se reclama y la integración está habilitada, <strong>entonces</strong> el servidor tramita la emisión y permite consultar su estado. <br><br><strong>Dado que</strong> no se cumple la elegibilidad o falta configuración, <strong>cuando</strong> se solicita la emisión, <strong>entonces</strong> no se comunica una medalla como confirmada. El reto representa reglas de datos, no certificación de salud vegetal.</td>
       <td>EP07</td>
     </tr>
     <tr>
       <td>US50</td>
-      <td>Visualización de Billetera Web3</td>
-      <td>
-        <strong>Como</strong> usuario, <strong>quiero</strong> ver mis Eco-Tokens acumulados en mi perfil o dashboard, <strong>para</strong> llevar un registro tangible y gamificado de mis logros como cuidador botánico.
-      </td>
-      <td>
-        <strong>Escenario 1: Consulta de medallas digitales.</strong><br>
-        <strong>Dado que</strong> el usuario navega a la sección de logros, <strong>cuando</strong> el sistema consulta la red blockchain, <strong>entonces</strong> la interfaz renderiza la cantidad de Eco-Tokens ganados y su respectivo arte digital.
-      </td>
+      <td>Consulta de billetera y medallas</td>
+      <td><strong>Como</strong> usuario, <strong>quiero</strong> consultar mi billetera vinculada y el estado de mis retos y medallas, <strong>para</strong> seguir mis logros.</td>
+      <td><strong>Dado que</strong> el propietario consulta recompensas, <strong>cuando</strong> existen retos, <strong>entonces</strong> se muestran sus estados sin reenviar una reclamación. <br><br><strong>Dado que</strong> la billetera aún no está verificada, <strong>cuando</strong> se accede desde móvil, <strong>entonces</strong> se ofrece continuar en la web para completar la firma con la misma cuenta.</td>
       <td>EP07</td>
     </tr>
   </tbody>
 </table>
 <div style="page-break-before: always;"></div>
 
-## 3.2. Impact Mapping
+### 3.2.1. Technical Stories del contrato implementado
+
+Estas historias documentan responsabilidades del backend que no dependen de una pantalla específica. Sus identificadores organizan el contrato de cierre y no se presentan como tickets históricos ni incorporan estimaciones retrospectivas.
+
+| ID | Título | Descripción | Criterios de aceptación | Relación |
+|---|---|---|---|---|
+| TS01 | Autorización por recurso | Como Developer, quiero comprobar propiedad en servidor para proteger datos entre cuentas | Given una cuenta válida y una planta ajena, When se consulta el recurso protegido, Then la respuesta no expone sus datos | US06, US29, US02 |
+| TS02 | Idempotencia de análisis | Como Developer, quiero identificar reenvíos para evitar trabajos duplicados | Given propietario, clave e imagen iguales, When se repite el envío, Then se recupera el mismo trabajo; con contenido distinto se rechaza el conflicto | US11, US47 |
+| TS03 | Comando supervisado | Como Developer, quiero validar propuestas antes de convertirlas en comandos | Given una propuesta vencida o sin condiciones válidas, When se confirma, Then la API no crea una nueva acción | US48 |
+| TS04 | Sincronización de dispositivo | Como Developer, quiero recibir lecturas y recibos autorizados para mantener trazabilidad | Given un nodo autorizado, When se recibe telemetría o un recibo, Then se actualiza el registro correspondiente sin atribuir ejecución a una simple entrega | US02, US31, US48 |
+| TS05 | Verificación de billetera | Como Developer, quiero verificar un desafío de firma para asociar una dirección con su propietario | Given un desafío vencido o consumido, When se intenta verificar, Then se rechaza su reutilización | US49, US50 |
+| TS06 | Migraciones reproducibles | Como Developer, quiero versionar el esquema para separar cambios de datos y despliegue | Given una base compatible con la versión, When inicia el perfil MySQL, Then Flyway aplica sus migraciones y Hibernate valida el esquema según configuración | Persistencia transversal |
+
+## 3.3. Impact Mapping
 
 <p align="center">
   <img src="Images/cap3/Impact-Mapping_Novato.png" alt="impact mapping" width="80%">
@@ -2135,7 +2034,7 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
 
 <div style="page-break-before: always;"></div>
 
-## 3.3. Product Backlog
+## 3.4. Product Backlog
 
 | # Orden | User Story Id | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2172,7 +2071,7 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
 | 31 | US33 | Control Manual y Automático de Luz UV | Como usuario, quiero gestionar el foco UV en modos ON, OFF o AUTO, para asegurar que mi planta reciba luz cuando el sensor LDR detecte niveles bajos. | 3 |
 | 32 | US03 | Metricas de Sensor de Gas (Calidad de aire) | Como usuario, quiero poder ver las metricas del sensor de gas del dispositivo IoT, para estar informado de la calidad del aire y cuidar mejor mi planta. | 5 |
 | 33 | US30 | Vinculación con datos climáticos locales | Como usuario, quiero que el sistema tenga en cuenta el clima local al recomendar cuidados, para evitar regar cuando ya ha llovido. | 5 |
-| 34 | US10 | Integración de API de IA en el Frontend | Como Developer, quiero conectar un modelo de lenguaje (LLM) directamente desde la interfaz del cliente, para procesar consultas botánicas de forma ágil. | 8 |
+| 34 | US10 | Integración de IA mediante el backend | Como Developer, quiero consumir las capacidades de IA mediante la API del servidor, para centralizar credenciales, autorización y tratamiento de errores. | 8 |
 | 35 | US35 | Consulta a Agente Autónomo Botánico | Como usuario, quiero interactuar con el Agente Inteligente, para recibir diagnósticos personalizados y delegar acciones sobre mis plantas. | 5 |
 | 36 | US36 | Monitoreo de Luminosidad (Sensor LDR) | Como usuario, quiero visualizar el porcentaje de luz que recibe mi planta en tiempo real, para garantizar que mantenga su color y salud óptima. | 8 |
 | 37 | US37 | Monitoreo climático local desde mobile | Como usuario mobile, quiero ver la temperatura y humedad de mi zona geográfica detectada por el teléfono, para cuidar mejor mis plantas. | 5 |
@@ -2183,12 +2082,28 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
 | 42 | US42 | Eliminar tarea programada | Como usuario, quiero borrar una tarea programada, para eliminar las que ya no necesito. | 2 |
 | 43 | US43 | Visualizar datos de cuenta en perfil mobile | Como usuario mobile, quiero ver mi nombre, correo y plan de suscripción en el perfil, para conocer el estado de mi cuenta. | 2 |
 | 44 | US44 | Cambiar plan de suscripción desde mobile | Como usuario, quiero alternar entre Basic, Premium y Pro desde el perfil, para ajustar mi plan según mis necesidades. | 3 |
-| 45 | US45 | Gestionar notificaciones push en mobile | Como usuario, quiero activar o desactivar las notificaciones de la app móvil, para controlar las alertas que recibo. | 2 |
+| 45 | US45 | Gestionar notificaciones locales en móvil | Como usuario, quiero activar o desactivar los avisos locales de cuidados, para controlar los recordatorios del teléfono. | 2 |
 | 46 | US46 | Cerrar sesión desde mobile | Como usuario, quiero un botón para cerrar sesión desde el perfil, para salir de mi cuenta de forma segura. | 1 |
-| 47 | US47 | Diagnóstico mediante Visión Computacional | Como usuario, quiero que la aplicación analice una fotografía de mi planta mediante IA, para obtener un diagnóstico automático de posibles enfermedades. | 5 |
-| 48 | US48 | Ejecución de acciones vía Agente Autónomo | Como usuario ocupado, quiero ordenar acciones físicas a través del chat interactivo con el asistente, para que la IA actúe directamente sobre los dispositivos IoT. | 8 |
-| 49 | US49 | Acuñación (Minting) de Eco-Tokens en Web3 | Como usuario constante, quiero recibir un Eco-Token (NFT) automáticamente en mi billetera, para ser recompensado tras mantener la telemetría en niveles óptimos durante 30 días. | 8 |
-| 50 | US50 | Visualización de Billetera Web3 | Como usuario, quiero ver mis Eco-Tokens acumulados en mi perfil o dashboard, para llevar un registro tangible y gamificado de mis logros como cuidador botánico. | 3 |
+| 47 | US47 | Análisis orientativo de fotografías | Como usuario, quiero analizar una fotografía de mi planta mediante IA, para consultar observaciones y orientación de cuidado. | 5 |
+| 48 | US48 | Acciones supervisadas desde el asistente | Como usuario, quiero revisar y confirmar propuestas de acciones de cuidado desde el asistente, para conservar el control sobre mis dispositivos. | 8 |
+| 49 | US49 | Emisión de medallas GreenBadge en Sepolia | Como usuario constante, quiero reclamar una medalla para mi billetera verificada cuando mi reto sea elegible, para conservar un reconocimiento digital de cuidado. | 8 |
+| 50 | US50 | Consulta de billetera y medallas | Como usuario, quiero consultar mi billetera vinculada y el estado de mis retos y medallas, para seguir mis logros. | 3 |
+
+
+**Trazabilidad del backlog al cierre.** Las estimaciones anteriores pertenecen al backlog del informe y no miden trabajo terminado. Las historias US10, US45 y US47–US50 se ajustan al contrato final: IA en servidor, avisos locales, análisis orientativo, acciones supervisadas y medallas reclamables. No se convierten en resultados las ideas de tienda móvil, cobro, asignación automática por especie o hardware que no estén acreditadas.
+
+| Grupo de historias | Evidencia en productos | Delimitación de cumplimiento |
+|---|---|---|
+| Landing: US01, US04, US18, US20–US24 | Sitio HTML, selector de idioma, funciones, reseñas, equipo, formularios y enlace web | No hay descarga de tienda ni alta persistida en lista de correos; comparar planes y FAQ debe contrastarse con las secciones efectivas de esta versión |
+| Cuenta: US13–US15, US19, US25, US43, US44, US46 | IAM, Profiles, perfil web y móvil | Los valores de plan no acreditan facturación ni pago; el cierre de sesión pertenece al cliente |
+| Jardín: US06, US11, US12, US16, US29, US38–US40 | Plant, parámetros configurables, clientes y asociación IoT | No se atribuye asignación automática de todos los umbrales o frecuencias por especie sin regla implementada |
+| Cuidados: US07, US09, US26–US28, US41, US42, US45 | Task, servicios de tareas, calendario y avisos locales | Recordatorios externos n8n son propuesta; no existe servicio push remoto acreditado |
+| IoT: US02, US03, US05, US08, US31–US34, US36 | Nodos, lecturas, estados, comandos y simulador | Firmware, botones y LCD se conservan como diseño antecedente; no se valida instalación física en los cuatro proyectos |
+| Clima: US30, US37 | Consulta por ciudad e interfaz de clima | No se concluye que lluvia modifique automáticamente tareas o que exista geolocalización efectiva en todos los entornos |
+| IA: US10, US35, US47, US48 | intelligence y clientes web/Flutter | Respuestas reales dependen del proveedor; confirmación y ejecución son estados distintos |
+| Recompensas: US49, US50 | rewards, GreenBadge, firma web y consulta móvil | Sepolia es testnet; las pruebas locales no acreditan treinta días ni una emisión pública |
+| Tema visual: US17 | Store de tema web y AppTheme Flutter | Se acredita código y pruebas concretas, no una auditoría visual de todos los componentes |
+
 
 <br>
 
@@ -2209,44 +2124,146 @@ En esta sección se define el glosario de términos y conceptos utilizados en el
 
 El propósito del Attribute-Driven Design (ADD) es traducir los requisitos funcionales, los atributos de calidad y las restricciones del sistema en decisiones arquitectónicas verificables. En NaturaTech, este proceso orienta el diseño hacia una solución modular, segura, observable y capaz de integrar dispositivos IoT con los servicios de gestión y orientación para el cuidado de plantas.
 
+En PlantSync, este propósito se materializa en un backend REST desarrollado con Java y Spring Boot, una aplicación web con Vue y TypeScript, una aplicación móvil con Flutter y una landing page con HTML, CSS y JavaScript. Los clientes comparten las reglas de negocio del servidor: la identidad del propietario, la autorización sobre plantas y dispositivos y la validación de acciones se resuelven en la API. El backend se despliega como una aplicación modular; la separación de responsabilidades por dominio no implica que cada contexto sea un microservicio independiente.
+
+**Papel de las tecnologías emergentes en la solución implementada**
+
+Las tecnologías se incorporan a procesos concretos del cuidado de plantas. Su aporte se explica a continuación junto con el alcance que puede sustentarse en los repositorios revisados al 29/11/2026.
+
+| Tecnología / capacidad | Aplicación en PlantSync | Aporte al problema y decisión de diseño | Evidencia y alcance |
+|---|---|---|---|
+| Inteligencia artificial generativa y análisis de imágenes | El módulo `intelligence` recibe fotografías para análisis asíncrono y gestiona conversaciones contextualizadas por planta. La web y Flutter permiten enviar imágenes, consultar estados e historial e interactuar con el asistente. | Convierte una fotografía o consulta en orientación de cuidado. Separar la integración del proveedor permite validar formatos, limitar solicitudes y comunicar resultados inconclusos o errores sin bloquear la gestión del jardín. | `AnalysisController`, `AnalysisService`, `AgentService` y `WorkspaceApi` móvil. Existe integración con Gemini en código; su disponibilidad y calidad de respuesta deben comprobarse con el proveedor real. Una recomendación no acredita un diagnóstico botánico exacto. |
+| Internet de las cosas (IoT) | La API administra nodos vinculados a plantas, lecturas y comandos. El repositorio backend contiene un simulador Python con diario SQLite para el seguimiento de comandos. | Relaciona el cuidado con datos del entorno y permite seguir una acción desde su solicitud hasta su recibo. Las validaciones de propiedad, vigencia y límites permanecen en el servidor. | Módulo `iot`, controladores Edge y `simulator/`. El simulador permite representar un dispositivo; no acredita una instalación física ni mediciones reales del ambiente. Registrar un nodo no inicia el envío de lecturas. |
+| Agente de IA con acciones supervisadas | El asistente puede producir propuestas que el usuario confirma o cancela antes de tramitar un comando de actuador. | Reduce la distancia entre la consulta y una acción de cuidado, conservando el control del usuario. Una propuesta del modelo no sustituye las validaciones de telemetría reciente, dispositivo y duración. | `AgentService`, endpoints de propuestas y pantallas del asistente. La confirmación, el envío y la ejecución son estados diferentes; la interfaz no debe equipararlos. |
+| Web3 y contratos inteligentes | El módulo `rewards` vincula billeteras mediante desafíos de firma, gestiona retos y se integra con el contrato Solidity `GreenBadge` en Ethereum Sepolia. La web incorpora conexión con Rabby; Flutter consulta el estado y abre la web para verificar la billetera. | Representa un logro de cuidado mediante una medalla verificable. Las reglas de elegibilidad se evalúan en el backend; blockchain registra la emisión, no certifica por sí misma el estado biológico de la planta. | `WalletService`, `RewardService`, contrato y prueba EVM local. Sepolia es una red de pruebas. El código y la prueba local no demuestran una emisión pública ni treinta días de cuidado cumplidos. |
+| Servicios cloud como soporte de integración | Los proyectos contienen configuración para Netlify, Render y MySQL en Aiven. | Permiten que web y móvil consuman una API común y separan la distribución de los clientes de la persistencia y los proveedores. | Archivos de configuración y URLs de referencia. Cloud es el soporte de ejecución de las capacidades emergentes; una URL configurada no prueba la publicación del último commit. |
+
+El valor arquitectónico de esta combinación está en conectar información, orientación y seguimiento de cuidados con responsabilidades explícitas. La landing comunica la propuesta; los clientes presentan los recorridos; el backend autoriza y conserva el estado; los adaptadores conectan proveedores y dispositivos. No se atribuyen al producto ahorros de agua, mejoras de supervivencia o cambios de hábitos que no hayan sido medidos.
+
+**Apartado obligatorio: uso propuesto de n8n y justificación**
+
+Se propone utilizar **n8n para orquestar recordatorios de tareas de cuidado pendientes**. Este apartado describe cómo se incorporaría al proyecto; **n8n no está implementado ni desplegado en los repositorios revisados**. La propuesta satisface el requerimiento docente de identificar y justificar un proceso sin exigir su implementación.
+
+El proceso parte de una capacidad existente: PlantSync registra tareas asociadas a plantas y ofrece `GET /api/v1/tasks/pending?plantId={id}`. Este endpoint comprueba el acceso a la planta. n8n actuaría como consumidor de la API y coordinador de la comunicación; las tareas y su cumplimiento continuarían bajo la responsabilidad del backend. Su finalidad sería acercar al usuario los cuidados que requieren atención sin exigirle abrir continuamente la aplicación.
+
+| Paso propuesto | Nodo / responsabilidad | Aplicación al proceso |
+|---|---|---|
+| 1. Iniciar la revisión | `Schedule Trigger` | Ejecutar una revisión diaria con zona horaria `America/Lima`; la hora se definiría según la preferencia del usuario. |
+| 2. Obtener tareas autorizadas | `HTTP Request` | Consultar la API con credenciales de integración y obtener únicamente tareas y destinatarios autorizados para recordatorios. |
+| 3. Seleccionar cuidados | Condición y transformación de datos | Seleccionar tareas pendientes correspondientes al período y agruparlas por destinatario; si no hay tareas, finalizar sin enviar mensajes. |
+| 4. Evitar duplicados | Registro persistente de notificaciones, por incorporar | Comprobar una clave compuesta por tarea, destinatario y fecha del recordatorio antes de solicitar el envío. |
+| 5. Notificar | Conector de correo configurado para el proyecto | Enviar un resumen de cuidados y un enlace a PlantSync únicamente a usuarios que hayan aceptado ese canal. El recordatorio no marcaría la tarea como completada. |
+| 6. Conservar trazabilidad | Registro de estado de entrega, por incorporar | Guardar identificador del envío, tarea y resultado para revisar fallos y resolver reintentos sin repetir comunicaciones ya confirmadas. |
+| 7. Tratar errores | Flujo de error con `Error Trigger` | Registrar fallos de ejecución y avisar al responsable operativo mediante el canal que se configure. |
+
+```mermaid
+flowchart LR
+  A[Horario diario propuesto] --> B[n8n consulta API autorizada]
+  B --> C{Tareas para recordar}
+  C -->|No| D[Finalizar]
+  C -->|Si| E[Comprobar duplicados y consentimiento]
+  E --> F[Enviar resumen de cuidados]
+  F --> G[Registrar resultado]
+  B -. fallo .-> H[Flujo de error]
+  F -. fallo .-> H
+```
+
+**Adaptaciones necesarias.** La API actual no expone un contrato específico de recordatorios para una cuenta de servicio con acceso delimitado a varios destinatarios. Antes de implementar el flujo se requeriría definir ese contrato y su autorización, incorporar preferencias y consentimiento del canal, configurar el proveedor de correo y persistir el control de envíos. No se reutilizarían credenciales de un administrador para recorrer plantas ajenas ni se daría a n8n acceso directo a MySQL. Los formularios de la landing actualmente validan el correo y muestran acceso a la web; no existe allí una suscripción persistida que pueda utilizarse como lista de destinatarios.
+
+**Justificación arquitectónica.** n8n permitiría visualizar la secuencia de consulta, selección y comunicación, y modificar horario o canal sin trasladar esas decisiones a las pantallas web y móvil. Las reglas de cuidado, autorización y cumplimiento permanecerían en Spring Boot para evitar duplicarlas. La automatización sería complementaria al servicio de notificaciones locales existente en Flutter: un recordatorio externo requeriría su propio consentimiento y control de duplicados. n8n no intervendría en el ciclo de control de actuadores, la confirmación de propuestas de IA ni la emisión de medallas.
+
+**Criterios de validación de la propuesta.** Si se implementa, una tarea elegible debería producir un único recordatorio por período; una tarea completada debería quedar excluida; un usuario sin consentimiento no debería recibir mensajes; un fallo de red debería conservar un estado revisable; y una credencial sin autorización debería recibir rechazo de la API. Son criterios para una implementación futura, no pruebas ejecutadas. La programación, las consultas REST y los flujos de error se sustentan en la documentación oficial de [Schedule Trigger](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/), [HTTP Request](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/) y [manejo de errores de n8n](https://docs.n8n.io/flow-logic/error-handling/).
+
 ### 4.1.2. Attribute-Driven Design Inputs
 
-Los insumos utilizados para el diseño arquitectónico se organizan en funcionalidad primaria, escenarios de atributos de calidad y restricciones del proyecto.
+Los insumos reúnen funcionalidades relevantes, atributos de calidad y restricciones derivadas del producto y de la implementación disponible. Las métricas siguientes se expresan como criterios verificables del diseño; solo se consideran resultados cuando una prueba registrada los respalda.
 
 #### 4.1.2.1. Primary Functionality (Primary User Stories)
 
-Las funcionalidades principales consideradas para el diseño son el registro e inicio de sesión de usuarios, la gestión del perfil, el registro y mantenimiento de plantas, la recepción de datos de sensores, la activación de actuadores, la programación de tareas de cuidado y la consulta de recomendaciones personalizadas mediante inteligencia artificial. Estas capacidades corresponden a las historias de usuario priorizadas en el Product Backlog del Capítulo III.
+| User Story ID | Título | Descripción / impacto arquitectónico | Criterios relevantes | Agrupación funcional |
+|---|---|---|---|---|
+| US14 / US13 | Registro e inicio de sesión | Establecen identidad común para web y móvil | Dada una cuenta válida, cuando se autentica, entonces accede a sus recursos; una solicitud sin sesión no accede a recursos privados | Identidad |
+| US06 / US29 | Registro y perfil de planta | Definen la propiedad y el recurso central de cuidados | Dada una planta propia, cuando se consulta, entonces la API entrega su información; un tercero no obtiene acceso | Jardín |
+| US28 / US27 / US07 | Tareas e historial | Relacionan planificación y cumplimiento con la planta | Dada una tarea pendiente, cuando se completa, entonces se registra su finalización y se conserva el historial | Cuidados |
+| US02 / US31 / US08 | Dispositivo y lecturas | Introducen identidad del nodo y telemetría | Dado un nodo vinculado, cuando se reciben lecturas autorizadas, entonces pueden consultarse para esa planta | Monitoreo |
+| US11 / US10 | Fotografías e integración de IA | Requieren proveedor externo y procesamiento con estados | Dada una imagen válida, cuando se acepta, entonces se crea un trabajo consultable; un fallo del proveedor se comunica sin exponer sus credenciales | Orientación |
+| US32 / US33 | Riego y luz | Requieren validaciones y seguimiento de acciones | Dada una propuesta vigente, cuando el propietario confirma, entonces el servidor valida las condiciones antes de crear el comando | Acciones supervisadas |
+| US04 | Acceso desde landing | Conecta presentación pública con productos digitales | Dado el acceso habilitado, cuando el visitante sigue el enlace, entonces llega a PlantSync web | Descubrimiento |
+
+La selección reutiliza identificadores del capítulo III. La asignación automática de umbrales por especie incluida en US06 no se deduce del alta de una planta: el código actual conserva umbrales configurables. Las historias US49 y US50 corresponden a recompensas y su alcance se detalla en 5.8.
 
 #### 4.1.2.2. Quality Attribute Scenarios
 
-Los escenarios de calidad más relevantes son los siguientes:
-
-+ **Seguridad:** ante una solicitud de acceso o modificación de información, el sistema debe autenticar al usuario y autorizar la operación según sus roles, evitando el acceso no permitido.
-+ **Disponibilidad:** ante la pérdida temporal de comunicación con un dispositivo IoT, el sistema debe conservar el último estado válido y reanudar la sincronización cuando el dispositivo vuelva a estar disponible.
-+ **Rendimiento:** ante la recepción de telemetría, el sistema debe procesar y publicar los datos sin retrasos que impidan detectar condiciones críticas de la planta.
-+ **Modificabilidad:** ante la incorporación de un nuevo tipo de sensor o regla de cuidado, el cambio debe limitarse al contexto y los componentes relacionados sin afectar el resto del sistema.
-+ **Interoperabilidad:** ante el intercambio de información entre bounded contexts y servicios externos, los mensajes deben mantener contratos claros y trazables.
+| ID / atributo | Fuente | Estímulo | Artefacto | Entorno | Respuesta | Medida de aceptación |
+|---|---|---|---|---|---|---|
+| QA01 Seguridad | Usuario autenticado | Solicita una planta ajena | ResourceAccess y API | Sesión válida con propietario distinto | Rechazar acceso sin entregar el recurso | Cero recursos ajenos expuestos en casos de autorización |
+| QA02 Consistencia | Cliente web/móvil | Repite una solicitud de análisis | AnalysisService | Misma cuenta y clave | Recuperar trabajo existente o rechazar contenido incompatible | Un trabajo por par propietario/clave; conflicto si cambia la huella |
+| QA03 Disponibilidad funcional | Proveedor IA | Falla una consulta | GeminiClient y cliente | Proveedor sin respuesta o cuota | Comunicar error y conservar acceso al resto del jardín | Cero comandos originados por el fallo; estado de análisis consultable |
+| QA04 Seguridad operativa | Usuario | Confirma una propuesta de riego | AgentService | Planta y nodo vinculados | Revisar vigencia, humedad y límites | Máximo tres confirmaciones por nodo/hora; rechazo si riego no es necesario |
+| QA05 Procesamiento asíncrono | Usuario | Envía fotografía válida | AnalysisService / Worker | Worker habilitado | Encolar y procesar sin mantener la carga HTTP abierta | Trabajo identificable; polling del worker de 5000 ms por defecto, sin prometer latencia del proveedor |
+| QA06 Modificabilidad | Equipo | Ajusta modelo Gemini | Configuración / GeminiClient | Cambio de proveedor configurado | Encapsular parámetros fuera de las vistas | Sin claves de proveedor en los clientes; configuración del modelo en backend |
+| QA07 Trazabilidad | Nodo/simulador | Reporta recibo de comando | AgentDeviceController | Comando vigente | Actualizar su estado y permitir consulta | Identificador correlacionable; no equiparar entrega con ejecución |
 
 #### 4.1.2.3. Constraints
 
-El diseño de la solución se encuentra determinado por la implementación de una arquitectura basada en servicios y bounded contexts, así como por la integración de dispositivos Arduino y diferentes tipos de sensores. Además, contempla la conexión con servicios externos de inteligencia artificial y el almacenamiento de la información relacionada con los usuarios y las plantas. Para garantizar una adecuada organización del sistema, se mantiene una distribución clara de responsabilidades entre los distintos contextos: IAM, Profiles, PlantProfiles, IoT Management, CareScheduling y PlantGuidance.
+| Technical Story ID | Restricción | Descripción | Criterio de aceptación | Ámbito |
+|---|---|---|---|---|
+| C01 | API común | Web y Flutter consumen REST/JSON del mismo backend | La autorización y propiedad se validan en servidor | Todos los productos |
+| C02 | Stack implementado | Java 21/Spring Boot, Vue/TypeScript, Flutter/Dart y landing estática | El informe utiliza las tecnologías declaradas en sus manifiestos | Construcción |
+| C03 | Persistencia relacional | MySQL y migraciones Flyway; H2 en pruebas/local según perfil | Esquema y migraciones distinguen entorno local de MySQL | Datos |
+| C04 | Secretos en servidor | Claves IA, base de datos y cuenta emisora no se incorporan a clientes | Configuración por entorno; el informe no publica valores secretos | Integraciones |
+| C05 | Simulación explícita | El backend incluye simulador HTTP de IoT | Las lecturas simuladas se identifican como tales | Monitoreo |
+| C06 | Alcance Web3 | Medallas en Sepolia y firma Rabby desde web | No describir tokens de valor económico ni firma nativa Flutter inexistente | Recompensas |
+| C07 | n8n documental | El docente exige identificar un uso, sin implementarlo | Justificación obligatoria en 4.1.1 con proceso, integración y límites | Informe |
+
+Los identificadores QA y C organizan este análisis documental; no se presentan como tickets históricos del equipo.
 
 ### 4.1.3. Architectural Drivers Backlog
 
-Los principales drivers arquitectónicos priorizados son: proteger la identidad y los datos del usuario; garantizar la comunicación confiable con los dispositivos IoT; procesar telemetría y detectar condiciones críticas; mantener límites claros entre los bounded contexts; permitir la evolución independiente de cada capacidad; y ofrecer recomendaciones oportunas a partir de la información de las plantas y sus sensores.
+La prioridad se deriva del impacto sobre datos, acciones y continuidad de uso. No se afirma una sesión de Quality Attribute Workshop que no tenga acta disponible.
+
+| Driver ID | Driver | Descripción | Importancia para stakeholders | Complejidad técnica |
+|---|---|---|---|---|
+| AD01 | QA01 + C01 | Identidad y propiedad comunes | High | High |
+| AD02 | QA04 + QA07 | Confirmación y seguimiento seguro de comandos | High | High |
+| AD03 | US06/US28 y C03 | Jardín y cuidados persistentes | High | Medium |
+| AD04 | QA02/QA05 | Trabajos de fotografía con idempotencia | High | High |
+| AD05 | QA03/QA06 y C04 | Aislamiento de proveedores y errores | High | Medium |
+| AD06 | C05 | Fuente IoT representada por simulador | Medium | Medium |
+| AD07 | C06 | Vinculación de billetera y medallas verificables | Medium | High |
+| AD08 | C07 | Automatización de recordatorios justificada con n8n | High | Low para documentación; implementación fuera del alcance |
 
 ### 4.1.4. Architectural Design Decisions
 
-Se decidió organizar el dominio mediante bounded contexts independientes, utilizar una arquitectura por capas dentro de cada contexto, separar las responsabilidades de dominio, aplicación, interfaces e infraestructura, y emplear contratos explícitos para la comunicación entre contextos. La integración con capacidades externas se realiza mediante fachadas o adaptadores, reduciendo el acoplamiento con proveedores y servicios de terceros. La arquitectura C4 se utiliza para representar el sistema, sus contenedores y sus relaciones.
+La implementación se apoya en un monolito modular y clientes separados. La evaluación siguiente explica las decisiones observables frente a alternativas; no convierte las alternativas en implementaciones del proyecto.
+
+| Driver | Alternativa evaluada | Ventaja | Costo / limitación | Decisión observada |
+|---|---|---|---|---|
+| AD01/AD03 | Monolito modular | Centraliza autorización y transacciones; mantiene paquetes por dominio | Comparte despliegue y base de datos | Adoptado en Spring Boot |
+| AD01/AD03 | Microservicios por contexto | Despliegue independiente | Requiere coordinación distribuida y operación adicional | No implementado |
+| AD04 | Análisis síncrono | Flujo HTTP simple | La carga queda ligada a la latencia externa | No es el contrato de análisis adoptado |
+| AD04 | Trabajo persistido y worker | Estado consultable e idempotencia | Requiere procesamiento y recuperación de trabajos | Adoptado con PlantAnalysis y AnalysisWorker |
+| AD02 | Acción directa del modelo | Menos pasos | Omite confirmación y reglas deterministas | Descartada por el flujo implementado |
+| AD02 | Propuesta y confirmación | Separa orientación, consentimiento y ejecución | Más estados que seguir | Adoptada en AgentService |
+| AD05 | Proveedor invocado desde cliente | Reduce intermediación | Expone credenciales y duplica validación | No utilizado para Gemini |
+| AD05 | Adaptador en servidor | Centraliza cuotas, formato y manejo de errores | El backend coordina la integración | Adoptado con GeminiClient |
+| AD07 | Registro exclusivamente local | Menor complejidad de operación | No produce medalla verificable en cadena | Se usa para progreso; emisión adicional en Sepolia |
+| AD08 | Orquestación externa n8n | Permite coordinar consultas y notificaciones | Requiere contrato de servicio y control de envíos | Propuesta documentada, sin implementación |
 
 ### 4.1.5. Quality Attribute Scenario Refinements
 
-Los escenarios iniciales se refinan asociando cada atributo con un contexto y una respuesta verificable. IAM concentra autenticación y autorización; IoT Management concentra la recepción, validación y procesamiento de telemetría; PlantProfiles mantiene la información de las plantas; CareScheduling administra las tareas programadas; y PlantGuidance consume la información necesaria para generar recomendaciones. Esta distribución permite evaluar seguridad, disponibilidad, rendimiento y modificabilidad en el límite arquitectónico donde cada decisión tiene efecto.
+**Escenario refinado QA01 — acceso a datos propios.** El objetivo de negocio es conservar la privacidad del jardín. La fuente es una cuenta autenticada; el estímulo es una consulta sobre el identificador de otra cuenta; el artefacto es el endpoint protegido y ResourceAccess; el entorno es una API activa. La respuesta es rechazar la operación sin incluir datos ajenos. La medida es cero lecturas o escrituras no autorizadas en los casos probados. La principal cuestión de revisión es comprobar propiedad además de rol en cada ruta.
+
+**Escenario refinado QA02 — reenvío de fotografía.** El cliente puede repetir una solicitud después de un problema de conexión. AnalysisService combina propietario, clave y huella de la imagen saneada y planta. La respuesta es devolver el trabajo existente si coincide el contenido o rechazar el conflicto. La medida es una fila por propietario/clave, apoyada por una restricción única. El caso pendiente de evaluación operativa es la recuperación de un cliente que pierde el identificador de su trabajo; no se presupone que el timeout implique ausencia de escritura.
+
+**Escenario refinado QA04 — confirmación de riego.** La fuente es el propietario; el estímulo es confirmar una propuesta vigente; los artefactos son AgentService, la planta y el nodo bloqueados durante validación. Se revisa que la humedad requiera riego, no exista un comando activo y no se superen tres confirmaciones en una hora. El comando recibe vencimiento de 60 segundos. Las medidas verificables son rechazo de propuestas incompatibles y ausencia de comandos duplicados por reconfirmación. La ejecución física requiere el recibo correspondiente y no se deduce de la confirmación.
+
+**Escenario refinado QA03 — indisponibilidad de IA.** La fuente es el proveedor externo; el estímulo es una respuesta fallida o ausencia de configuración; los artefactos son GeminiClient, análisis y conversación. La respuesta es un código de error seguro y un estado comprensible para el cliente. La medida es que el fallo no cree acciones de actuadores ni exponga credenciales; los flujos de jardín y tareas mantienen su independencia funcional. No se fija un porcentaje de disponibilidad sin mediciones de operación.
 
 ## 4.2. Strategic-Level Domain-Driven Design
 
 ### 4.2.1. EventStorming
-Como grupo llevamos a cabo una reunión de EventStorming con la finalidad de entender el ámbito del problema y proponer un enfoque inicial al modelado general de Innospace. Esta actividad tuvo una duración aproximada de 1-2 horas, durante las cuales identificamos los eventos clave, los participantes y las normas que determinan las interacciones entre los estudiantes y las empresas.
+El EventStorming documentado modela el cuidado de plantas en PlantSync: registro, programación de cuidados, recepción de lecturas y consulta de orientación. Las capturas siguientes conservan los pasos del modelado aportado por el equipo. Se describen sus artefactos y resultados sin atribuir una duración de sesión ni participantes que no estén respaldados por un acta.
 
 A lo largo de la sesión, utilizamos una herramienta colaborativa para estructurar y visualizar los elementos, lo que nos permitió conversar, llegar a un acuerdo y definir los primeros contextos delimitados del sistema. El resultado es un mapa preliminar del ámbito que servirá como fundamento para el análisis y diseño más detallado en las etapas siguientes.
 
@@ -2258,7 +2275,7 @@ __Paleta de colores aplicados a los post-its utilizados:__
 + 🟪 Rosado: External System (Sensores, Actuadores, APIs externas).
 + 🟩 Verde: Read Model (Lo que el usuario ve: Dashboards, Notificaciones).
 + 🟨 Amarillo Oscuro (grande): Aggregate / System (El componente de software que procesa la lógica).
-+ 🟪 Lila: Policy (Regla de negocio: "Si pasa X, entonces haz Y"). 
++ 🟪 Lila: Policy (Regla de negocio: "Si pasa X, entonces haz Y").
 
 __Primer paso:__
 <p align="center">
@@ -2554,6 +2571,19 @@ En esta sección se desarrollan los Bounded Context Canvases correspondientes a 
   <img src="Images/cap4/canvas-context/bounded-context-canva6.png" alt="iam canvas" width="100%" />
 </p>
 
+**Síntesis de canvases alineada con la implementación final**
+
+| Contexto | Capacidades y modelo propios | Entradas / salidas | Dependencias y límite |
+|---|---|---|---|
+| IAM | Cuenta, credenciales y roles; User y Role | Registro, autenticación, consulta de sesión | No administra la firma de billetera; esa capacidad está en rewards |
+| Profiles | Nombre, imagen y plan; Profile | Alta y edición del perfil, búsqueda por usuario | Referencia a IAM por UserId; un plan no prueba pago |
+| PlantProfiles | Planta y parámetros; Plant | Datos de planta, fechas y umbrales | Propiedad por perfil; no conserva telemetría |
+| CareScheduling | Programación y cumplimiento; Task | Alta, finalización, pendientes e historial | Referencias a planta y perfil; no confirma ejecución física |
+| IoT Management | Nodo, lectura y comando; IoTNode, SensorReading y ActuatorCommand | Vinculación, telemetría y sincronización HTTP | Fuente simulada disponible; no depende de MQTT en el flujo revisado |
+| Inteligencia Botánica | Trabajo fotográfico; PlantAnalysis | Imagen saneada y estado/resultado | Comparte intelligence; GeminiClient integra proveedor |
+| PlantGuidance | Conversation, ActionProposal y AiQuota | Mensaje, propuesta, confirmación y recibos | Comparte intelligence; consulta planta/nodo y valida reglas |
+| EcoRewards | Reward, WalletBinding y WalletChallenge | Firma, inscripción, progreso y reclamación | Reglas del backend y SepoliaClient; no certifica salud botánica |
+
 ### 4.2.5. Context Mapping
 
 En esta sección se desarrolló un conjunto de context maps con el propósito de representar y analizar las relaciones existentes entre los bounded contexts que conforman el sistema. Con base en la información recopilada, se estudiaron diferentes alternativas de diseño, considerando los posibles cambios en la estructura del sistema al reorganizar, agrupar, dividir o mantener aisladas determinadas capabilities. Para este análisis se tomaron en cuenta distintos patrones de Domain-Driven Design, entre ellos Customer/Supplier, Conformist, Anti-corruption Layer y Shared Kernel. La evaluación de estas alternativas permitió determinar el enfoque más adecuado para organizar la arquitectura del dominio. A continuación, se detallan las opciones consideradas para Tavolo y se presenta la propuesta finalmente seleccionada.
@@ -2582,2264 +2612,983 @@ En esta alternativa se agrupan los bounded contexts IoT Management y Analytics e
   <img src="Images/cap4/contex-mapping/context-mapping3.png" alt="1st option context mapping" width="100%" />
 </p>
 
-Finalmente, se seleccionó la Opción 1, ya que permite mantener los seis bounded contexts separados y con responsabilidades claramente delimitadas. Esta alternativa resulta más adecuada porque evita mezclar capacidades distintas, como la gestión de plantas, la planificación de cuidados, la comunicación IoT, el análisis de datos y el soporte mediante chatbot. Aunque implica una mayor cantidad de relaciones entre contextos, ofrece una arquitectura más ordenada, escalable y fácil de mantener, permitiendo que cada contexto evolucione de forma independiente según las necesidades del sistema.
+La opción de separación funcional se conserva como base del diseño. En la implementación final, IAM, Profiles, PlantProfiles, CareScheduling e IoT se reconocen en paquetes propios; análisis y orientación se implementan conjuntamente en intelligence y las recompensas en rewards. Las capturas anteriores muestran alternativas del modelado estratégico, mientras que el siguiente mapa describe las dependencias observables en el backend actual. La separación es lógica dentro de una aplicación; no supone despliegues independientes.
+
+```mermaid
+flowchart LR
+ IAM["IAM"] --> Profiles["Profiles"]
+ Profiles --> Plants["PlantProfiles"]
+ Plants --> Tasks["CareScheduling / tasks"]
+ Plants --> IoT["IoT Management"]
+ AI["Analisis y PlantGuidance / intelligence"] --> Plants
+ AI --> IoT
+ Rewards["EcoRewards / rewards"] --> Plants
+ Rewards --> IoT
+ AI --> Gemini["Gemini API"]
+ Rewards --> Chain["Sepolia RPC"]
+```
+
+Las consultas entre módulos se resuelven mediante servicios, repositorios y comprobaciones de acceso en el mismo proceso. GeminiClient y SepoliaClient actúan como fronteras frente a servicios externos. No se declara una publicación distribuida de eventos ni una infraestructura de mensajería que no esté presente en estos proyectos.
 
 ## 4.3. Software Architecture
 
+Las siguientes vistas describen los productos y dependencias identificados en los cuatro repositorios. Separan usuarios, sistema, contenedores ejecutables y destinos de despliegue. Representan estructura y configuración; el estado operativo se documenta en el capítulo VII.
+
 ### 4.3.1. Software Architecture System Landscape Diagram
 
-Este diagrama representa la visión de más alto nivel del ecosistema de la startup NaturaTech, mostrando las interacciones que mantienen los diferentes actores con la plataforma PlantSync, el hardware IoT y los servicios externos.
+La landing introduce el producto; web y móvil ofrecen acceso personal. Los administradores utilizan funciones reservadas de la web. Los servicios externos apoyan análisis, clima y emisión de medallas; el simulador representa una fuente de telemetría y recibos.
 
-![diagram-landscape](Images/cap4/C4/diagram_landscape.png)
-
-<p align="center">
-  Elaboración propia
-</p>
+```mermaid
+flowchart TB
+ U["Cuidador principiante o experimentado"] --> L["Landing PlantSync"]
+ U --> PS["Sistema PlantSync: web, movil y API"]
+ A["Administrador"] --> PS
+ L --> PS
+ PS --> G["Gemini API"]
+ PS --> W["Servicio meteorologico OpenWeather"]
+ PS --> E["Ethereum Sepolia"]
+ R["Rabby Wallet del usuario"] --> PS
+ S["Simulador IoT Python"] <--> PS
+```
 
 ### 4.3.2. Software Architecture Context Level Diagrams
 
-Este diagrama representa el enfoque central de la solución PlantSync, mostrando las interacciones directas que mantiene la plataforma principal con sus distintos tipos de usuarios, el hardware IoT y las dependencias tecnológicas externas.
+PlantSync administra cuentas, plantas y cuidados. Las fronteras externas son explícitas: Gemini recibe solicitudes del servidor, OpenWeather responde consultas climáticas, Sepolia recibe solicitudes de la integración blockchain y Rabby firma desde el navegador. n8n pertenece al diseño de automatización propuesto y no al contexto implementado.
 
-<img src="Images/cap4/C4/diagram_context.png" alt="System Context Diagram" width="800"/>
-
-<p align="center">
-  Elaboración propia
-</p>
+```mermaid
+flowchart LR
+ U["Usuario: organiza plantas y cuidados"] --> P["PlantSync"]
+ ADM["Administrador: usuarios y analitica"] --> P
+ P --> AI["Gemini: analisis y conversacion"]
+ P --> WEATHER["OpenWeather: clima por ciudad"]
+ P --> CHAIN["Sepolia: medallas"]
+ WALLET["Rabby: autorizacion de firma"] <--> P
+ SIM["Simulador: lecturas y recibos"] <--> P
+```
 
 ### 4.3.3. Software Architecture Container Level Diagrams
 
-Este diagrama detalla la arquitectura interna de la plataforma PlantSync, exponiendo los diferentes contenedores de software, las tecnologías empleadas en cada uno y los flujos de comunicación y datos entre estas piezas.
+El backend Spring Boot constituye un único contenedor de aplicación con módulos de negocio y adaptadores. MySQL conserva los datos; los clientes no consultan directamente la base. Flutter comparte la API y abre la web para la verificación de billetera. La landing es un producto estático y sus formularios no tienen persistencia de suscripción.
 
-<img src="Images/cap4/C4/diagram_conteiners.png" alt="Container Level Diagram" width="800"/>
-
-<p align="center">
-  Elaboración propia
-</p>
+```mermaid
+flowchart TB
+ L["Landing: HTML, CSS, JavaScript"] --> WEB["Web SPA: Vue 3 y TypeScript"]
+ WEB -->|REST JSON y JWT| API["Backend API: Java 21 y Spring Boot"]
+ MOB["App movil: Flutter y Dart"] -->|REST JSON y JWT| API
+ MOB -->|Abrir verificacion de billetera| WEB
+ WEB <--> R["Rabby Wallet"]
+ API --> DB[("MySQL / Flyway")]
+ API --> G["Gemini API"]
+ API --> W["OpenWeather"]
+ API --> S["Sepolia RPC / GreenBadge"]
+ SIM["Simulador IoT Python"] <--> API
+ SIM --> J[("Diario SQLite local")]
+```
 
 ### 4.3.4. Software Architecture Deployment Diagrams
 
-Este diagrama ilustra la infraestructura y el entorno de ejecución de la solución PlantSync, mapeando cómo se distribuyen físicamente los contenedores de software en la nube de Microsoft Azure, los dispositivos cliente de los usuarios y los microcontroladores IoT instalados en sus hogares.
+La configuración del backend utiliza Render y MySQL en Aiven; el frontend contiene configuración Netlify. La landing declara una URL Netlify en su README. El móvil dispone de un APK Android de desarrollo. Estas referencias reemplazan la descripción anterior de Azure, que no corresponde a los archivos de despliegue revisados.
 
-![diagram-deployment](Images/cap4/C4/diagram_deploy.png)
+```mermaid
+flowchart TB
+ subgraph Cliente["Dispositivos cliente"]
+  Browser["Navegador / Vue / Rabby"]
+  Phone["Android / Flutter"]
+ end
+ subgraph Netlify["Netlify"]
+  Landing["Landing estatica"]
+  Static["Build web Vite"]
+ end
+ subgraph Render["Render"]
+  API["Contenedor Java / Spring Boot"]
+ end
+ subgraph Aiven["Aiven"]
+  DB[("MySQL")]
+ end
+ Browser --> Landing
+ Browser --> Static
+ Browser -->|HTTPS| API
+ Phone -->|HTTPS| API
+ API -->|Conexion MySQL configurada| DB
+ API --> Providers["Gemini / OpenWeather / Sepolia RPC"]
+ Sim["Proceso simulador Python"] <--> API
+```
 
-<p align="center">
-  Elaboración propia
-</p>
+El capítulo VII identifica los archivos de configuración, resultados locales y límites de la evidencia publicada. La existencia de estos destinos no permite deducir qué commit está activo en cada servicio.
 
-<div style="page-break-before: always;"></div>
+# Capítulo V: Tactical-Level Software Design
 
-# Capítulo V: Tactical-Level Domain-Driven Design
+Este capítulo documenta las clases y persistencia presentes en el backend al 29/11/2026. Se conserva la descomposición funcional del diseño estratégico y se la relaciona con los paquetes reales. IAM, Profiles, PlantProfiles, IoT y CareScheduling tienen paquetes por capas. Inteligencia Botánica y PlantGuidance comparten el paquete `intelligence`; EcoRewards se implementa en `rewards`. En estos dos paquetes las responsabilidades están separadas por clases, sin subpaquetes físicos para cada capa. No se atribuyen al código agregados ni adaptadores inexistentes.
 
-Este capítulo presenta el diseño táctico objetivo de PlantSync. La base reutilizada incluye aplicaciones Vue y Flutter, Backend API Java/Spring Boot con MySQL, Edge Python/Flask con SQLite y firmware ESP32 en C++. Las extensiones de diagnóstico visual, agente de IA y recompensas Web3 son propuestas de integración; su presencia en este diseño no constituye evidencia de implementación, despliegue o validación.
+Los diagramas siguientes son vistas documentales del código y de las migraciones Flyway, expresadas en Mermaid. Las asociaciones entre contextos representan referencias por identificador y autorización de aplicación, salvo las claves foráneas expresamente declaradas en SQL. Los getters y setters generados con Lombok se omiten del dibujo para mantener legibilidad; los métodos de negocio explícitos y campos propios se incluyen. Los agregados auditables heredan identificador y fechas de auditoría.
 
-Los ocho bounded contexts son módulos con propiedad lógica de sus modelos y tablas dentro del mismo Backend API. La separación de comandos y consultas es lógica y comparte persistencia; no se proponen ocho microservicios. Los clientes usan REST/JSON sobre HTTPS. Entre módulos se utilizan fachadas de aplicación y eventos internos publicados después de confirmar la persistencia; no se requiere RabbitMQ, Kafka ni Redis para este alcance. Edge sincroniza por HTTP/HTTPS y conserva las reglas locales necesarias para operar cuando la nube no está disponible.
+## 5.1. Bounded Context: IAM
 
-| Bounded context | Responsabilidad y límites |
-|---|---|
-| IAM | Autenticación, roles y vinculación verificada de una wallet opcional; no acuña recompensas. |
-| Profiles | Datos personales y plan del usuario; no gestiona identidades criptográficas. |
-| PlantProfiles | Registro, especie y propiedad de plantas, además de historial de cuidado con referencias a otros contextos. |
-| IoT Management | Nodos, telemetría, configuración y seguimiento de estados deseados/reportados mediante Edge. |
-| CareScheduling | Tareas y recordatorios; completar una tarea manual no demuestra ejecución de un actuador. |
-| Inteligencia Botánica y Análisis Externo | Evaluación de condiciones y análisis visual orientativo mediante Google Gemini API; no autoriza actuadores. |
-| PlantGuidance | Asesoría conversacional y propuestas de acciones acotadas mediante Google Gemini API; verifica políticas antes de delegar a IoT. |
-| EcoRewards | Progreso verificable y emisión opcional de Eco-Badges ERC-721 en Ethereum Sepolia mediante Alchemy y Web3j. |
+Paquete de implementación: `com.plantsync.platform.iam`.
 
-Google Gemini API es el proveedor seleccionado para ambos usos de IA, con puertos y adaptadores separados. El modelo se configura en infraestructura para poder cambiarlo sin modificar el dominio. Los umbrales de cuidado y la política de recompensas son datos versionados definidos por el proyecto; una respuesta generativa no determina los rangos que conceden una recompensa. MetaMask firma el desafío de IAM desde la aplicación web; el usuario conserva sus claves. La aplicación Flutter consulta diagnósticos y recompensas por REST y deriva la vinculación de wallet a la web en el MVP.
+### 5.1.1. Domain Layer
 
-**Estado de los diagramas:** los C4 de contexto, contenedores y despliegue del capítulo IV son la referencia de arquitectura objetivo. Las imágenes tácticas heredadas que se señalan en este capítulo quedan pendientes de actualización. El landscape debe alinearse con los proveedores ya seleccionados. Los canvases y el context map deben reflejar los mismos ocho contextos y contratos aquí descritos.
+Gestiona el registro, la autenticación y los roles. La billetera se administra en el módulo rewards y no forma parte del agregado User.
 
-### 5.1. Bounded Context: IAM
-El bounded context **Identity and Access Management (IAM)** concentra las responsabilidades relacionadas con autenticación, autorización y vinculación segura de identidades externas del usuario.
-
-En la arquitectura objetivo de PlantSync, IAM forma parte del Backend API desarrollado en Java y Spring Boot. La separación entre comandos y consultas sigue un enfoque CQRS a nivel lógico; ambos tipos de operaciones comparten el mismo modelo de persistencia relacional y no representan microservicios desplegados independientemente.
-
-Además del registro e inicio de sesión tradicional mediante correo electrónico y contraseña, IAM permite vincular de manera opcional una dirección Ethereum controlada por el usuario. Esta vinculación se realiza mediante un desafío criptográfico de un solo uso firmado desde MetaMask. PlantSync nunca recibe ni almacena la clave privada de la billetera.
-
-La billetera no sustituye la autenticación tradicional y no es necesaria para utilizar las funciones principales de cuidado de plantas.
-
-#### 5.1.1. Domain Layer
-
-La capa de dominio encapsula las reglas relacionadas con usuarios, roles y asociaciones verificadas entre una cuenta PlantSync y una dirección Ethereum.
-
-**Aggregate: `User`**
-
-El agregado `User` representa la identidad principal de un usuario registrado en PlantSync. Es responsable de mantener consistentes sus credenciales y roles de autorización.
-
-| Atributo | Tipo | Visibilidad | Descripción |
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| id | Long | Private | Identificador interno del usuario. |
-| email | String | Private | Correo electrónico único utilizado para autenticación. |
-| passwordHash | String | Private | Hash de la contraseña del usuario. |
-| roles | Set<Role> | Private | Roles asignados al usuario. |
+| `User` | Identidad con correo, contraseña protegida y roles. | `String email`; `String password`; `Set<Role> roles` | `addRole()`, `addRoles()`, `updateInformation()` |
+| `Role` | Rol del catálogo de autorización. | `Long id`; `Roles name` | `getStringName()` |
 
-**Métodos**
+Tipos de valor y enumeraciones del paquete: `Roles`.
 
-| Método | Retorno | Visibilidad | Descripción |
+### 5.1.2. Interface Layer
+
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+| Controlador real | Mapeos declarados |
+|---|---|
+| `AuthenticationController` | BASE `/api/v1/authentication`; POST `/sign-in`; POST `/sign-up` |
+| `MeController` | BASE `/api/v1/me`; GET sobre ruta base |
+| `RolesController` | BASE `/api/v1/roles`; GET sobre ruta base |
+| `UsersController` | BASE `/api/v1/users`; GET `/{userId}`; PUT `/{id}`; GET sobre ruta base |
+
+### 5.1.3. Application Layer
+
+UserCommandServiceImpl y UserQueryServiceImpl coordinan comandos y consultas. Los servicios de roles resuelven el catálogo de permisos. La sesión se comprueba con el endpoint /me.
+
+### 5.1.4. Infrastructure Layer
+
+Spring Security aplica autenticación y autorización; BCryptHashingService protege contraseñas y el servicio de tokens produce y valida JWT. UserRepository y RoleRepository utilizan Spring Data JPA.
+
+### 5.1.5. Bounded Context Software Architecture Component Level Diagrams
+
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
+
+```mermaid
+flowchart LR
+  C["Interfaces REST: AuthenticationController, MeController"] --> A["Servicios de IAM"]
+  A --> D["Modelo: User, Role"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+```
+
+### 5.1.6. Bounded Context Software Architecture Code Level Diagrams
+
+#### 5.1.6.1. Bounded Context Domain Layer Class Diagrams
+
+```mermaid
+classDiagram
+  class User {
+    -String email
+    -String password
+    -Set roles
+    +addRole()
+    +addRoles()
+    +updateInformation()
+  }
+  class Role {
+    -Long id
+    -Roles name
+    +getStringName()
+  }
+  User "*" --> "*" Role : roles
+```
+
+#### 5.1.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  users {
+    datetime created_at
+    bigint id PK
+    datetime updated_at
+    varchar password
+    varchar email
+  }
+  roles {
+    bigint id PK
+    enum name
+  }
+  user_roles {
+    bigint role_id PK
+    bigint user_id PK
+  }
+  users ||--o{ user_roles : user_id
+  roles ||--o{ user_roles : role_id
+```
+
+Restricciones SQL adicionales: `unique (email)`; `foreign key (role_id) references roles (id)`; `foreign key (user_id) references users (id)`.
+
+
+## 5.2. Bounded Context: Profiles
+
+Paquete de implementación: `com.plantsync.platform.profiles`.
+
+### 5.2.1. Domain Layer
+
+Mantiene el perfil personal asociado al usuario: nombre, imagen y valores de plan y estado de pago. Estos campos no acreditan una pasarela de cobro implementada.
+
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| getId() | Long | Public | Obtiene el identificador del usuario. |
-| getEmail() | String | Public | Obtiene el correo electrónico. |
-| addRole(Role) | User | Public | Asigna un rol al usuario evitando inconsistencias. |
-| addRoles(List<Role>) | User | Public | Asigna un conjunto válido de roles. |
-| updateEmail(String) | User | Public | Actualiza el correo electrónico aplicando las validaciones correspondientes. |
+| `Profile` | Datos personales y preferencias comerciales del perfil. | `PersonName personName`; `String profilePictureBase64`; `SubscriptionPlan subscriptionPlan`; `UserId userId`; `PaymentStatus paymentStatus` | `updateInformation()` |
 
-El hash de contraseña es utilizado internamente durante el proceso de autenticación y no debe exponerse como parte de los recursos enviados a los clientes.
+Tipos de valor y enumeraciones del paquete: `PaymentStatus`, `PersonName`, `SubscriptionPlan`, `UserId`.
 
----
+### 5.2.2. Interface Layer
 
-**Entity: `Role`**
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
-Representa un rol persistido que puede ser asignado a uno o más usuarios.
+| Controlador real | Mapeos declarados |
+|---|---|
+| `ProfilesCommandController` | BASE `/api/v1/profiles`; PUT `/{id}`; POST sobre ruta base |
+| `ProfilesQueryController` | BASE `/api/v1/profiles`; GET `/{profileId}`; GET `/by-user-id`; GET sobre ruta base |
 
-| Atributo | Tipo | Descripción |
-|---|---|---|
-| id | Long | Identificador persistente del rol. |
-| name | Roles | Nombre lógico del rol. |
+### 5.2.3. Application Layer
 
----
+ProfileCommandServiceImpl y ProfileQueryServiceImpl coordinan alta, actualización y consulta del perfil, incluyendo su búsqueda por usuario.
 
-**Value Object / Enum: `Roles`**
+### 5.2.4. Infrastructure Layer
 
-Define los roles reconocidos por PlantSync.
+ProfileRepository persiste el agregado mediante JPA. PersonName y UserId se incorporan al modelo sin convertir al perfil en autoridad de autenticación.
 
-Inicialmente se consideran:
+### 5.2.5. Bounded Context Software Architecture Component Level Diagrams
 
-- `ROLE_USER`
-- `ROLE_ADMIN`
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
 
----
+```mermaid
+flowchart LR
+  C["Interfaces REST: ProfilesCommandController, ProfilesQueryController"] --> A["Servicios de Profiles"]
+  A --> D["Modelo: Profile"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+```
 
-**Aggregate: `WalletAssociation`**
+### 5.2.6. Bounded Context Software Architecture Code Level Diagrams
 
-Representa una asociación verificada entre una cuenta PlantSync y una dirección Ethereum.
+#### 5.2.6.1. Bounded Context Domain Layer Class Diagrams
 
-La existencia de este agregado no significa que PlantSync controle la billetera. Únicamente registra que el usuario demostró control sobre una dirección mediante una firma válida.
+```mermaid
+classDiagram
+  class Profile {
+    -PersonName personName
+    -String profilePictureBase64
+    -SubscriptionPlan subscriptionPlan
+    -UserId userId
+    -PaymentStatus paymentStatus
+    +updateInformation()
+  }
+```
 
-| Atributo | Tipo | Visibilidad | Descripción |
+#### 5.2.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  profiles {
+    datetime created_at
+    bigint id PK
+    datetime updated_at
+    bigint user_id
+    varchar name
+    enum payment_status
+    TEXT profile_picture_base64
+    enum subscription_plan
+  }
+```
+
+
+## 5.3. Bounded Context: PlantProfiles
+
+Paquete de implementación: `com.plantsync.platform.plantprofiles`.
+
+### 5.3.1. Domain Layer
+
+Mantiene el registro de cada planta, su especie, descripción, fechas y parámetros de cuidado. La propiedad se expresa mediante ProfileId; los datos de sensores pertenecen a IoT.
+
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| id | Long | Private | Identificador interno. |
-| userId | Long | Private | Usuario PlantSync propietario de la asociación. |
-| walletAddress | EthereumAddress | Private | Dirección Ethereum verificada. |
-| status | WalletAssociationStatus | Private | Estado de la asociación. |
-| verifiedAt | LocalDateTime | Private | Fecha de verificación exitosa. |
+| `Plant` | Planta y parámetros configurados para su cuidado. | `PlantName name`; `String species`; `String description`; `LocalDate acquisitionDate`; `HumidityLevel humidity`; `LocalDate nextWateringDate`; `String imageUrl`; `Boolean notificationsEnabled`; `Float temperatureThresholdMin`; `Float temperatureThresholdMax`; `Float lightThresholdMin`; `Float humidityThresholdMin`; `Float humidityThresholdMax`; `ProfileId profileId` | `updateInformation()` |
 
-**Métodos**
+Tipos de valor y enumeraciones del paquete: `HumidityLevel`, `PlantName`.
 
-| Método | Retorno | Descripción |
-|---|---|---|
-| getWalletAddress() | EthereumAddress | Devuelve la dirección vinculada. |
-| getStatus() | WalletAssociationStatus | Devuelve el estado actual. |
-| unlink() | void | Marca la asociación como desvinculada. |
-| isActive() | boolean | Indica si la asociación se encuentra vigente. |
+### 5.3.2. Interface Layer
 
-Para el MVP se considera como máximo una wallet activa por usuario.
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
----
+| Controlador real | Mapeos declarados |
+|---|---|
+| `PlantCommandController` | BASE `/api/v1/plants`; DELETE `/{plantId}`; PUT `/{plantId}`; POST sobre ruta base |
+| `PlantQueryController` | BASE `/api/v1/plants`; GET `/by-profile/{profileId}`; GET `/{plantId}`; GET sobre ruta base |
+| `WeatherQueryController` | BASE `/api/v1/weather`; GET `/city` |
 
-**Aggregate: `WalletChallenge`**
+### 5.3.3. Application Layer
 
-Representa un desafío temporal y de un solo uso generado por PlantSync para demostrar el control de una dirección Ethereum.
+PlantCommandServiceImpl y PlantQueryServiceImpl coordinan creación, edición, eliminación y consulta. WeatherQueryController ofrece una consulta climática por ciudad mediante la integración externa disponible en el backend.
 
-| Atributo | Tipo | Visibilidad | Descripción |
+### 5.3.4. Infrastructure Layer
+
+PlantRepository utiliza JPA. Los datos de umbrales y próximas fechas se conservan en plants; la API valida el acceso mediante ResourceAccess.
+
+### 5.3.5. Bounded Context Software Architecture Component Level Diagrams
+
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
+
+```mermaid
+flowchart LR
+  C["Interfaces REST: PlantCommandController, PlantQueryController"] --> A["Servicios de PlantProfiles"]
+  A --> D["Modelo: Plant"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+```
+
+### 5.3.6. Bounded Context Software Architecture Code Level Diagrams
+
+#### 5.3.6.1. Bounded Context Domain Layer Class Diagrams
+
+```mermaid
+classDiagram
+  class Plant {
+    -PlantName name
+    -String species
+    -String description
+    -LocalDate acquisitionDate
+    -HumidityLevel humidity
+    -LocalDate nextWateringDate
+    -String imageUrl
+    -Boolean notificationsEnabled
+    -Float temperatureThresholdMin
+    -Float temperatureThresholdMax
+    -Float lightThresholdMin
+    -Float humidityThresholdMin
+    -Float humidityThresholdMax
+    -ProfileId profileId
+    +updateInformation()
+  }
+```
+
+#### 5.3.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  plants {
+    date acquisition_date
+    float humidity_threshold_max
+    float humidity_threshold_min
+    float light_threshold_min
+    date next_watering_date
+    bit notifications_enabled
+    float temperature_threshold_max
+    float temperature_threshold_min
+    datetime created_at
+    bigint id PK
+    bigint profile_id
+    datetime updated_at
+    varchar description
+    LONGTEXT image_url
+    varchar plant_name
+    varchar species
+    enum humidity
+  }
+```
+
+
+## 5.4. Bounded Context: IoT Management
+
+Paquete de implementación: `com.plantsync.platform.iot`.
+
+### 5.4.1. Domain Layer
+
+Registra nodos asociados a perfiles y plantas, lecturas de sensores y comandos de actuadores. Se conservan los estados deseados y reportados del nodo y el instante de vinculación.
+
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| id | UUID | Private | Identificador del desafío. |
-| userId | Long | Private | Usuario que solicita la vinculación. |
-| walletAddress | EthereumAddress | Private | Dirección que se desea verificar. |
-| nonce | String | Private | Valor aleatorio de un solo uso. |
-| domain | String | Private | Dominio de PlantSync asociado al desafío. |
-| expiresAt | LocalDateTime | Private | Fecha y hora de expiración. |
-| usedAt | LocalDateTime | Private | Momento en que el desafío fue consumido. |
-| createdAt | LocalDateTime | Private | Fecha de generación. |
+| `IoTNode` | Nodo registrado, propietario lógico y estados de actuadores. | `java.time.Instant linkedAt`; `String nodeCode`; `NodeStatus status`; `PlantId plantId`; `ProfileId profileId`; `DesiredActuatorState desiredState`; `ReportedActuatorState reportedState` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `SensorReading` | Medición fechada producida por un nodo. | `Long id`; `Long nodeId`; `Integer lightPercent`; `Integer gasPercent`; `Float airTemperature`; `Integer humidityPercent`; `LocalDateTime timestamp` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `ActuatorCommand` | Registro de comando del módulo IoT y su estado. | `Long id`; `Long nodeId`; `ActuatorType actuatorType`; `ActuatorAction action`; `CommandStatus status`; `LocalDateTime issuedAt` | `markAsExecuted()` |
 
-**Métodos**
+Tipos de valor y enumeraciones del paquete: `ActuatorAction`, `ActuatorType`, `BuzzerMode`, `CommandStatus`, `DesiredActuatorState`, `LedMode`, `NodeStatus`, `ReportedActuatorState`, `ServoMode`.
 
-| Método | Retorno | Descripción |
-|---|---|---|
-| isExpired(LocalDateTime) | boolean | Determina si el desafío ha expirado. |
-| isUsed() | boolean | Determina si ya fue consumido. |
-| markAsUsed() | void | Marca el desafío como utilizado. |
-| canBeVerified(LocalDateTime) | boolean | Comprueba que siga vigente y no haya sido utilizado. |
+### 5.4.2. Interface Layer
 
----
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
-**Value Objects**
-
-| Value Object | Descripción |
+| Controlador real | Mapeos declarados |
 |---|---|
-| EthereumAddress | Encapsula y valida el formato de una dirección Ethereum/EVM. |
-| WalletAssociationStatus | Define estados como `ACTIVE` y `UNLINKED`. |
+| `ActuatorCommandManualController` | BASE `/api/v1/iot/actuator-commands`; POST sobre ruta base |
+| `EdgeActuatorCommandController` | BASE `/api/v1/iot/edge/nodes/{nodeCode}/actuator-commands`; GET `/pending`; PUT `/{commandId}/complete` |
+| `EdgeSensorReadingController` | BASE `/api/v1/iot/edge/sensor-readings`; POST `/batch` |
+| `EdgeThresholdsController` | BASE `/api/v1/iot/edge/nodes/{nodeCode}/thresholds`; GET sobre ruta base |
+| `IoTNodeController` | BASE `/api/v1/iot/nodes`; GET `/by-profile/{profileId}`; POST sobre ruta base |
+| `IoTNodeLinkController` | BASE `/api/v1/iot/nodes`; PATCH `/{nodeCode}/link-plant`; POST `/{nodeCode}/unlink` |
+| `NodeActuatorSyncController` | BASE `/api/v1/iot/nodes`; PUT `/{nodeCode}/actuators/desired`; PUT `/{nodeCode}/actuators/reported`; GET `/{nodeCode}/sync/status`; GET `/{nodeCode}/sync/config` |
+| `PlantLatestReadingController` | BASE `/api/v1/iot/plants/{plantId}/readings`; GET `/latest` |
+| `SensorReadingController` | BASE `/api/v1/iot/readings`; POST sobre ruta base |
+
+### 5.4.3. Application Layer
+
+IoTNodeCommandServiceImpl, IoTNodeQueryServiceImpl, SensorReadingCommandServiceImpl y los servicios de comandos coordinan persistencia y consultas. El flujo de propuestas del agente usa ActionProposal en intelligence; no debe confundirse con el registro ActuatorCommand del módulo IoT.
+
+### 5.4.4. Infrastructure Layer
+
+Los repositorios JPA almacenan nodos, lecturas y comandos. Los controladores Edge delimitan la entrada de telemetría y la sincronización HTTP. El simulador Python del backend constituye la fuente de dispositivo disponible en los cuatro proyectos revisados; su diario SQLite evita repetir comandos.
+
+### 5.4.5. Bounded Context Software Architecture Component Level Diagrams
+
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
+
+```mermaid
+flowchart LR
+  C["Interfaces REST: ActuatorCommandManualController, EdgeActuatorCommandController"] --> A["Servicios de IoT Management"]
+  A --> D["Modelo: IoTNode, SensorReading, ActuatorCommand"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+```
+
+### 5.4.6. Bounded Context Software Architecture Code Level Diagrams
+
+#### 5.4.6.1. Bounded Context Domain Layer Class Diagrams
+
+```mermaid
+classDiagram
+  class IoTNode {
+    -java.time.Instant linkedAt
+    -String nodeCode
+    -NodeStatus status
+    -PlantId plantId
+    -ProfileId profileId
+    -DesiredActuatorState desiredState
+    -ReportedActuatorState reportedState
+  }
+  class SensorReading {
+    -Long id
+    -Long nodeId
+    -Integer lightPercent
+    -Integer gasPercent
+    -Float airTemperature
+    -Integer humidityPercent
+    -LocalDateTime timestamp
+  }
+  class ActuatorCommand {
+    -Long id
+    -Long nodeId
+    -ActuatorType actuatorType
+    -ActuatorAction action
+    -CommandStatus status
+    -LocalDateTime issuedAt
+    +markAsExecuted()
+  }
+  IoTNode "1" --> "*" SensorReading : nodeId
+  IoTNode "1" --> "*" ActuatorCommand : nodeId
+```
+
+#### 5.4.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  iot_nodes {
+    datetime created_at
+    bigint id PK
+    datetime linked_at
+    bigint plant_id
+    bigint profile_id
+    datetime reported_at
+    datetime updated_at
+    varchar node_code
+    enum desired_buzzer_mode
+    enum desired_led_mode
+    enum desired_servo_mode
+    enum reported_buzzer_mode
+    enum reported_led_mode
+    enum reported_servo_mode
+    enum status
+  }
+  sensor_readings {
+    float air_temperature
+    integer gas_percent
+    integer humidity_percent
+    integer light_percent
+    bigint id PK
+    bigint node_id
+    datetime timestamp
+  }
+  actuator_commands {
+    bigint id PK
+    datetime issued_at
+    bigint node_id
+    enum action
+    enum actuator_type
+    enum status
+  }
+  iot_nodes ||..o{ sensor_readings : node_id
+  iot_nodes ||..o{ actuator_commands : node_id
+```
 
----
+Restricciones SQL adicionales: `unique (node_code)`.
 
-**Clase: `UserCommandService`**
 
-Interfaz responsable de las operaciones que modifican la identidad tradicional del usuario.
+## 5.5. Bounded Context: CareScheduling
 
-| Método | Descripción |
-|---|---|
-| handle(SignUpCommand) | Registra una nueva cuenta y asigna sus roles iniciales. |
-| handle(SignInCommand) | Verifica las credenciales y genera una sesión mediante JWT. |
-| handle(UpdateUserCommand) | Actualiza información permitida del usuario. |
+Paquete de implementación: `com.plantsync.platform.tasks`.
 
----
+### 5.5.1. Domain Layer
 
-**Clase: `UserQueryService`**
+Organiza cuidados programados y su cumplimiento. Task vincula acción, fecha, planta, perfil, notas y humedad opcional. El registro manual de una tarea completada no demuestra la ejecución de un dispositivo.
 
-Interfaz responsable de las consultas relacionadas con usuarios.
-
-| Método | Descripción |
-|---|---|
-| handle(GetUserByIdQuery) | Obtiene un usuario por identificador. |
-| handle(GetUserByEmailQuery) | Obtiene un usuario por correo electrónico. |
-| handle(GetAllUsersQuery) | Recupera los usuarios accesibles según autorización. |
-
----
-
-**Clase: `WalletCommandService`**
-
-Interfaz responsable del proceso de vinculación y desvinculación de wallets.
-
-| Método | Descripción |
-|---|---|
-| handle(CreateWalletChallengeCommand) | Genera un desafío temporal y de un solo uso para el usuario autenticado. |
-| handle(VerifyWalletSignatureCommand) | Verifica firma, dirección, usuario, nonce y vigencia antes de crear la asociación. |
-| handle(UnlinkWalletCommand) | Desvincula la wallet activa del usuario. |
-
----
-
-**Clase: `WalletQueryService`**
-
-Interfaz responsable de consultar la asociación de wallet.
-
-| Método | Descripción |
-|---|---|
-| handle(GetWalletAssociationByUserIdQuery) | Recupera la wallet actualmente asociada al usuario, si existe. |
-
----
-
-#### 5.1.2. Interface Layer
-
-La capa de interfaz expone los endpoints REST del bounded context IAM. Los controladores reciben las solicitudes de las aplicaciones web y móvil y delegan las operaciones a los servicios de aplicación correspondientes.
-
-La interacción directa con MetaMask ocurre únicamente en la aplicación web. El backend nunca solicita ni recibe la clave privada del usuario.
-
-**Controlador: `AuthenticationController`**
-
-Gestiona el registro y autenticación tradicional.
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| signUp | POST `/api/v1/authentication/sign-up` | Registra un nuevo usuario. |
-| signIn | POST `/api/v1/authentication/sign-in` | Autentica mediante email y contraseña y devuelve el token JWT correspondiente. |
-
----
-
-**Controlador: `UserController`**
-
-Gestiona operaciones autorizadas sobre usuarios.
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getUserById | GET `/api/v1/users/{id}` | Recupera un usuario autorizado por identificador. |
-| getAllUsers | GET `/api/v1/users` | Recupera usuarios según las reglas de autorización. |
-| updateUser | PUT `/api/v1/users/{id}` | Actualiza información permitida del usuario. |
-
----
-
-**Controlador: `WalletController`**
-
-Gestiona la vinculación segura de MetaMask con una cuenta PlantSync.
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| createChallenge | POST `/api/v1/wallet/challenges` | Genera un desafío de un solo uso para el usuario autenticado y la dirección indicada. |
-| verifySignature | POST `/api/v1/wallet/verify` | Verifica la firma del desafío y crea la asociación con la wallet. |
-| getWalletAssociation | GET `/api/v1/wallet` | Recupera la wallet actualmente vinculada. |
-| unlinkWallet | DELETE `/api/v1/wallet` | Desvincula la wallet activa. |
-
----
-
-**Recursos y Assemblers principales**
-
-| Elemento | Responsabilidad |
-|---|---|
-| SignUpResource | Datos necesarios para registrar una cuenta. |
-| SignInResource | Email y contraseña utilizados para autenticación. |
-| UserResource | Representación pública del usuario, sin exponer passwordHash. |
-| CreateWalletChallengeResource | Dirección Ethereum que se desea vincular. |
-| WalletChallengeResource | Challenge, nonce, dominio y vencimiento necesarios para firmar. |
-| VerifyWalletSignatureResource | Dirección, nonce y firma producida por MetaMask. |
-| WalletAssociationResource | Dirección vinculada, estado y fecha de verificación. |
-| SignUpCommandFromResourceAssembler | Convierte la solicitud de registro en un comando. |
-| SignInCommandFromResourceAssembler | Convierte las credenciales en un comando de autenticación. |
-| VerifyWalletSignatureCommandFromResourceAssembler | Convierte la solicitud de verificación en el comando correspondiente. |
-| UserResourceFromEntityAssembler | Genera la representación segura de un usuario. |
-| WalletAssociationResourceAssembler | Genera la representación pública de una asociación de wallet. |
-
----
-
-#### 5.1.3. Application Layer
-
-La capa de aplicación coordina los casos de uso del bounded context IAM sin implementar detalles específicos de persistencia o criptografía.
-
-**Clase: `UserCommandServiceImpl`**
-
-Implementa registro, autenticación y actualización de usuarios.
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| UserRepository | Persistencia de usuarios. |
-| RoleRepository | Persistencia y consulta de roles. |
-| HashingService | Generación y comparación segura de hashes de contraseña. |
-| TokenService | Generación y validación de tokens JWT. |
-
----
-
-**Clase: `UserQueryServiceImpl`**
-
-Implementa las consultas autorizadas de usuarios.
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| UserRepository | Acceso a la información persistida de usuarios. |
-
----
-
-**Clase: `WalletCommandServiceImpl`**
-
-Orquesta el proceso de vinculación segura de una wallet.
-
-Para generar el challenge comprueba que el usuario esté autenticado, genera un nonce criptográficamente seguro, establece el dominio y el tiempo de expiración y persiste el desafío.
-
-Durante la verificación comprueba:
-
-1. que el challenge exista;
-2. que corresponda al usuario autenticado;
-3. que la dirección corresponda a la solicitada;
-4. que el nonce no haya sido usado;
-5. que el challenge no haya expirado;
-6. que la firma corresponda a la dirección indicada.
-
-Solo después de superar estas verificaciones se crea o actualiza la `WalletAssociation`.
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| UserRepository | Comprueba la identidad PlantSync. |
-| WalletChallengeRepository | Persiste y recupera desafíos. |
-| WalletAssociationRepository | Persiste asociaciones verificadas. |
-| NonceGenerator | Genera valores aleatorios de un solo uso. |
-| SignatureVerificationService | Recupera/verifica criptográficamente la dirección que produjo una firma. |
-
----
-
-**Clase: `WalletQueryServiceImpl`**
-
-Gestiona las consultas de asociaciones verificadas.
-
-| Dependencia | Descripción |
-|---|---|
-| WalletAssociationRepository | Recupera la wallet asociada a un usuario. |
-
----
-
-#### 5.1.4. Infrastructure Layer
-
-Esta capa contiene los mecanismos técnicos utilizados por IAM: Spring Data JPA, Spring Security, BCrypt, JWT y verificación de firmas Ethereum/EVM.
-
-**Clase: `UserRepository`**
-
-Repositorio para persistencia de usuarios.
-
-| Método | Descripción |
-|---|---|
-| findById(Long) | Recupera un usuario por ID. |
-| findByEmail(String) | Recupera un usuario por email. |
-| existsByEmail(String) | Comprueba que el correo sea único. |
-| save(User) | Persiste o actualiza un usuario. |
-
----
-
-**Clase: `RoleRepository`**
-
-Gestiona la persistencia de roles.
-
-| Método | Descripción |
-|---|---|
-| findByName(Roles) | Recupera un rol por nombre. |
-| save(Role) | Persiste un rol cuando corresponde. |
-
----
-
-**Clase: `WalletAssociationRepository`**
-
-Gestiona las asociaciones verificadas entre usuarios y wallets.
-
-| Método | Descripción |
-|---|---|
-| findByUserId(Long) | Recupera la wallet vinculada a un usuario. |
-| findByWalletAddress(EthereumAddress) | Comprueba si una dirección ya está asociada. |
-| save(WalletAssociation) | Persiste o actualiza una asociación. |
-
----
-
-**Clase: `WalletChallengeRepository`**
-
-Gestiona los desafíos temporales de vinculación.
-
-| Método | Descripción |
-|---|---|
-| findById(UUID) | Recupera un challenge. |
-| findActiveByUserId(Long) | Recupera el desafío vigente del usuario. |
-| save(WalletChallenge) | Persiste o actualiza un desafío. |
-
----
-
-**Clase: `BCryptHashingService`**
-
-Implementa `HashingService` utilizando BCrypt para generar y verificar hashes de contraseña.
-
----
-
-**Clase: `JwtTokenService`**
-
-Implementa `TokenService` y genera los tokens JWT utilizados por los clientes autenticados.
-
----
-
-**Clase: `SecureNonceGenerator`**
-
-Genera valores criptográficamente aleatorios utilizados por `WalletChallenge`.
-
----
-
-**Clase: `EvmSignatureVerificationService`**
-
-Implementa `SignatureVerificationService`.
-
-Recibe el mensaje firmado, la firma y la dirección declarada y comprueba que la firma haya sido producida por la clave privada correspondiente a dicha dirección.
-
-La implementación concreta de la librería Java utilizada para esta verificación queda encapsulada en infraestructura y puede sustituirse sin modificar el dominio.
-
-IAM no almacena, solicita ni procesa claves privadas del usuario. La cuenta emisora de EcoRewards utiliza una clave del proyecto protegida en infraestructura; esa clave no pertenece a IAM ni se comparte con los clientes.
-
-#### 5.1.5. Bounded Context Software Architecture Component Level Diagrams
-
-El diagrama de componentes del bounded context IAM representa la estructura interna del Backend API responsable de autenticación, autorización y vinculación de identidades Ethereum.
-
-Las aplicaciones Web y Mobile consumen las capacidades de autenticación mediante HTTPS/REST/JSON.
-
-La aplicación Web, desarrollada en Vue 3 y TypeScript, también interactúa localmente con MetaMask para solicitar al usuario la firma de un desafío. MetaMask no se comunica directamente con el backend; la firma obtenida en el navegador es enviada posteriormente al `WalletController`.
-
-`AuthenticationController` y `UserController` delegan las operaciones de identidad tradicional en `UserCommandService` y `UserQueryService`.
-
-`WalletController` delega la vinculación de billetera en `WalletCommandService` y `WalletQueryService`.
-
-`UserCommandService` utiliza `HashingService` y `TokenService` para gestionar credenciales tradicionales.
-
-`WalletCommandService` utiliza `SignatureVerificationService`, `NonceGenerator`, `WalletChallengeRepository` y `WalletAssociationRepository` para garantizar que una dirección Ethereum solo pueda vincularse después de una prueba criptográfica válida.
-
-La persistencia del bounded context IAM se realiza mediante Spring Data JPA sobre MySQL.
-
-IAM no interactúa con Ethereum Sepolia ni con el contrato Eco-Badge. Esa responsabilidad pertenece al bounded context EcoRewards.
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/IAM/Component_View_IAM_Wallet.png">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-#### 5.1.6. Bounded Context Software Architecture Code Level Diagrams
-
-En esta sección, se explica los diagramas que presentan un mayor detalle sobre la implementación de componentes en el bounded context de IAM.
-
-##### 5.1.6.1. Bounded Context Domain Layer Class Diagrams
-El diagrama de clases del dominio IAM presenta cuatro áreas principales: `services`, `commands`, `queries` y `model`.
-
-El paquete `model` contiene el agregado `User`, la entidad `Role`, el value object `Roles`, el agregado `WalletAssociation`, el agregado `WalletChallenge`, el value object `EthereumAddress` y el estado `WalletAssociationStatus`.
-
-El paquete `commands` contiene los objetos que representan intenciones de modificación:
-
-- `SignUpCommand`
-- `SignInCommand`
-- `UpdateUserCommand`
-- `CreateWalletChallengeCommand`
-- `VerifyWalletSignatureCommand`
-- `UnlinkWalletCommand`
-
-El paquete `queries` contiene:
-
-- `GetUserByIdQuery`
-- `GetUserByEmailQuery`
-- `GetAllUsersQuery`
-- `GetWalletAssociationByUserIdQuery`
-
-El paquete `services` contiene:
-
-- `UserCommandService`
-- `UserQueryService`
-- `WalletCommandService`
-- `WalletQueryService`
-
-La verificación criptográfica concreta no forma parte del modelo de dominio; se representa mediante una abstracción consumida desde la capa de aplicación e implementada en infraestructura.
-
-
-<br>
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/IAM/Class-Diagram_View_IAM.png" alt = "updated class diagram" width="90%">
-</p>
-
-<p align="center">
-    Bounded Context Class Diagram - Elaboración propia
-</p>
-
-##### 5.1.6.2. Bounded Context Database Design Diagram
-El esquema persistente del bounded context IAM está compuesto por las tablas `users`, `roles`, `user_roles`, `wallet_associations` y `wallet_challenges`.
-
-**Tabla `users`**
-
-| Campo | Tipo conceptual | Restricción |
-|---|---|---|
-| user_id | BIGINT | PK |
-| email | VARCHAR(255) | UNIQUE, NOT NULL |
-| password_hash | VARCHAR(255) | NOT NULL |
-| created_at | DATETIME | NOT NULL |
-| updated_at | DATETIME | NOT NULL |
-
-**Tabla `roles`**
-
-| Campo | Tipo conceptual | Restricción |
-|---|---|---|
-| role_id | BIGINT | PK |
-| name | VARCHAR(50) | UNIQUE, NOT NULL |
-
-**Tabla `user_roles`**
-
-| Campo | Tipo conceptual | Restricción |
-|---|---|---|
-| user_id | BIGINT | PK/FK → users |
-| role_id | BIGINT | PK/FK → roles |
-
-Esta tabla implementa la relación muchos-a-muchos entre usuarios y roles.
-
-**Tabla `wallet_associations`**
-
-| Campo | Tipo conceptual | Restricción |
-|---|---|---|
-| id | BIGINT | PK |
-| user_id | BIGINT | FK → users, UNIQUE |
-| wallet_address | VARCHAR(42) | UNIQUE, NOT NULL |
-| status | VARCHAR(30) | NOT NULL |
-| verified_at | DATETIME | NOT NULL |
-| created_at | DATETIME | NOT NULL |
-
-La restricción `UNIQUE` sobre `user_id` representa la decisión del MVP de mantener como máximo una wallet activa asociada a una cuenta PlantSync.
-
-**Tabla `wallet_challenges`**
-
-| Campo | Tipo conceptual | Restricción |
-|---|---|---|
-| id | UUID/VARCHAR | PK |
-| user_id | BIGINT | FK → users |
-| wallet_address | VARCHAR(42) | NOT NULL |
-| nonce | VARCHAR | UNIQUE, NOT NULL |
-| domain | VARCHAR(255) | NOT NULL |
-| expires_at | DATETIME | NOT NULL |
-| used_at | DATETIME | NULL |
-| created_at | DATETIME | NOT NULL |
-
-Un usuario puede generar múltiples desafíos a lo largo del tiempo, pero cada nonce puede utilizarse como máximo una vez.
-
-El bounded context IAM no es propietario de la tabla `profiles`. La información personal y de suscripción pertenece al bounded context Profiles. Aunque ambos bounded contexts puedan utilizar físicamente la misma instancia MySQL, cada uno mantiene la propiedad lógica de sus respectivas estructuras persistentes.
-<p align="center">
-  <img src="Images/cap4/BoundedContext/IAM/Database_View_IAM_Wallet.png" alt = "database diagram" width="80%">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-<div style="page-break-before: always;"></div>
-
-
-
-### 5.2. Bounded Context: Profiles
-
-Profiles conserva la información personal y la suscripción asociadas a `userId`, proporcionado por IAM. Expone `ProfilesContextFacade` para resolver la relación `userId`–`profileId` y las capacidades del plan. Los planes no otorgan propiedad de dispositivos ni permiten eludir las políticas de acciones. La vinculación de wallets pertenece exclusivamente a IAM; las recompensas pertenecen a EcoRewards. El estado de pago no se deduce de transacciones de Sepolia: si se conserva una integración de cobros reales, debe documentarse por separado.
-
-#### 5.2.1. Domain Layer
-
-En esta capa se define el núcleo de la gestión de perfiles de usuario, encapsulando las reglas de negocio para la información personal, suscripción y estado de pago.
-
-**Aggregate: `Profile`**
-
-El agregado Profile es la raíz que gestiona los perfiles de usuario en el sistema, asegurando que los datos personales y la suscripción sean consistentes y válidos.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| id | Long | Private | Identificador único del perfil. |
-| personName | PersonName | Private | Nombre completo de la persona asociada al perfil. |
-| subscriptionPlan | SubscriptionPlan | Private | Plan de suscripción actual del usuario. |
-| userId | UserId | Private | ID del usuario asociado al perfil. |
-| paymentStatus | PaymentStatus | Private | Estado de pago de la suscripción. |
+| `Task` | Actividad programada y registro de cumplimiento. | `LocalDate scheduledDate`; `String action`; `LocalDateTime completedAt`; `PlantId plantId`; `ProfileId profileId`; `Integer humidity`; `String notes` | `complete()`, `updateInformation()` |
 
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
+### 5.5.2. Interface Layer
+
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+| Controlador real | Mapeos declarados |
+|---|---|
+| `TaskCommandController` | BASE `/api/v1/tasks`; POST `/completed`; PATCH `/{taskId}/complete`; DELETE `/{taskId}`; POST sobre ruta base |
+| `TaskQueryController` | BASE `/api/v1/tasks`; GET `/history`; GET `/pending`; GET sobre ruta base |
+
+### 5.5.3. Application Layer
+
+TaskCommandServiceImpl coordina creación y actualización; TaskQueryServiceImpl entrega tareas, pendientes e historial por planta. Task.complete registra la finalización del cuidado.
+
+### 5.5.4. Infrastructure Layer
+
+TaskRepository persiste tareas con JPA. Flutter contiene NotificationService para avisos locales; el flujo n8n de recordatorios externos se documenta como propuesta en 4.1.1.
+
+### 5.5.5. Bounded Context Software Architecture Component Level Diagrams
+
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
+
+```mermaid
+flowchart LR
+  C["Interfaces REST: TaskCommandController, TaskQueryController"] --> A["Servicios de CareScheduling"]
+  A --> D["Modelo: Task"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+```
+
+### 5.5.6. Bounded Context Software Architecture Code Level Diagrams
+
+#### 5.5.6.1. Bounded Context Domain Layer Class Diagrams
+
+```mermaid
+classDiagram
+  class Task {
+    -LocalDate scheduledDate
+    -String action
+    -LocalDateTime completedAt
+    -PlantId plantId
+    -ProfileId profileId
+    -Integer humidity
+    -String notes
+    +complete()
+    +updateInformation()
+  }
+```
+
+#### 5.5.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  tasks {
+    integer humidity
+    date scheduled_date
+    datetime completed_at
+    datetime created_at
+    bigint id PK
+    bigint plant_id
+    bigint profile_id
+    datetime updated_at
+    varchar action
+    varchar notes
+  }
+```
+
+
+## 5.6. Bounded Context: Inteligencia Botánica y Análisis Externo
+
+Paquete de implementación: `com.plantsync.platform.intelligence`.
+
+### 5.6.1. Domain Layer
+
+Representa trabajos de análisis fotográfico mediante PlantAnalysis. Un trabajo conserva propietario, planta opcional, clave de solicitud, huella del contenido, estado y resultado. No existe un agregado Recommendation independiente en el código actual.
+
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| getId() | Long | Public | Devuelve el ID del perfil. |
-| getPersonName() | PersonName | Public | Devuelve el nombre completo. |
-| getSubscriptionPlan() | SubscriptionPlan | Public | Devuelve el plan de suscripción. |
-| getUserId() | UserId | Public | Devuelve el ID del usuario asociado. |
-| getPaymentStatus() | PaymentStatus | Public | Devuelve el estado de pago. |
-| updateInformation(PersonName, SubscriptionPlan) | Profile | Public | Actualiza el nombre y el plan de suscripción del perfil. |
-| Profile(CreateProfileCommand) | Constructor | Public | Crea un nuevo perfil a partir de un comando. |
+| `PlantAnalysis` | Trabajo asíncrono de análisis de una fotografía. | `String id`; `Long ownerId`; `Long plantId`; `String requestKey`; `String fingerprint`; `String status`; `byte[] image`; `String resultJson`; `String errorCode`; `Instant createdAt`; `Instant startedAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
 
-**Value Objects**
+### 5.6.2. Interface Layer
 
-| Value Object | Descripción |
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+| Controlador real | Mapeos declarados |
 |---|---|
-| PersonName | Registro que representa el nombre de una persona. Valida que no sea nulo o esté en blanco. |
-| UserId | Registro que representa el identificador de un usuario. Valida que no sea nulo o menor o igual a cero. |
-| SubscriptionPlan | Enumeración que define los planes de suscripción permitidos: `BASIC`, `PREMIUM`, `PRO`. |
-| PaymentStatus | Enumeración que define los estados de pago: `PENDING`, `PAID`. |
+| `AnalysisController` | BASE `/api/v1/plant-analyses`; GET `/{id}`; DELETE `/{id}`; GET sobre ruta base |
+| `CapabilitiesController` | GET `/api/v1/capabilities` |
 
-**Excepciones de Dominio**
+### 5.6.3. Application Layer
 
-| Excepción | Descripción |
-|---|---|
-| ProfileNotFoundException | Se lanza cuando no se encuentra un perfil para actualizar. |
-| ProfileUpdateException | Se lanza cuando ocurre un error durante la actualización de un perfil. |
+AnalysisService valida propiedad, sanea imágenes y controla idempotencia y cuota. AnalysisWorker consulta trabajos cada 5000 ms por defecto, procesa uno y revisa trabajos abandonados. La respuesta puede finalizar sin un resultado concluyente o con error del proveedor.
 
-**Clase: `ProfileQueryService`**
+### 5.6.4. Infrastructure Layer
 
-| Título | ProfileQueryService |
-|---|---|
-| Descripción | Interfaz de servicio de consultas para operaciones de lectura de perfiles. |
+PlantAnalysisRepository conserva trabajos con JPA; ImageSanitizer normaliza imágenes y GeminiClient encapsula la comunicación externa. La columna image es LONGBLOB: los bytes saneados sí se persisten temporalmente durante el procesamiento; el historial expone resultados, no la fotografía original.
 
-**Métodos**
+### 5.6.5. Bounded Context Software Architecture Component Level Diagrams
 
-| Método | Descripción |
-|---|---|
-| handle(GetProfileByIdQuery) | Obtiene un perfil por su identificador único. |
-| handle(GetProfileByUserIdQuery) | Busca un perfil utilizando el ID del usuario. |
-| handle(GetAllProfilesQuery) | Recupera la lista completa de perfiles registrados en el sistema. |
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
 
-**Clase: `ProfileCommandService`**
+```mermaid
+flowchart LR
+  C["Interfaces REST: AnalysisController, CapabilitiesController"] --> A["Servicios de Inteligencia Botánica y Análisis Externo"]
+  A --> D["Modelo: PlantAnalysis"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+  A --> E["GeminiClient" ]
+```
 
-| Título | ProfileCommandService |
-|---|---|
-| Descripción | Interfaz de servicio de comandos para la gestión de perfiles. |
+### 5.6.6. Bounded Context Software Architecture Code Level Diagrams
 
-**Métodos**
+#### 5.6.6.1. Bounded Context Domain Layer Class Diagrams
 
-| Método | Descripción |
-|---|---|
-| handle(CreateProfileCommand) | Crea un nuevo perfil a partir del comando. |
-| handle(UpdateProfileCommand) | Actualiza la información de un perfil existente. |
+```mermaid
+classDiagram
+  class PlantAnalysis {
+    -String id
+    -Long ownerId
+    -Long plantId
+    -String requestKey
+    -String fingerprint
+    -String status
+    -byteArray image
+    -String resultJson
+    -String errorCode
+    -Instant createdAt
+    -Instant startedAt
+    -Long version
+  }
+```
 
-#### 5.2.2. Interface Layer
+#### 5.6.6.2. Bounded Context Database Design Diagram
 
-La capa de interfaz del contexto Profiles expone controladores REST para la gestión de perfiles. Utiliza assemblers especializados para transformar las solicitudes HTTP en comandos y queries, asegurando que el dominio no se vea afectado por cambios en la API externa.
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
 
-**Controlador: `ProfilesCommandController`**
+```mermaid
+erDiagram
+  plant_analyses {
+    datetime created_at
+    bigint owner_id
+    bigint plant_id
+    datetime started_at
+    bigint version
+    varchar fingerprint
+    varchar request_key
+    varchar error_code
+    varchar id PK
+    varchar status
+    LONGBLOB image
+    LONGTEXT result_json
+  }
+```
 
-Maneja las operaciones de escritura sobre perfiles, permitiendo la creación y actualización de los mismos.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| createProfile | POST /api/v1/profiles | Crea un nuevo perfil y devuelve sus datos. |
-| updateProfile | PUT /api/v1/profiles/{id} | Actualiza la información de un perfil existente. |
-
-**Controlador: `ProfilesQueryController`**
-
-Gestiona la administración y consulta de los perfiles dentro de la plataforma.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getProfileById | GET /api/v1/profiles/{profileId} | Recupera un perfil por su ID. |
-| getAllProfiles | GET /api/v1/profiles | Lista todos los perfiles del sistema. |
-| getProfileByUserId | GET /api/v1/profiles/by-user-id | Recupera un perfil por ID de usuario. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| ProfileCommandService | Servicio para ejecutar comandos de creación y actualización de perfiles. |
-| ProfileQueryService | Servicio para recuperación de datos de perfiles. |
-| CreateProfileCommandFromResourceAssembler | Mapea el recurso de creación a un comando CreateProfileCommand. |
-| UpdateProfileCommandFromResourceAssembler | Mapea el recurso de actualización a un comando UpdateProfileCommand. |
-| ProfileResourceFromEntityAssembler | Convierte la entidad Profile en un recurso para la respuesta API. |
-
-**Recursos**
-
-| Recurso | Descripción |
-|---|---|
-| CreateProfileResource | Contiene los campos personName, subscriptionPlan y userId para crear un perfil. |
-| UpdateProfileResource | Contiene los campos personName y subscriptionPlan para actualizar un perfil. |
-| ProfileResource | Contiene los campos id, personName, subscriptionPlan y userId para la respuesta API. |
-
-**ACL (Anticorruption Layer)**
-
-| Clase | Descripción |
-|---|---|
-| ProfilesContextFacade | Interfaz de fachada para que otros contextos interactúen con Profiles. |
-| ProfilesContextFacadeImpl | Implementación que permite crear un perfil desde otro contexto. |
-
-#### 5.2.3. Application Layer
-
-Los servicios internos implementan la lógica de orquestación de los perfiles. Se encargan de validar la existencia de perfiles, ejecutar comandos y gestionar la persistencia.
-
-**Clase: `ProfileCommandServiceImpl`**
-
-| Título | ProfileCommandServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de comandos para gestionar la creación y actualización de perfiles. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| ProfileRepository | Repositorio para la persistencia de perfiles. |
-
-**Clase: `ProfileQueryServiceImpl`**
-
-| Título | ProfileQueryServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de consultas para operaciones de lectura de perfiles. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| ProfileRepository | Repositorio para el acceso a la base de datos de perfiles. |
-
-#### 5.2.4. Infrastructure Layer
-
-Esta capa implementa los mecanismos de persistencia mediante JPA y Spring Data JPA.
-
-**Clase: `ProfileRepository`**
-
-| Título | ProfileRepository |
-|---|---|
-| Descripción | Interfaz de persistencia para operaciones CRUD y búsqueda de perfiles por usuario. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| findById(Long) | Recupera un perfil por su ID. |
-| findByUserId(UserId) | Recupera un perfil basándose en el ID del usuario asociado. |
-| save(Profile) | Persiste o actualiza la información del perfil en la base de datos. |
-| findAll() | Recupera todos los perfiles. |
+Restricciones SQL adicionales: `unique (owner_id, request_key)`.
 
 
-#### 5.2.5. Bounded Context Software Architecture Component Level Diagrams
+## 5.7. Bounded Context: PlantGuidance
 
-Este diagrama representa cómo el Bounded Context de Profiles gestiona los perfiles de usuario.
-El ProfilesCommandController es el punto de entrada principal para el flujo de creación y actualización de perfiles, mientras que el ProfilesQueryController maneja las consultas de lectura. Ambos controladores delegan respectivamente en ProfileCommandService y ProfileQueryService.
-La persistencia se realiza en una base de datos relacional MySQL a través de ProfileRepository.
-<p __align__="center">
-  <img src="Images/cap4/BoundedContext/Profiles/profiles.jpeg">
-</p>
-<p __align__="center">
-  Elaboración propia
-</p>
+Paquete de implementación: `com.plantsync.platform.intelligence`.
 
-#### 5.2.6. Bounded Context Software Architecture Code Level Diagrams
+### 5.7.1. Domain Layer
 
-En esta sección, se explica los diagramas que presentan un mayor detalle sobre la implementación de componentes en el bounded context de Profiles.
+Gestiona conversaciones y propuestas supervisadas. Conversation conserva mensajes JSON; ActionProposal mantiene planta, nodo, actuador, duración y estados de propuesta y comando. AiQuota limita consultas por propietario y día.
 
-##### 5.2.6.1. Bounded Context Domain Layer Class Diagrams
-
-<br>
-<p __align__="center">
-  <img src="Images/cap4/BoundedContext/Profiles/classdiagramprofiles.png" alt = "updated class diagram" width="90%">
-</p>
-<p __align__="center">
-    Bounded Context Class Diagram - Elaboración propia
-</p>
-
-
-##### 5.2.6.2. Bounded Context Database Design Diagram
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/Profiles/profilesdbdiagram.png" alt = "database diagram" width="80%">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-<div style="page-break-before: always;"></div>
-
-
-### 5.3. Bounded Context: PlantProfiles
-
-PlantProfiles es la fuente de verdad del registro y la propiedad de la planta. `PlantProfilesContextFacade` expone `getOwnedPlant(plantId, userId)` y una captura de especie y configuración de cuidado, resolviendo `profileId` mediante Profiles. Los contextos consumidores deben validar esta propiedad antes de consultar imágenes, proponer acciones o emitir recompensas. Los tipos de identificadores de usuario y planta se mantienen como `Long` en los contratos Java y como números en REST.
-
-`PlantHistory` registra hechos de cuidado y referencias (`sourceContext`, `sourceRecordId`) a lecturas, análisis o acciones confirmadas; no duplica la propiedad de esos modelos. Una fotografía de registro no se considera automáticamente un diagnóstico. El historial solo presenta una acción física como ejecutada cuando IoT Management confirma el resultado. Los rangos y políticas de especie tienen versión y origen explícitos y no se sobrescriben automáticamente con respuestas del LLM.
-
-#### 5.3.1. Domain Layer
-
-En esta capa se define el núcleo de la gestión de plantas, encapsulando las reglas de negocio para la información botánica, cuidados y seguimiento histórico de cada planta asociada a un perfil de usuario.
-
-**Aggregate: `Plant`**
-
-El agregado Plant es la raíz que gestiona las plantas en el sistema, asegurando que los datos botánicos y de cuidado sean consistentes y válidos.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| id | Long | Private | Identificador único de la planta. |
-| name | PlantName | Private | Nombre de la planta (valor object). |
-| species | String | Private | Especie de la planta (ej. Monstera, Cactus). |
-| acquisitionDate | LocalDate | Private | Fecha de adquisición de la planta. |
-| humidity | HumidityLevel | Private | Nivel de humedad preferido para la planta. |
-| nextWateringDate | LocalDate | Private | Próxima fecha programada para riego. |
-| imageUrl | String | Private | URL o Base64 de la imagen de la planta. |
-| notificationsEnabled | Boolean | Private | Indica si las notificaciones están habilitadas. |
-| profileId | ProfileId | Private | ID del perfil propietario de la planta. |
+| `Conversation` | Conversación persistida de un propietario. | `String id`; `Long ownerId`; `String messagesJson`; `Instant createdAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `ActionProposal` | Propuesta supervisada y seguimiento de su comando. | `String id`; `Long ownerId`; `String conversationId`; `Long plantId`; `Long nodeId`; `String nodeCode`; `String actuator`; `int durationSeconds`; `String status`; `String commandStatus`; `Instant createdAt`; `Instant expiresAt`; `Instant confirmedAt`; `Instant commandExpiresAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `AiQuota` | Contador diario de consultas del propietario. | `Long ownerId`; `LocalDate day`; `int requests` | Constructores y acceso al estado; reglas coordinadas por servicios |
 
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
+### 5.7.2. Interface Layer
+
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+| Controlador real | Mapeos declarados |
+|---|---|
+| `AgentController` | BASE `/api/v1`; POST `/agent/conversations`; GET `/agent/conversations/{id}`; POST `/agent/conversations/{id}/messages`; GET `/actuator-command-proposals/{id}`; POST `/actuator-command-proposals/{id}/confirm`; POST `/actuator-command-proposals/{id}/cancel`; GET `/actuator-commands/{id}` |
+| `AgentDeviceController` | BASE `/api/v1/iot/edge/nodes/{nodeCode}/agent-commands`; POST `/{id}/receipt`; GET sobre ruta base |
+| `ChatController` | POST `/api/v1/chat` |
+
+### 5.7.3. Application Layer
+
+AgentService crea conversaciones, solicita respuestas y valida propuestas. confirm exige Idempotency-Key, propiedad, vigencia y condiciones del dispositivo; limita a tres confirmaciones por nodo durante una hora y asigna 60 segundos de vigencia al comando. cancel rechaza comandos ya confirmados.
+
+### 5.7.4. Infrastructure Layer
+
+ConversationRepository y ActionProposalRepository almacenan estado. GeminiClient y AiQuotaService son compartidos dentro de intelligence. AgentDeviceController entrega comandos al nodo y recibe sus recibos; no se utiliza un broker de mensajes para este recorrido.
+
+### 5.7.5. Bounded Context Software Architecture Component Level Diagrams
+
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
+
+```mermaid
+flowchart LR
+  C["Interfaces REST: AgentController, AgentDeviceController"] --> A["Servicios de PlantGuidance"]
+  A --> D["Modelo: Conversation, ActionProposal, AiQuota"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+  A --> E["GeminiClient" ]
+```
+
+### 5.7.6. Bounded Context Software Architecture Code Level Diagrams
+
+#### 5.7.6.1. Bounded Context Domain Layer Class Diagrams
+
+```mermaid
+classDiagram
+  class Conversation {
+    -String id
+    -Long ownerId
+    -String messagesJson
+    -Instant createdAt
+    -Long version
+  }
+  class ActionProposal {
+    -String id
+    -Long ownerId
+    -String conversationId
+    -Long plantId
+    -Long nodeId
+    -String nodeCode
+    -String actuator
+    -int durationSeconds
+    -String status
+    -String commandStatus
+    -Instant createdAt
+    -Instant expiresAt
+    -Instant confirmedAt
+    -Instant commandExpiresAt
+    -Long version
+  }
+  class AiQuota {
+    -Long ownerId
+    -LocalDate day
+    -int requests
+  }
+  Conversation "1" --> "*" ActionProposal : conversationId
+```
+
+#### 5.7.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  agent_conversations {
+    datetime created_at
+    bigint owner_id
+    bigint version
+    varchar id PK
+    LONGTEXT messages_json
+  }
+  agent_action_proposals {
+    integer duration_seconds
+    datetime command_expires_at
+    datetime confirmed_at
+    datetime created_at
+    datetime expires_at
+    bigint node_id
+    bigint owner_id
+    bigint plant_id
+    bigint version
+    varchar actuator
+    varchar command_status
+    varchar conversation_id
+    varchar id PK
+    varchar node_code
+    varchar status
+  }
+  ai_quotas {
+    date quota_date
+    integer requests
+    bigint owner_id PK
+  }
+  agent_conversations ||..o{ agent_action_proposals : conversation_id
+```
+
+
+## 5.8. Bounded Context: EcoRewards y Web3
+
+Paquete de implementación: `com.plantsync.platform.rewards`.
+
+### 5.8.1. Domain Layer
+
+Gestiona desafíos de firma, vinculación de billetera y retos de cuidado. Reward conserva propietario, planta, nodo, inicio, umbrales, días elegibles y seguimiento de emisión. WalletChallenge tiene expiración y consumo; WalletBinding conserva la dirección verificada.
+
+| Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
-| getId() | Long | Public | Devuelve el ID de la planta. |
-| getName() | PlantName | Public | Devuelve el nombre de la planta. |
-| getSpecies() | String | Public | Devuelve la especie. |
-| getAcquisitionDate() | LocalDate | Public | Devuelve la fecha de adquisición. |
-| getHumidity() | HumidityLevel | Public | Devuelve el nivel de humedad preferido. |
-| getNextWateringDate() | LocalDate | Public | Devuelve la próxima fecha de riego. |
-| getImageUrl() | String | Public | Devuelve la URL de la imagen. |
-| getNotificationsEnabled() | Boolean | Public | Devuelve si las notificaciones están habilitadas. |
-| getProfileId() | ProfileId | Public | Devuelve el ID del perfil propietario. |
-| updateInformation(...) | Plant | Public | Actualiza toda la información de la planta. |
-| Plant(CreatePlantCommand) | Constructor | Public | Crea una nueva planta a partir de un comando. |
-
-**Aggregate: `PlantHistory`**
-
-El agregado PlantHistory representa un registro histórico de cuidado o datos de sensores de una planta.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
-|---|---|---|---|
-| id | Long | Private | Identificador único del registro histórico. |
-| plantId | PlantId | Private | ID de la planta asociada. |
-| type | String | Private | Tipo de acción registrada (ej. WATERED, FERTILIZED). |
-| date | LocalDate | Private | Fecha de la acción o lectura. |
-| time | LocalTime | Private | Hora de la acción o lectura. |
-| humidity | Integer | Private | Nivel de humedad registrado (si aplica). |
-
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
-|---|---|---|---|
-| getId() | Long | Public | Devuelve el ID del registro histórico. |
-| getPlantId() | PlantId | Public | Devuelve el ID de la planta asociada. |
-| getType() | String | Public | Devuelve el tipo de acción. |
-| getDate() | LocalDate | Public | Devuelve la fecha. |
-| getTime() | LocalTime | Public | Devuelve la hora. |
-| getHumidity() | Integer | Public | Devuelve el nivel de humedad registrado. |
-| PlantHistory(CreatePlantHistoryCommand) | Constructor | Public | Crea un nuevo registro histórico a partir de un comando. |
-
-**Value Objects**
-
-| Value Object | Descripción |
-|---|---|
-| PlantName | Registro que representa el nombre de una planta. Valida que no sea nulo o esté en blanco, y que no exceda 100 caracteres. |
-| PlantId | Registro que representa el identificador de una planta. Valida que no sea nulo o menor o igual a cero. |
-| ProfileId | Registro que representa el identificador de un perfil. Valida que no sea nulo o menor o igual a cero. |
-| HumidityLevel | Enumeración que define los niveles de humedad: `BAJA`, `MEDIA`, `ALTA`. |
-
-**Excepciones de Dominio**
-
-| Excepción | Descripción |
-|---|---|
-| PlantNotFoundException | Se lanza cuando no se encuentra una planta por su ID. |
-| PlantCreationException | Se lanza cuando ocurre un error durante la creación de una planta. |
-| PlantUpdateException | Se lanza cuando ocurre un error durante la actualización de una planta. |
-| PlantDeletionException | Se lanza cuando ocurre un error durante la eliminación de una planta. |
-| PlantHistoryNotFoundException | Se lanza cuando no se encuentra un historial de planta por su ID. |
-
-**Clase: `PlantQueryService`**
-
-| Título | PlantQueryService |
-|---|---|
-| Descripción | Interfaz de servicio de consultas para operaciones de lectura de plantas. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(GetAllPlantsQuery) | Recupera la lista completa de plantas registradas en el sistema. |
-| handle(GetAllPlantsByProfileIdQuery) | Recupera las plantas asociadas a un ID de perfil específico. |
-| handle(GetPlantByIdQuery) | Obtiene una planta por su identificador único. |
-
-**Clase: `PlantCommandService`**
-
-| Título | PlantCommandService |
-|---|---|
-| Descripción | Interfaz de servicio de comandos para la gestión de plantas. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(CreatePlantCommand) | Crea una nueva planta a partir del comando y retorna su ID. |
-| handle(UpdatePlantCommand) | Actualiza la información de una planta existente. |
-| handle(DeletePlantCommand) | Elimina una planta del sistema. |
-
-**Clase: `PlantHistoryQueryService`**
-
-| Título | PlantHistoryQueryService |
-|---|---|
-| Descripción | Interfaz de servicio de consultas para operaciones de lectura de historiales de planta. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(GetPlantHistoryByPlantIdQuery) | Obtiene un registro histórico por ID de planta. |
-| handle(GetAllPlantHistoriesByPlantIdQuery) | Recupera todos los registros históricos asociados a un ID de planta. |
-
-**Clase: `PlantHistoryCommandService`**
-
-| Título | PlantHistoryCommandService |
-|---|---|
-| Descripción | Interfaz de servicio de comandos para la gestión de historiales de planta. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(CreatePlantHistoryCommand) | Crea un nuevo registro histórico a partir del comando y retorna su ID. |
-
-#### 5.3.2. Interface Layer
-
-La capa de interfaz del contexto PlantProfiles expone controladores REST para la gestión de plantas y sus historiales. Utiliza assemblers especializados para transformar las solicitudes HTTP en comandos y consultas, asegurando que el dominio no se vea afectado por cambios en la API externa.
-
-**Controlador: `PlantCommandController`**
-
-Maneja las operaciones de escritura sobre plantas, permitiendo la creación, actualización y eliminación de las mismas.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| createPlant | POST /api/v1/plants | Crea una nueva planta y devuelve sus datos. |
-| updatePlant | PUT /api/v1/plants/{plantId} | Actualiza la información de una planta existente. |
-| deletePlant | DELETE /api/v1/plants/{plantId} | Elimina una planta del sistema. |
-
-**Controlador: `PlantQueryController`**
-
-Gestiona las operaciones de consulta y lectura de plantas en la plataforma.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getAllPlants | GET /api/v1/plants | Lista todas las plantas del sistema. |
-| getAllPlantsByProfileId | GET /api/v1/plants/by-profile/{profileId} | Recupera las plantas asociadas a un perfil. |
-| getPlantById | GET /api/v1/plants/{plantId} | Recupera una planta por su ID. |
-
-**Controlador: `PlantHistoryCommandController`**
-
-Maneja las operaciones de escritura sobre historiales de planta.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| createPlantHistory | POST /api/v1/plantHistories | Crea un nuevo registro histórico de planta. |
-
-**Controlador: `PlantHistoryQueryController`**
-
-Gestiona las operaciones de consulta y lectura de historiales de planta.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getPlantHistoryByPlantId | GET /api/v1/plantHistories/by-plant/plantId | Recupera un registro histórico por ID de planta. |
-| getAllPlantsByProfileId | GET /api/v1/plantHistories/plantId | Recupera todos los historiales asociados a una planta. |
-
-**Controlador adicional: `WeatherQueryController`**
-
-Controlador proxy para consultas meteorológicas externas.
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getWeatherByCity | GET /api/v1/weather/city | Obtiene datos climáticos de OpenWeather API por ciudad. |
-
-**Recursos (DTOs)**
-
-| Recurso | Descripción |
-|---|---|
-| CreatePlantResource | Contiene los datos para crear una planta: name, species, acquisitionDate, humidity, nextWateringDate, imageUrl, notificationsEnabled, profileId. |
-| UpdatePlantResource | Contiene los datos actualizables de una planta. |
-| PlantResource | Representa la respuesta de una planta: id, name, species, acquisitionDate, humidity, nextWateringDate, imageUrl, notificationsEnabled, profileId. |
-| CreatePlantHistoryResource | Contiene los datos para crear un historial: plantId, type, date, time, humidity. |
-| PlantHistoryResource | Representa la respuesta de un historial: id, plantId, type, date, time, humidity. |
-
-**Assemblers (Transformadores)**
-
-| Assembler | Descripción |
-|---|---|
-| CreatePlantCommandFromResourceAssembler | Convierte un CreatePlantResource en un CreatePlantCommand. |
-| UpdatePlantCommandFromResourceAssembler | Convierte un UpdatePlantResource en un UpdatePlantCommand. |
-| PlantResourceFromEntityAssembler | Convierte la entidad Plant en un PlantResource. |
-| CreatePlantHistoryCommandFromResourceAssembler | Convierte un CreatePlantHistoryResource en un CreatePlantHistoryCommand. |
-| PlantHistoryResourceFromEntityAssembler | Convierte la entidad PlantHistory en un PlantHistoryResource. |
-
-#### 5.3.3. Application Layer
-
-Los servicios internos implementan la lógica de orquestación para la gestión de plantas y sus historiales. Se encargan de validar la existencia de entidades, ejecutar comandos, coordinar la persistencia y manejar excepciones específicas del dominio.
-
-**Clase: `PlantCommandServiceImpl`**
-
-| Título | PlantCommandServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de comandos para gestionar la creación, actualización y eliminación de plantas. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| PlantRepository | Repositorio para la persistencia de plantas. |
-
-**Clase: `PlantQueryServiceImpl`**
-
-| Título | PlantQueryServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de consultas para operaciones de lectura de plantas. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| PlantRepository | Repositorio para el acceso a la base de datos de plantas. |
-
-**Clase: `PlantHistoryCommandServiceImpl`**
-
-| Título | PlantHistoryCommandServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de comandos para gestionar la creación de historiales de planta. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| PlantHistoryRepository | Repositorio para la persistencia de historiales de planta. |
-
-**Clase: `PlantHistoryQueryServiceImpl`**
-
-| Título | PlantHistoryQueryServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de consultas para operaciones de lectura de historiales de planta. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| PlantHistoryRepository | Repositorio para el acceso a la base de datos de historiales de planta. |
-
-#### 5.3.4. Infrastructure Layer
-
-Esta capa implementa los mecanismos de persistencia mediante JPA y Spring Data JPA.
-
-**Clase: `PlantRepository`**
-
-| Título | PlantRepository |
-|---|---|
-| Descripción | Interfaz de persistencia para operaciones CRUD y búsqueda de plantas por perfil. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| findById(Long) | Recupera una planta por su ID. |
-| findAll() | Recupera todas las plantas. |
-| findByProfileId(ProfileId) | Recupera las plantas asociadas a un ID de perfil. |
-| save(Plant) | Persiste o actualiza la información de la planta. |
-| deleteById(Long) | Elimina una planta por su ID. |
-| existsById(Long) | Verifica si una planta existe por su ID. |
-
-**Clase: `PlantHistoryRepository`**
-
-| Título | PlantHistoryRepository |
-|---|---|
-| Descripción | Interfaz de persistencia para operaciones CRUD y búsqueda de historiales por planta. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| findById(Long) | Recupera un historial por su ID. |
-| findByPlantId(PlantId) | Recupera todos los historiales asociados a un ID de planta. |
-| save(PlantHistory) | Persiste o actualiza el historial de planta. |
-| existsById(Long) | Verifica si un historial existe por su ID. |
-
-#### 5.3.5. Bounded Context Software Architecture Component Level Diagrams
-
-Este diagrama representa cómo el Bounded Context de PlantProfiles gestiona las plantas y sus historiales.
-El PlantCommandController es el punto de entrada principal para el flujo de creación, actualización y eliminación de plantas, mientras que el PlantQueryController maneja las consultas de lectura. Adicionalmente, el PlantHistoryCommandController y PlantHistoryQueryController gestionan los registros históricos de cuidado de las plantas. Todos los controladores delegan respectivamente en PlantCommandService, PlantQueryService, PlantHistoryCommandService y PlantHistoryQueryService.
-La persistencia se realiza en una base de datos relacional MySQL a través de PlantRepository y PlantHistoryRepository.
-<p __align__="center">
-  <img src="Images/cap4/BoundedContext/PlantProfiles/pantprofiles.jpeg">
-</p>
-<p __align__="center">
-  Elaboración propia
-</p>
-
-#### 5.3.6. Bounded Context Software Architecture Code Level Diagrams
-
-En esta sección, se explica los diagramas que presentan un mayor detalle sobre la implementación de componentes en el bounded context de PlantProfiles.
-
-##### 5.3.6.1. Bounded Context Domain Layer Class Diagrams
-
-<br>
-<p __align__="center">
-  <img src="Images/cap4/BoundedContext/PlantProfiles/plantprofilesuml.png" alt = "updated class diagram" width="100%">
-</p>
-<p __align__="center">
-    Bounded Context Class Diagram - Elaboración propia
-</p>
-
-##### 5.3.6.2. Bounded Context Database Design Diagram
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/PlantProfiles/databasedbplantprofile.png" alt = "database diagram" width="80%">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-<div style="page-break-before: always;"></div>
-
-### 5.4. Bounded Context: IoT Management
-
-IoT Management administra nodos ESP32, telemetría, configuración de cuidado y comandos del Backend API. El firmware reporta a PlantSync Edge por HTTP y recibe instrucciones a través de ese servicio local. Edge utiliza Python/Flask y SQLite, aplica reglas locales y sincroniza con el backend por HTTP/HTTPS. El backend no publica comandos directamente al ESP32 ni requiere un broker MQTT en la arquitectura objetivo.
-
-#### 5.4.1. Domain Layer
-
-**Agregados y miembros del modelo**
-
-Todos los atributos son privados; los métodos de dominio descritos son públicos. Los identificadores de nodos y plantas son `Long`; los comandos y claves de correlación usan `UUID`.
-
-| Agregado | Atributos principales | Métodos y reglas |
-|---|---|---|
-| `IoTNode` | `id`, `nodeCode`, `plantId`, `profileId`, `status: NodeStatus`, `capabilities: Set<ActuatorType>`, `lastSeenAt: Instant`, `createdAt: Instant` | `register()`, `updateHeartbeat()`, `supports(type)` y `updateStatus()`. Un nodo se vincula a una planta del propietario; su código es único. El estado ONLINE exige un reporte reciente. |
-| `SensorReading` | `id`, `nodeId`, `readingId: UUID`, `soilHumidity: Float`, `airTemperature: Float`, `airHumidity: Float`, `lightLevel: Float?`, `capturedAt: Instant`, `receivedAt: Instant`, `source: ReadingSource` | `validate()` y getters. `readingId` evita duplicados en reenvíos. Una lectura simulada o sin luz medida no prueba una meta de luz. Captura y recepción se conservan por separado. |
-| `ActuatorCommand` | `id: UUID`, `actionRequestId: UUID?`, `idempotencyKey: String`, `nodeId`, `actuatorType`, `desiredState`, `status: CommandStatus`, `maxDurationSeconds: Integer?`, `issuedAt`, `expiresAt`, `reportedAt`, `failureReason` | `markDelivered()`, `markAcknowledged()`, `markExecuted()`, `fail(reason)` y `expire()`. Solo un reporte correlacionado de ejecución permite EXECUTED; recibir el comando no equivale a ejecutarlo. |
-| `CareConfiguration` | `nodeId`, `version: Long`, `soilHumidityMin`, `soilHumidityMax`, `maxActivationSeconds`, `minimumIntervalSeconds`, `updatedAt: Instant` | `updateWithinLimits()` y `nextVersion()`. Configuración autorizada que Edge conserva y aplica localmente; rechaza intervalos y duraciones inválidos. |
-
-| Value object / enumeración | Valores y propósito |
-|---|---|
-| `NodeStatus` | ONLINE, OFFLINE, ERROR. |
-| `ActuatorType` | SERVO, LIGHT, BUZZER; representan capacidades del prototipo. No se afirma que un servo demuestre suministro de agua ni que la luz sea UV. |
-| `DesiredActuatorState` | Estado permitido para el actuador: posición acotada del servo o ON/OFF para luz y buzzer. No acepta instrucciones libres. |
-| `CommandStatus` | PENDING, DELIVERED, ACKNOWLEDGED, EXECUTED, FAILED, EXPIRED. |
-| `ReadingSource` | PHYSICAL o SIMULATED. Incluye procedencia de la lectura y, cuando corresponde, referencia de calibración. |
-| `TelemetrySnapshot` | Proyección inmutable de valores, origen y fecha, expuesta a otros contextos mediante contrato; no comparte una entidad JPA. |
-
-`ActuatorCommandPolicy` valida capacidad, propiedad, estado reciente, caducidad, duración y separación mínima de activaciones. Aunque PlantGuidance ya haya autorizado una propuesta, IoT comprueba nuevamente las condiciones al crear y entregar el comando. Las reglas locales de Edge tienen prioridad para impedir una operación fuera de los límites; el backend coordina configuración y solicitudes sin duplicar el bucle de control local.
-
-Las abstracciones `IoTNodeRepository`, `SensorReadingRepository`, `ActuatorCommandRepository` y `CareConfigurationRepository` pertenecen al dominio. Las excepciones incluyen `IoTNodeNotFoundException`, `UnsupportedActuatorException`, `InvalidReadingException` y `ActuatorCommandRejectedException`. Los eventos `TelemetrySaved`, `ActuatorCommandExecuted`, `ActuatorCommandFailed` y `ActuatorCommandExpired` incluyen identificadores y fechas para evitar procesamientos duplicados.
-
-#### 5.4.2. Interface Layer
-
-Los controladores distinguen clientes de usuario y sincronización de Edge. El backend obtiene la identidad del usuario del JWT y la identidad del nodo de una credencial de dispositivo; no confía en un `profileId` enviado libremente. Cada credencial Edge queda limitada a sus nodos. Los límites de payload, rangos y timestamps se validan antes de persistir.
-
-| Controlador | Método / ruta objetivo | Contrato |
-|---|---|---|
-| `IoTNodeController` | POST /api/v1/iot/nodes | Registra un nodo y valida propiedad de la planta mediante `PlantProfilesContextFacade`. |
-| `IoTNodeController` | GET /api/v1/iot/nodes/{nodeId} | Consulta nodo del usuario autenticado. |
-| `SensorReadingController` | GET /api/v1/iot/readings/{nodeId}/range | Historial paginado autorizado con fechas. |
-| `EdgeSyncController` | POST /api/v1/iot/sync/status | Recibe lotes de telemetría, heartbeat y estado local; devuelve lecturas aceptadas y duplicadas. |
-| `EdgeSyncController` | GET /api/v1/iot/sync/config?nodeId={nodeId}&version={version} | Devuelve configuración versionada para Edge. |
-| `ActuatorStateController` | GET /api/v1/iot/actuators/desired?nodeId={nodeId} | Edge recupera comandos vigentes con `commandId`, estado deseado y límites. |
-| `ActuatorStateController` | POST /api/v1/iot/actuators/reported | Edge reporta `commandId`, estado, resultado y fecha de ejecución; procesamiento idempotente. |
-| `ActuatorCommandController` | POST /api/v1/iot/commands | Solicitud manual autorizada con `idempotencyKey`; aplica la misma política que una solicitud del agente. |
-| `ActuatorCommandController` | GET /api/v1/iot/commands/{commandId} | Consulta del estado; no presenta PENDING o ACKNOWLEDGED como ejecución. |
-
-Las rutas son el contrato objetivo del backend. La integración debe conservar o adaptar explícitamente las rutas `/sync/config`, `/sync/status`, `/actuators/desired` y `/actuators/reported` utilizadas por el Edge reutilizado, mediante configuración o compatibilidad de controladores; no se da por implementada la versión `/api/v1/iot`.
-
-`SyncStatusResource` contiene `nodeId`, lecturas con identificador y origen, fecha de captura y estado operativo. `DesiredActuatorResource` contiene `commandId`, `actionRequestId`, estado deseado, caducidad y duración máxima. `ReportedActuatorResource` incluye la correlación y distingue aceptación, ejecución y fallo. Los assemblers no exponen secretos del dispositivo.
-
-#### 5.4.3. Application Layer
-
-| Servicio / handler | Flujo y dependencias |
-|---|---|
-| `IoTNodeCommandServiceImpl` | Registra/vincula nodos y capacidades; consulta propiedad mediante PlantProfiles y persiste con `IoTNodeRepository`. |
-| `SyncTelemetryCommandHandler` | Autentica nodo, valida y elimina duplicados mediante `SensorReadingRepository`, actualiza heartbeat y publica `TelemetrySaved` después del commit. No activa dispositivos automáticamente por cada lectura. |
-| `UpdateCareConfigurationHandler` | Valida propietario y límites, persiste una nueva versión y la ofrece a Edge. |
-| `ActuatorCommandServiceImpl` | Recibe `IssueActuatorCommand` desde REST o `IoTManagementContextFacade`, aplica `ActuatorCommandPolicy` y persiste el estado deseado. La misma clave idempotente devuelve el comando existente. |
-| `GetDesiredActuatorsQueryHandler` | Entrega comandos pendientes y vigentes al Edge autorizado; puede marcar entrega, nunca ejecución. |
-| `ReportActuatorStateHandler` | Correlaciona reporte con nodo y comando, valida transición, persiste resultado y publica evento confirmado. Reportes repetidos no repiten el efecto. |
-| `ExpireActuatorCommandsHandler` | Marca comandos vencidos y publica su caducidad sin emitir nuevos comandos. |
-| `IoTManagementContextFacade` | Contrato interno para contexto del nodo, captura reciente, creación de comando autorizado y consulta de su resultado. No expone repositorios ni credenciales. |
-
-#### 5.4.4. Infrastructure Layer
-
-Las implementaciones JPA de los cuatro repositorios persisten en MySQL. `DeviceCredentialVerifier` valida la credencial Edge usando secretos protegidos y permite revocarla. `InternalDomainEventPublisher` entrega eventos internos después del commit; los consumidores guardan una clave procesada para tolerar repeticiones. No se incluye `MqttPublisherService` ni broker en este diseño.
-
-En el sistema Edge, `BackendSyncClient` mantiene sincronización HTTP/HTTPS, reintentos acotados y cola SQLite de lecturas no confirmadas. `LocalCareRuleEngine` aplica configuración versionada y límites; `DeviceHttpController` recibe lecturas del ESP32 y devuelve instrucciones. Las instrucciones deseadas tienen correlación y caducidad; firmware y Edge deben impedir prolongar una activación fuera del límite incluso sin conexión. Estos cambios de correlación y credenciales forman parte de la adaptación pendiente del software.
-
-#### 5.4.5. Bounded Context Software Architecture Component Level Diagrams
-
-La vista objetivo descompone el Backend API en controladores de nodo, sincronización y estados, handlers de aplicación, política de comandos, repositorios JPA y publicador de eventos. Fuera del contenedor se muestran MySQL y PlantSync Edge. Una vista complementaria del sistema Edge muestra controlador HTTP de dispositivo, motor de reglas, cliente de sincronización y SQLite. Los ESP32 aparecen como dependencia del Edge, sin enlace de comandos directo desde la nube.
-
-**Pendiente de actualización:** la siguiente imagen es heredada y contiene MQTT/Arduino; no representa el diseño objetivo descrito en esta sección.
-
-<p align="center"><img src="Images/cap4/BoundedContext/IotManagement/C4Component.png" alt="Diagrama IoT heredado; pendiente de actualización"></p>
-
-#### 5.4.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 5.4.6.1. Bounded Context Domain Layer Class Diagrams
-
-El UML debe incluir los cuatro agregados, políticas, enumeraciones y repositorios de 5.4.1, con miembros, visibilidad y multiplicidades. Cada nodo puede tener muchas lecturas y comandos; cada comando refiere a un nodo y, opcionalmente, a una solicitud del agente mediante su identificador. Las imágenes heredadas deben reemplazarse.
-
-<p align="center"><img src="Images/cap4/BoundedContext/IotManagement/classDiagram.png" alt="UML IoT heredado; pendiente de actualización"></p>
-
-##### 5.4.6.2. Bounded Context Database Design Diagram
-
-| Tabla objetivo | Campos y restricciones principales |
-|---|---|
-| `iot_nodes` | PK `id`, UNIQUE `node_code`, `plant_id`, `profile_id`, `status`, `last_seen_at`, fechas. |
-| `iot_node_capabilities` | PK compuesta (`node_id`, `actuator_type`), FK local a `iot_nodes`. |
-| `sensor_readings` | PK `id`, FK `node_id`, UNIQUE (`node_id`, `reading_id`), valores, `light_level` nullable, `source`, `captured_at`, `received_at`; índice (`node_id`, `captured_at`). |
-| `actuator_commands` | PK UUID `id`, FK `node_id`, `action_request_id` nullable, UNIQUE (`node_id`, `idempotency_key`), tipo, estado deseado, duración, estado, caducidad, reporte y error. |
-| `care_configurations` | PK/FK `node_id`, versión, rangos y límites operativos, fecha de actualización. |
-
-Las referencias a plantas y solicitudes externas son identificadores de contrato; IoT no accede a sus entidades JPA. La confirmación de lectura permite que Edge retire el registro de su cola local sin perder datos. Pendiente representar este esquema en el diagrama:
-
-<p align="center"><img src="Images/cap4/BoundedContext/IotManagement/desingDiagram.png" alt="Base de datos IoT heredada; pendiente de actualización"></p>
-
-<div style="page-break-before: always;"></div>
-
-### 5.5. Bounded Context: CareScheduling
-
-CareScheduling conserva tareas y recordatorios del propietario. Comprueba propiedad mediante `PlantProfilesContextFacade`; `completed` representa una confirmación manual del usuario y no un acuse de ejecución física. Las propuestas del agente no completan tareas automáticamente. Si una tarea se relaciona con un comando, conserva su referencia y registra la evidencia solo después de `ActuatorCommandExecuted`. Marcar una tarea no incrementa por sí solo la elegibilidad de EcoRewards, que se calcula con telemetría válida.
-
-#### 5.5.1. Domain Layer
-
-En esta capa se define el núcleo de la programación de cuidados de plantas, encapsulando las reglas de negocio para la gestión de tareas de mantenimiento como riego, fertilización y otras acciones programadas.
-
-**Aggregate: `Task`**
-
-El agregado Task es la raíz que gestiona las tareas de cuidado de plantas en el sistema, asegurando que las acciones programadas sean consistentes y válidas.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
-|---|---|---|---|
-| id | Long | Private | Identificador único de la tarea. |
-| date | LocalDate | Private | Fecha programada para la ejecución de la tarea. |
-| action | String | Private | Acción a realizar (ej. "WATER", "FERTILIZE"). |
-| completed | Boolean | Private | Indica si la tarea ha sido completada. |
-| plantId | PlantId | Private | ID de la planta asociada a la tarea. |
-| profileId | ProfileId | Private | ID del perfil propietario de la tarea. |
-
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
-|---|---|---|---|
-| getId() | Long | Public | Devuelve el ID de la tarea. |
-| getDate() | LocalDate | Public | Devuelve la fecha programada. |
-| getAction() | String | Public | Devuelve la acción a realizar. |
-| getCompleted() | Boolean | Public | Devuelve si la tarea está completada. |
-| getPlantId() | PlantId | Public | Devuelve el ID de la planta asociada. |
-| getProfileId() | ProfileId | Public | Devuelve el ID del perfil propietario. |
-| updateInformation(String, LocalDate, PlantId, ProfileId, Boolean) | Task | Public | Actualiza la información de la tarea. |
-| Task(CreateTaskCommand) | Constructor | Public | Crea una nueva tarea a partir de un comando. |
-
-**Value Objects**
-
-| Value Object | Descripción |
-|---|---|
-| PlantId | Registro que representa el identificador de una planta. Valida que no sea nulo o menor o igual a cero. |
-| ProfileId | Registro que representa el identificador de un perfil. Valida que no sea nulo o menor o igual a cero. |
-
-**Excepciones de Dominio**
-
-| Excepción | Descripción |
-|---|---|
-| TaskCreationException | Se lanza cuando ocurre un error durante la creación de una tarea. |
-| TaskDeletionException | Se lanza cuando ocurre un error durante la eliminación de una tarea. |
-
-**Clase: `TaskQueryService`**
-
-| Título | TaskQueryService |
-|---|---|
-| Descripción | Interfaz de servicio de consultas para operaciones de lectura de tareas. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(GetAllTasksQuery) | Recupera la lista completa de tareas registradas en el sistema. |
-| handle(GetTaskByIdQuery) | Obtiene una tarea por su identificador único. |
-
-**Clase: `TaskCommandService`**
-
-| Título | TaskCommandService |
-|---|---|
-| Descripción | Interfaz de servicio de comandos para la gestión de tareas. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(CreateTaskCommand) | Crea una nueva tarea a partir del comando y retorna su ID. |
-| handle(DeleteTaskCommand) | Elimina una tarea del sistema. |
-
-#### 5.5.2. Interface Layer
-
-La capa de interfaz del contexto CareScheduling expone controladores REST para la gestión de tareas de cuidado. Utiliza assemblers especializados para transformar las solicitudes HTTP en comandos y consultas, asegurando que el dominio no se vea afectado por cambios en la API externa.
-
-**Controlador: `TaskCommandController`**
-
-Maneja las operaciones de escritura sobre tareas, permitiendo la creación y eliminación de las mismas.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| createTask | POST /api/v1/tasks | Crea una nueva tarea y devuelve sus datos. |
-| deleteTask | DELETE /api/v1/tasks/{taskId} | Elimina una tarea del sistema. |
-
-**Controlador: `TaskQueryController`**
-
-Gestiona las operaciones de consulta y lectura de tareas en la plataforma.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getAllTasks | GET /api/v1/tasks | Lista todas las tareas del sistema. |
-
-**Recursos (DTOs)**
-
-| Recurso | Descripción |
-|---|---|
-| CreateTaskResource | Contiene los datos para crear una tarea: action, date, plantId, profileId, completed. |
-| TaskResource | Representa la respuesta de una tarea: id, action, date, plantId, profileId, completed. |
-
-**Assemblers (Transformadores)**
-
-| Assembler | Descripción |
-|---|---|
-| CreateTaskCommandFromResourceAssembler | Convierte un CreateTaskResource en un CreateTaskCommand. |
-| TaskResourceFromEntityAssembler | Convierte la entidad Task en un TaskResource. |
-
-#### 5.5.3. Application Layer
-
-Los servicios internos implementan la lógica de orquestación para la gestión de tareas. Se encargan de ejecutar comandos y coordinar la persistencia.
-
-**Clase: `TaskCommandServiceImpl`**
-
-| Título | TaskCommandServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de comandos para gestionar la creación y eliminación de tareas. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| TaskRepository | Repositorio para la persistencia de tareas. |
-
-**Clase: `TaskQueryServiceImpl`**
-
-| Título | TaskQueryServiceImpl |
-|---|---|
-| Descripción | Implementación del servicio de consultas para operaciones de lectura de tareas. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| TaskRepository | Repositorio para el acceso a la base de datos de tareas. |
-
-#### 5.5.4. Infrastructure Layer
-
-Esta capa implementa los mecanismos de persistencia mediante JPA y Spring Data JPA.
-
-**Clase: `TaskRepository`**
-
-| Título | TaskRepository |
-|---|---|
-| Descripción | Interfaz de persistencia para operaciones CRUD de tareas. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| findById(Long) | Recupera una tarea por su ID. |
-| findAll() | Recupera todas las tareas. |
-| save(Task) | Persiste o actualiza la información de la tarea. |
-| deleteById(Long) | Elimina una tarea por su ID. |
-
-#### 5.5.5. Bounded Context Software Architecture Component Level Diagrams
-
-Este diagrama representa cómo el Bounded Context de CareScheduling gestiona las tareas de cuidado de plantas.
-El TaskCommandController es el punto de entrada principal para el flujo de creación y eliminación de tareas, mientras que el TaskQueryController maneja las consultas de lectura. Ambos controladores delegan respectivamente en TaskCommandService y TaskQueryService.
-La persistencia se realiza en una base de datos relacional MySQL a través de TaskRepository.
-<p __align__="center">
-  <img src="Images/cap4/BoundedContext/CareScheduling/care-scheduling.jpeg">
-</p>
-<p __align__="center">
-  Elaboración propia
-</p>
-
-#### 5.5.6. Bounded Context Software Architecture Code Level Diagrams
-
-En esta sección, se explica los diagramas que presentan un mayor detalle sobre la implementación de componentes en el bounded context de CareScheduling.
-
-##### 5.5.6.1. Bounded Context Domain Layer Class Diagrams
-
-<br>
-<p __align__="center">
-  <img src="Images/cap4/BoundedContext/CareScheduling/careschedulinguml.png" alt = "updated class diagram" width="100%">
-</p>
-<p __align__="center">
-    Bounded Context Class Diagram - Elaboración propia
-</p>
-
-##### 5.5.6.2. Bounded Context Database Design Diagram
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/CareScheduling/taskdbtable.png" alt = "database diagram" width="80%">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-<div style="page-break-before: always;"></div>
-
-### 5.6. Bounded Context: Inteligencia Botánica y Análisis Externo
-
-Se conserva la separación entre evaluación determinista de condiciones y análisis visual generativo. `PlantImageAnalysisService` acepta solamente una respuesta conforme al esquema, admite resultado inconcluso y conserva proveedor, modelo y fecha. La certeza expresada por Gemini es orientativa y no habilita acciones ni concede recompensas. Las políticas de especie utilizadas por `RecommendationService` son versionadas y revisadas, independientes del LLM.
-
-#### 5.6.1. Domain Layer
-
-En esta capa se define el núcleo de la generación de recomendaciones personalizadas de cuidado por especie, encapsulando las reglas de negocio para analizar telemetría, imágenes de plantas y datos botánicos externos. El análisis visual identifica especies probables y señales visibles de estrés o enfermedad; sus resultados se consideran una evaluación de apoyo y no un diagnóstico médico o agronómico definitivo.
-
-**Aggregate: `Recommendation`**
-
-El agregado Recommendation es la raíz que gestiona las recomendaciones de cuidado generadas para una planta específica, asegurando que la evaluación de condiciones y los consejos producidos sean consistentes y válidos.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
-|---|---|---|---|
-| id | RecommendationId | Private | Identificador único de la recomendación. |
-| plantId | Long | Private | Identificador de la planta evaluada. |
-| userId | Long | Private | Identificador del usuario propietario. |
-| telemetrySnapshot | TelemetrySnapshot | Private | Captura inmutable de telemetría relevante. |
-| externalSpeciesData | ExternalSpeciesData | Private | Datos externos de especie consultados. |
-| plantCondition | PlantCondition | Private | Estado evaluado de la planta. |
-| advices | List\<CareAdvice\> | Private | Lista de consejos priorizados generados. |
-| generatedAt | LocalDateTime | Private | Fecha y hora de generación. |
-| domainEvents | List\<DomainEvent\> | Private | Eventos de dominio pendientes de publicación. |
-
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
-|---|---|---|---|
-| getId() | RecommendationId | Public | Devuelve el ID de la recomendación. |
-| getPlantId() | Long | Public | Devuelve el ID de la planta asociada. |
-| getUserId() | String | Public | Devuelve el ID del usuario propietario. |
-| getPlantCondition() | PlantCondition | Public | Devuelve la condición evaluada de la planta. |
-| getAdvicesOrderedByPriority() | List\<CareAdvice\> | Public | Devuelve consejos ordenados por prioridad. |
-| pullDomainEvents() | List\<DomainEvent\> | Public | Extrae eventos de dominio para publicación. |
-| evaluate(RecommendationService) | void | Public | Ejecuta evaluación con servicio de dominio. |
-| Recommendation(RecommendationId, Long, Long, TelemetrySnapshot, ExternalSpeciesData) | Constructor | Public | Crea una nueva recomendación. |
-
-**Aggregate: `PlantImageAnalysis`**
-
-Representa el análisis de una fotografía enviada por el usuario. Conserva el resultado y la trazabilidad del proveedor externo sin acoplar el dominio a una API específica.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
-|---|---|---|---|
-| id | UUID | Private | Identificador único del análisis. |
-| plantId | Long | Private | Identificador de la planta asociada, si ya está registrada. |
-| userId | Long | Private | Propietario que solicitó el análisis. |
-| imageReference | String | Private | Referencia protegida a la imagen almacenada. |
-| speciesCandidates | List\<SpeciesCandidate\> | Private | Especies probables ordenadas por nivel de certeza orientativa. |
-| conditionFindings | List\<ConditionFinding\> | Private | Señales visuales detectadas, como amarillamiento, manchas compatibles con hongos o marchitez. |
-| provider | String | Private | Proveedor externo que procesó la imagen. |
-| analyzedAt | LocalDateTime | Private | Fecha y hora del análisis. |
-
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
-|---|---|---|---|
-| getId() | UUID | Public | Devuelve el identificador del análisis. |
-| getSpeciesCandidates() | List\<SpeciesCandidate\> | Public | Devuelve las especies probables y su certeza orientativa. |
-| getConditionFindings() | List\<ConditionFinding\> | Public | Devuelve los hallazgos visuales detectados. |
-| PlantImageAnalysis(...) | Constructor | Public | Crea el resultado validado de un análisis visual. |
-
-**Entity: `CareAdvice`**
-
-Entidad que representa un consejo específico generado como parte de una recomendación, incluyendo prioridad, tipo y mensaje de acción.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
-|---|---|---|---|
-| id | UUID | Private | Identificador único del consejo. |
-| type | CareAdviceType | Private | Tipo de consejo generado. |
-| priority | int | Private | Nivel de prioridad del consejo. |
-| message | String | Private | Mensaje descriptivo para el usuario. |
-| actionRequired | String | Private | Acción recomendada a ejecutar. |
-
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
-|---|---|---|---|
-| getId() | UUID | Public | Devuelve el ID del consejo. |
-| getType() | CareAdviceType | Public | Devuelve el tipo de consejo. |
-| getPriority() | int | Public | Devuelve la prioridad del consejo. |
-| getMessage() | String | Public | Devuelve el mensaje descriptivo. |
-| isHighPriority() | boolean | Public | Indica si el consejo es de alta prioridad. |
-| CareAdvice(CareAdviceType, int, String, String) | Constructor | Public | Crea un nuevo consejo de cuidado. |
-
-**Value Objects**
-
-| Value Object | Descripción |
-|---|---|
-| RecommendationId | Registro que representa el identificador único de una recomendación. Encapsula un UUID. |
-| TelemetrySnapshot | Captura inmutable de telemetría relevante: humedad del suelo, temperatura ambiental, nivel de luz, timestamp y origen. Proporciona métodos de validación contra umbrales. |
-| ExternalSpeciesData | Información externa por especie: rangos óptimos de humedad, temperatura, iluminación mínima, frecuencia de riego sugerida y fuente de datos. |
-| PlantCondition | Enumeración que representa el estado evaluado de la planta: OPTIMAL, STRESS_HUMIDITY, STRESS_TEMPERATURE, STRESS_LIGHT, CRITICAL. |
-| CareAdviceType | Enumeración del tipo de consejo: WATERING, LIGHT_SUPPLEMENT, TEMPERATURE_ADJUSTMENT, FERTILIZER, GENERAL. |
-| SpeciesCandidate | Especie sugerida y nivel de certeza orientativa devuelto por el proveedor de visión computacional. |
-| ConditionFinding | Señal visual detectada, nivel de certeza orientativa y descripción; no representa por sí sola un diagnóstico definitivo. |
-
-**Domain Events**
-
-| Event | Descripción |
-|---|---|
-| RecommendationGenerated | Evento de dominio emitido cuando se genera exitosamente una nueva recomendación para una planta. Contiene ID de recomendación, plantId, userId, condición detectada y cantidad de consejos. |
-| PlantImageAnalyzed | Evento emitido al persistir el resultado de un análisis de imagen. Contiene el identificador del análisis, la planta, el proveedor y los tipos de hallazgo, sin incluir la imagen. |
-
-**Domain Services**
-
-| Service | Descripción |
-|---|---|
-| RecommendationService | Servicio de dominio que compara telemetría contra políticas revisadas de especie, determina PlantCondition y construye la lista priorizada de CareAdvice. |
-| PlantImageAnalysisService | Valida y normaliza la respuesta de visión computacional, validando estructura, catálogo y coherencia de candidatos/hallazgos; admite un resultado inconcluso y no trata la certeza del modelo como probabilidad calibrada. |
-
-**Clase: `RecommendationQueryService`**
-
-| Título | RecommendationQueryService |
-|---|---|
-| Descripción | Interfaz de servicio de consultas para operaciones de lectura de recomendaciones generadas. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(GetLatestRecommendationQuery) | Recupera la recomendación más reciente de una planta. |
-| handle(GetRecommendationHistoryQuery) | Recupera el historial paginado de recomendaciones de una planta. |
-
-**Clase: `RecommendationCommandService`**
-
-| Título | RecommendationCommandService |
-|---|---|
-| Descripción | Interfaz de servicio de comandos para la generación de recomendaciones. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| handle(GenerateRecommendationCommand) | Orquesta la generación de una recomendación: consulta telemetría, especie y datos externos, evalúa, persiste y publica el evento. |
-| handle(AnalyzePlantImageCommand) | Valida la solicitud, obtiene la imagen desde almacenamiento seguro, invoca el puerto de análisis externo, valida el resultado, lo persiste y publica PlantImageAnalyzed. |
-
-Los puertos `IRecommendationRepository` e `IPlantImageAnalysisRepository` son abstracciones de dominio; sus implementaciones JPA pertenecen a infraestructura. `IPlantVisionProvider` e `IPlantImageStorage` son puertos de aplicación. `PlantImageAnalysis` incorpora `status: AnalysisStatus` (PENDING, COMPLETED, INCONCLUSIVE, FAILED), `model: String`, `failureReason: String?` y métodos públicos `complete()`, `markInconclusive()` y `fail(reason)`. Los atributos permanecen privados y los resultados no se guardan como COMPLETED si falló el proveedor.
-
-#### 5.6.2. Interface Layer
-
-La capa de interfaz del contexto Inteligencia Botánica y Análisis Externo expone controladores REST para consulta de recomendaciones y análisis de imágenes, además de consumidores de eventos para el procesamiento de telemetría. La aplicación móvil carga una fotografía mediante el Web Service REST; el backend gestiona la validación y el acceso al proveedor externo, evitando que las credenciales del proveedor se expongan al cliente.
-
-**Controlador: `RecommendationController`**
-
-Gestiona las operaciones de consulta de recomendaciones generadas para plantas específicas.
-
-**Métodos**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| getLatestRecommendation | GET /api/v1/recommendations/{plantId}/latest | Devuelve la última recomendación generada para una planta. |
-| getRecommendationHistory | GET /api/v1/recommendations/{plantId}/history | Devuelve el historial paginado de recomendaciones de una planta. |
-
-**Controlador: `PlantImageAnalysisController`**
-
-| Método | Ruta | Descripción |
-|---|---|---|
-| analyzePlantImage | POST /api/v1/plant-analyses | Recibe una imagen o una referencia de carga y solicita la identificación probable de especie y señales visibles. Requiere autenticación y valida formato y tamaño. |
-| getPlantImageAnalysis | GET /api/v1/plant-analyses/{analysisId} | Devuelve el resultado de un análisis perteneciente al usuario autenticado. |
-
-**Consumidor de Eventos: `TelemetryEventConsumer`**
-
-Escucha eventos de nueva telemetría publicados por el bounded context IoT Management y desencadena la generación automática de recomendaciones.
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| onTelemetrySaved(TelemetrySavedEvent) | Consume el evento de telemetría guardada y activa el comando GenerateRecommendation. |
-
-**Recursos (DTOs)**
-
-| Recurso | Descripción |
-|---|---|
-| RecommendationResource | Representa la respuesta de una recomendación: plantCondition, lista de advices ordenados por prioridad, timestamp de generación y fuente de datos. |
-| AnalyzePlantImageResource | Solicitud con plantId opcional y referencia de imagen cargada mediante un mecanismo autenticado. |
-| PlantImageAnalysisResource | Resultado con candidatos de especie, hallazgos visuales, certeza orientativa, proveedor, fecha y una advertencia de que el resultado es orientativo. |
-
-**Assemblers (Transformadores)**
-
-| Assembler | Descripción |
-|---|---|
-| RecommendationAssembler | Convierte el aggregate Recommendation en un RecommendationResource para exposición vía API REST. |
-| PlantImageAnalysisAssembler | Convierte PlantImageAnalysis en una respuesta REST sin exponer credenciales, datos internos del proveedor ni la imagen original. |
-
-#### 5.6.3. Application Layer
-
-Los servicios internos implementan la lógica de orquestación para la generación y consulta de recomendaciones. Se encargan de coordinar la interacción entre telemetría, perfiles de planta, datos externos y persistencia.
-
-**Clase: `GenerateRecommendationCommandHandler`**
-
-| Título | GenerateRecommendationCommandHandler |
-|---|---|
-| Descripción | Implementación del handler de comando que orquesta la generación completa de una recomendación. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| IRecommendationRepository | Repositorio para persistencia de recomendaciones. |
-| ISpeciesDataRepository | Puerto de consulta de políticas versionadas de especie. |
-| RecommendationService | Servicio de dominio para evaluación de condiciones. |
-| RecommendationEventPublisher | Publicador de eventos de dominio. |
-| PlantProfilesContextFacade | Contrato interno para validar propiedad y consultar especie y rangos versionados; no requiere HTTP entre módulos. |
-| IoTManagementContextFacade | Captura de telemetría reciente y su procedencia para evaluar condiciones sin acceder a repositorios ajenos. |
-
-El análisis visual se expone mediante `PlantImageAnalysisController`, separado de `RecommendationController`. Ambas aplicaciones pueden utilizarlo; el usuario se obtiene del JWT. Cuando existe `plantId`, `PlantProfilesContextFacade` valida propiedad. Se rechazan referencias de imagen ajenas y URLs externas arbitrarias. El agotamiento de cuota o timeout produce estado FAILED/INCONCLUSIVE y una respuesta controlada, sin inventar un diagnóstico.
-
-**Clase: `AnalyzePlantImageCommandHandler`**
-
-| Título | AnalyzePlantImageCommandHandler |
-|---|---|
-| Descripción | Orquesta la carga segura, el análisis externo, la validación del esquema y coherencia del resultado y la persistencia del resultado de visión computacional. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| IPlantImageAnalysisRepository | Persistencia de metadatos y resultados del análisis. |
-| IPlantImageStorage | Acceso temporal y controlado a las imágenes. |
-| IPlantVisionProvider | Puerto desacoplado para invocar el servicio externo de visión computacional. |
-| PlantImageAnalysisService | Validación y normalización de resultados del proveedor. |
-| PlantImageAnalysisEventPublisher | Publicación del evento PlantImageAnalyzed. |
-
-**Clase: `GetLatestRecommendationQueryHandler`**
-
-| Título | GetLatestRecommendationQueryHandler |
-|---|---|
-| Descripción | Implementación del handler de consulta para recuperar la última recomendación de una planta. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| IRecommendationRepository | Repositorio para acceso a datos de recomendaciones. |
-
-**Clase: `GetRecommendationHistoryQueryHandler`**
-
-| Título | GetRecommendationHistoryQueryHandler |
-|---|---|
-| Descripción | Implementación del handler de consulta para recuperar historial paginado de recomendaciones. |
-
-**Dependencias**
-
-| Dependencia | Descripción |
-|---|---|
-| IRecommendationRepository | Repositorio para acceso paginado al historial. |
-
-#### 5.6.4. Infrastructure Layer
-
-Esta capa implementa los mecanismos de persistencia, integración con servicios externos y publicación de eventos.
-
-**Clase: `RecommendationRepositoryImpl`**
-
-| Título | RecommendationRepositoryImpl |
-|---|---|
-| Descripción | Implementación JPA del repositorio de recomendaciones para persistencia en base de datos relacional. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| save(Recommendation) | Persiste o actualiza una recomendación. |
-| findById(RecommendationId) | Recupera una recomendación por su ID. |
-| findLatestByPlantId(Long) | Recupera la recomendación más reciente de una planta. |
-| findByPlantIdPaginated(Long, int, int) | Recupera historial paginado de recomendaciones. |
-
-**Clase: `SpeciesDataRepositoryImpl`**
-
-| Título | SpeciesDataRepositoryImpl |
-|---|---|
-| Descripción | Implementación que consulta el catálogo de políticas de especie versionadas del proyecto en MySQL. Conserva fuente, unidades y rangos revisados; no requiere Perenual ni otra API botánica en el MVP. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| findBySpeciesName(String) | Consulta la política versionada de especie y retorna ExternalSpeciesData como captura de datos con fuente explícita. |
-
-**Clase: `PlantVisionProviderAdapter`**
-
-| Título | PlantVisionProviderAdapter |
-|---|---|
-| Descripción | Adaptador de infraestructura que traduce el contrato interno a un proveedor externo y normaliza su respuesta. La implementación seleccionada es Google Gemini API mediante GeminiPlantVisionAdapter, con modelo configurable y salida estructurada validada. El resultado es orientativo: no se afirma precisión clínica/agronómica ni se interpreta un número generado por el modelo como probabilidad calibrada. |
-
-**Métodos**
-
-| Método | Descripción |
-|---|---|
-| analyzePlantImage(PlantImageInput) | Envía la imagen al servicio externo usando credenciales protegidas en backend y retorna candidatos de especie y señales visuales. |
-
-**Resiliencia y privacidad**
-
-Las llamadas externas se realizan desde el backend mediante secretos almacenados en configuración de secretos protegida del entorno, con tiempos de espera, límites de reintento y manejo explícito de indisponibilidad. La imagen se limita al propósito solicitado, no se registra en logs y requiere consentimiento informado para enviarse a Google. En el MVP se procesa temporalmente con un límite de tamaño configurable, se elimina al finalizar y se persisten solo metadatos y resultados; imageReference es una referencia opaca de procesamiento, no una URL pública. Si se habilita almacenamiento duradero, su proveedor y retención deben incorporarse antes a los C4 y al contrato de privacidad. El proveedor se abstrae detrás de IPlantVisionProvider para permitir su reemplazo sin modificar el dominio.
-
-**Clase: `TelemetryEventConsumerImpl`**
-
-| Título | TelemetryEventConsumerImpl |
-|---|---|
-| Descripción | Implementación del consumidor de eventos que escucha TelemetrySaved mediante eventos internos después del commit y delega al command handler. |
-
-**Clase: `RecommendationEventPublisher`**
-
-| Título | RecommendationEventPublisher |
-|---|---|
-| Descripción | Adaptador que publica el evento RecommendationGenerated mediante el publicador interno después del commit para consumidores desacoplados; no requiere RabbitMQ ni Kafka. |
-
-**Infraestructura de Soporte**
-
-| Component | Descripción |
-|---|---|
-| SpeciesDataCache | Consulta de políticas de especie persistidas en MySQL. No se agrega Redis; la política aplicada se conserva por versión en el resultado. |
-
-`GeminiPlantVisionAdapter` implementa `IPlantVisionProvider`; `TemporaryPlantImageStorage` implementa `IPlantImageStorage` y elimina los bytes después del procesamiento. `PlantImageAnalysisRepositoryImpl` guarda resultados, candidatos y hallazgos mediante JPA. Todos los proveedores reciben datos mínimos y las credenciales permanecen en el backend.
-
-#### 5.6.5. Bounded Context Software Architecture Component Level Diagrams
-
-**Pendiente de actualización:** las imágenes heredadas siguientes deben reemplazarse por vistas que incluyan el controlador de imágenes, los dos handlers, las fachadas, GeminiPlantVisionAdapter, Google Gemini API y los repositorios. La ausencia de broker y caché Redis debe ser consistente con el diagrama de contenedores.
-
-Este diagrama representa cómo el Bounded Context de Inteligencia Botánica y Análisis Externo gestiona recomendaciones y consulta información botánica externa. Como extensión propuesta, el flujo de análisis de imágenes es: aplicación móvil → API REST → PlantVisionProviderAdapter → servicio externo de visión computacional; el backend persiste el resultado normalizado y devuelve las especies probables y señales visibles al cliente.
-
-El RecommendationController es el punto de entrada para las consultas de recomendaciones. El TelemetryEventConsumer escucha eventos de IoT Management y activa GenerateRecommendationCommandHandler, que consulta datos de especie, evalúa las condiciones y persiste el resultado. Para imágenes, PlantImageAnalysisController activa AnalyzePlantImageCommandHandler, que valida la solicitud, invoca el adaptador de Google Gemini API y persiste la respuesta a través del repositorio correspondiente. La API externa no es llamada directamente por la aplicación móvil.
-
-<p align="center">
-  <img src="https://i.imgur.com/z3WV0Na.png">
-</p>
-<p align="center">
-  Elaboración propia
-</p>
-
-#### 5.6.6. Bounded Context Software Architecture Code Level Diagrams
-
-En esta sección, se explican los diagramas que presentan un mayor detalle sobre la implementación de componentes en el bounded context de Inteligencia Botánica y Análisis Externo.
-
-##### 5.6.6.1. Bounded Context Domain Layer Class Diagrams
-
-La vista objetivo incluye `Recommendation`, `CareAdvice`, `PlantImageAnalysis`, `SpeciesCandidate`, `ConditionFinding`, `AnalysisStatus`, servicios de dominio y repositorios. Un análisis tiene cero o muchos candidatos y hallazgos; puede referir a cero o una planta registrada. Debe representar métodos, visibilidad y multiplicidades según 5.6.1. Imagen heredada pendiente de actualización.
-
-<br>
-<p align="center">
-  <img src="https://i.imgur.com/txZn7ir.png" alt="Bounded Context Class Diagram" width="100%">
-</p>
-<p align="center">
-    Bounded Context Class Diagram - Elaboración propia
-</p>
-
-##### 5.6.6.2. Bounded Context Database Design Diagram
-
-| Tabla objetivo | Persistencia y restricciones |
-|---|---|
-| `recommendations` | PK UUID, `plant_id`, `user_id`, captura de telemetría, condición, fecha, fuente y versión de política. |
-| `care_advices` | PK UUID, FK local a recomendación, tipo, prioridad, mensaje y acción sugerida. |
-| `species_care_policies` | PK (`species_key`, `version`), unidades, rangos, fuente y fecha de revisión. |
-| `plant_image_analyses` | PK UUID, `user_id`, `plant_id` nullable, referencia opaca, estado, proveedor, modelo, fechas y motivo de fallo. |
-| `analysis_species_candidates` | FK al análisis, posición, especie y certeza orientativa; PK (`analysis_id`, `position`). |
-| `analysis_condition_findings` | PK UUID, FK al análisis, señal, descripción y certeza orientativa. |
-
-No se persisten los bytes de la fotografía en MySQL. Los identificadores externos no transfieren la propiedad de plantas o usuarios a este contexto. Imagen heredada pendiente de actualización.
-
-<p align="center">
-  <img src="https://i.imgur.com/dmbd8Iz.png" alt="Database Design Diagram" width="80%">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-<div style="page-break-before: always;"></div>
-
-### 5.7. Bounded Context: PlantGuidance
-
-#### 5.7.1. Domain Layer
-
-En esta capa se gestiona la asesoría botánica conversacional y la interpretación de solicitudes de acción. El modelo de lenguaje puede proponer una intención estructurada (por ejemplo, mover el servo o activar iluminación), pero no controla directamente los dispositivos: las reglas de autorización, seguridad y elegibilidad del dispositivo se validan en el backend antes de solicitar la ejecución al contexto IoT Management.
-
-**Aggregate: `Consultation`**
-
-Representa una sesión de consulta temporal donde un usuario interactúa con la IA para obtener asesoría basada en los datos específicos de una de sus plantas.
-
-| Atributos      | Tipo de dato     | Visibilidad | Descripción                                     |
-|----------------|-----------------|------------|------------------------------------------------|
-| consultationId    | Long            | Private    | Identificador único de la consulta.            |
-| plantId      | Long           | Private    | ID de la planta sobre la cual se realiza la consulta.    |
-| userMessage       | String          | Private    | Pregunta o inquietud enviada por el usuario.                      |
-| aiResponse    | String         | Private    | Respuesta generada por el modelo de IA          |
-| plantSnapshot    | PlantSnapshot         | Private    | Objeto de valor con los datos de la planta en el momento de la consulta.          |
-| createdAt    | Timestamp         | Private    | Fecha y hora de la interacción.          |
-
-| Métodos                         | Tipo de retorno | Visibilidad | Descripción                                      |
-|---------------------------------|----------------|------------|------------------------------------------------|
-| getConsultationId()                 | Long           | Public     | Devuelve el ID de la consulta.                   |
-| getPlantId()                 | Long          | Public     | Devuelve el ID de la planta asociada.    |
-| getAiResponse()                      | String         | Public     | Devuelve la respuesta generada por la IA.              |
-| updateResponse(response)                |void       | Public     | Asigna la respuesta final generada por el servicio de IA.        |
-| getCreatedAt()                     | Timestamp  | Public     | Devuelve la fecha de la consulta.       |
-
-**Aggregate: `PlantActionRequest`**
-
-Representa una acción que el agente propone ejecutar en un dispositivo asociado a una planta. Mantiene la trazabilidad desde la intención interpretada hasta el resultado comunicado por IoT Management.
-
-| Atributos | Tipo de dato | Visibilidad | Descripción |
-|---|---|---|---|
-| actionRequestId | UUID | Private | Identificador idempotente de la solicitud. |
-| userId | Long | Private | Usuario que inició la solicitud. |
-| plantId | Long | Private | Planta para la que se solicita la acción. |
-| actionType | PlantActionType | Private | Acción permitida, como ajustar el servo o activar luz/buzzer de un nodo compatible. |
-| status | PlantActionStatus | Private | PROPOSED, AWAITING_CONFIRMATION, AUTHORIZED, SENT, COMPLETED, REJECTED, FAILED o EXPIRED. |
-| reason | String | Private | Motivo resumido asociado a la acción. |
-| createdAt | Timestamp | Private | Fecha y hora de creación de la solicitud. |
-
-| Métodos | Tipo de retorno | Visibilidad | Descripción |
-|---|---|---|---|
-| authorize() | void | Public | Autoriza una acción tras validar permisos y políticas; no la publica directamente. |
-| requireConfirmation() | void | Public | Solicita confirmación explícita para toda acción física del MVP. |
-| reject(String) | void | Public | Rechaza la solicitud e identifica el motivo. |
-| complete() | void | Public | Marca la acción como completada tras recibir el evento de confirmación de IoT Management. |
-
-**Value Objects**
-
-| Value Object   | Descripción                                                                 |
-|----------------|-----------------------------------------------------------------------------|
-| ChatRole  | Define el rol del emisor del mensaje: `USER`, `ASSISTANT` y `SYSTEM`.      |
-| PlantSnapshot | Contiene los datos técnicos de la planta al momento de la duda: nombre, especie, temperatura, humedad, iluminación disponible, procedencia y fecha de lectura.|
-| PlantActionType | Catálogo cerrado alineado con IoT Management: SERVO_SET_POSITION, LIGHT_ON/OFF y BUZZER_ON/OFF; no acepta comandos arbitrarios del LLM. |
-| PlantActionStatus | Estado de procesamiento de la acción y su confirmación. |
-| ActionPolicyDecision | Resultado de validar propiedad, permisos, estado del dispositivo, límites operativos y necesidad de confirmación. |
-
-**Clase: `ChatbotQueryService`**
-
-| Título       | ChatbotQueryService |
-|--------------|----------------------|
-| Descripción  | Interfaz de servicio de consultas para recuperar el historial de interacciones de una planta específica. |
-
-
-**Métodos**
-
-| Método                             | Descripción                                               |
-|-----------------------------------|-----------------------------------------------------------|
-| handle(GetConsultationsByPlantIdQuery)        | Obtiene todas las consultas realizadas para una planta específica.   |
-| handle(GetConsultationByIdQuery) | Obtiene los detalles de una consulta específica.     |
-
-**Clase: `ChatbotCommandService`**
-
-| Título       | ChatbotCommandService |
-|--------------|------------------------|
-| Descripción  | Interfaz de servicio de comandos para procesar la lógica de generación de asesoría mediante IA. |
-
-**Métodos**
-
-| Método                           | Descripción                                                        |
-|---------------------------------|--------------------------------------------------------------------|
-| handle(ProcessPlantConsultationCommand)     | Orquesta la obtención de datos de la planta, genera el prompt para la IA y registra la respuesta.            |
-| handle(ClearPlantConsultationsCommand) | Elimina contenido conversacional del usuario; conserva auditoría de acciones según la retención definida. |
-| handle(ProcessPlantActionCommand) | Obtiene contexto autorizado, solicita una intención tipada y valida catálogo y parámetros. |
-| handle(ConfirmPlantActionCommand) | Revalida propiedad, dispositivo y límites antes de autorizar y delegar a IoT. |
-
-
-`PlantActionRequest` también conserva `consultationId: Long?`, `parameters: ActionParameters`, `commandId: UUID?`, `expiresAt: Instant`, `updatedAt: Instant` y `failureReason: String?`. Su UUID correlaciona la solicitud con el comando IoT y permite idempotencia. `ActionParameters` limita posición del servo y duración de luz/buzzer. Los métodos públicos `markSent(commandId)`, `fail(reason)` y `expire()` impiden transiciones inválidas; `PlantActionStatus` incluye EXPIRED. Se publican eventos `PlantActionAuthorized` y `PlantActionCompleted` después del commit.
-
-Para TP1 se exige confirmación explícita del usuario para toda acción física propuesta por IA. Una pregunta puede producir asesoría sin solicitar ejecución. Se rechazan propuestas fuera del catálogo, datos faltantes, contexto desactualizado y parámetros fuera de rango. Ninguna mención de “regar” se transforma en riego real si el nodo solo posee un servo de demostración. El modo autónomo sin confirmación queda fuera del MVP.
-
-#### 5.7.2. Interface Layer
-
-La capa de interfaz del contexto PlantGuidance expone los endpoints necesarios para que la aplicación móvil o web envíe las preguntas del usuario. Utiliza transformadores para convertir las solicitudes en comandos que incluyen el contexto de la planta seleccionada.
-
-**Controlador: `ChatbotController`**
-
-Controlador REST que maneja el flujo de comunicación entre el usuario y el agente de IA botánico.
-
-**Metodos**
-
-| Método           | Ruta                              | Descripción                                               |
-|-----------------|----------------------------------|-----------------------------------------------------------|
-| consultAi   | POST /api/v1/chatbot/consult        | Recibe la pregunta del usuario y el ID de la planta para generar asesoría. |
-| getPlantHistory | GET /api/v1/chatbot/history/{plantId} | Recupera la conversación actual para una planta. |
-| deleteHistory | DELETE /api/v1/chatbot/history/{plantId} | Borra contenido conversacional a petición del usuario sin eliminar registros de autorización y ejecución de acciones. |
-| requestPlantAction | POST /api/v1/chatbot/actions | Interpreta una solicitud conversacional y devuelve una propuesta o el estado de la acción, sin aceptar comandos libres para el hardware. |
-| confirmPlantAction | POST /api/v1/chatbot/actions/{actionRequestId}/confirm | Registra aprobación explícita para una propuesta física vigente, después de revalidar propiedad y límites. |
-
-**Dependencias**
-
-| Dependencia                         | Descripción                                                                 |
-|------------------------------------|-----------------------------------------------------------------------------|
-| ChatbotCommandService                 | Servicio para procesar la generación de respuestas con IA.               |
-| ChatbotQueryService               | Servicio para recuperar datos de consultas previas. |
-| ConsultationResourceFromEntityAssembler | Convierte la entidad Consultation a un recurso JSON.           |
-| ProcessConsultationCommandFromResourceAssembler | Mapea el request del usuario a un comando de dominio.      |
-
-La confirmación verifica que el usuario autenticado sea el dueño de la solicitud, que esté en AWAITING_CONFIRMATION y que no haya vencido. El cliente no puede confirmar una intención modificando sus parámetros. `GET /api/v1/chatbot/actions/{actionRequestId}` devuelve el estado y la referencia del comando, validando propiedad.
-
-#### 5.7.3. Application Layer
-
-El servicio ChatbotCommandServiceImpl actúa como el orquestador principal. Además de llamar al modelo de IA, utiliza PlantProfilesContextFacade (ACL) para validar propiedad y obtener la planta, e IoTManagementContextFacade para obtener lecturas disponibles antes de procesar la solicitud.
-
-**Clase: `ChatbotCommandServiceImpl`**
-
-| Título       | ChatbotCommandServiceImpl |
-|--------------|--------------------------|
-| Descripción  | Implementación de la lógica de negocio para la generación de consejos botánicos inteligentes. |
-
-**Dependencias**
-
-| Dependencia            | Descripción                                   |
-|-------------------------|-----------------------------------------------|
-| ConsultationRepository       | Repositorio para persistencia (audit log) de las consultas.  |
-| IAiService | Puerto de aplicación para asesoría y propuestas tipadas; GeminiAiServiceAdapter lo implementa. |
-| PlantProfilesContextFacade     | Fachada para obtener datos de la planta desde otro Bounded Context.  |
-| IoTManagementContextFacade | Fachada para verificar el dispositivo vinculado y solicitar, mediante contrato interno, una acción autorizada al bounded context IoT Management. |
-| PlantActionPolicy | Servicio que comprueba propiedad, autorización, límites, estado del nodo y reglas de confirmación antes del envío. |
-| PlantActionRepository | Repositorio para persistir propuestas y estados de ejecución auditables. |
-
-**Clase: `ChatbotQueryServiceImpl`**
-
-| Título       | ChatbotQueryServiceImpl |
-|--------------|----------------------------|
-| Descripción  | Implementación del servicio de lectura para el historial de chat del usuario. |
-
-**Dependencias**
-
-| Dependencia            | Descripción                                   |
-|-------------------------|-----------------------------------------------|
-| ConsultationRepository      | Acceso a la persistencia de consultas. |
-
-`ProcessPlantActionHandler` obtiene la planta mediante `PlantProfilesContextFacade`, telemetría/capacidades mediante `IoTManagementContextFacade` y diagnóstico existente mediante `BotanicalIntelligenceContextFacade` cuando sea pertinente. `IAiService` devuelve una propuesta tipada; `PlantActionPolicy` decide aceptación o rechazo y el handler persiste la propuesta antes de pedir confirmación. `ConfirmPlantActionHandler` revalida el contexto actual y delega a IoT con el mismo `actionRequestId` como clave idempotente. La respuesta conserva `commandId` y marca SENT, nunca COMPLETED.
-
-`PlantActionResultEventHandler` consume `ActuatorCommandExecuted`, `ActuatorCommandFailed` o `ActuatorCommandExpired`, verifica correlación y actualiza la solicitud de manera idempotente. Solo el evento de ejecución permite COMPLETED. La telemetría, la propiedad y los rangos son datos del backend: las instrucciones libres del usuario o del LLM no pueden reemplazar esas políticas.
-
-#### 5.7.4. Infrastructure Layer
-
-Esta capa maneja la integración técnica con el modelo de lenguaje y la persistencia de auditoría. El AiServiceAdapter convierte el contexto autorizado en una solicitud al LLM y transforma su respuesta en una intención tipada; la aplicación valida esa intención mediante PlantActionPolicy y delega el envío al PlantActionGatewayAdapter. El modelo no recibe credenciales de dispositivos ni acceso a Edge. La infraestructura implementa puertos de aplicación; las interfaces de repositorio pertenecen al dominio y sus implementaciones JPA a infraestructura.
-
-**Clase: `ConsultationRepository`**
-
-| Título       | ConsultationRepository |
-|-------------|------------------|
-| Descripción | Interfaz de persistencia para las entidades de consulta de IA. |
-
-**Metodos**
-
-| Método             | Descripción                                           |
-|-------------------|-------------------------------------------------------|
-| save(Consultation) | Persiste el log de la consulta y la respuesta generada. |
-| findByPlantId(Long)   | Recupera las consultas asociadas a una planta.                        |
-| deleteAllByPlantId(Long)    | Elimina el historial de consultas.                        |
-
-**Dependencias**
-
-| Dependencia            | Propósito                                   |
-|-------------------------|-----------------------------------------------|
-| ConsultationEntity      | Representación JPA de la consulta en la base de datos. |
-| AiClient      | Cliente externo para la comunicación con los servidores de la IA |
-**Clase: `AiServiceAdapter`**
-
-| Título | AiServiceAdapter |
-|---|---|
-| Descripción | Adaptador que integra Google Gemini API, con modelo configurable, y convierte sus respuestas de uso de herramientas/function calling en una intención tipada del dominio. La aplicación valida la intención y nunca ejecuta directamente una respuesta libre del modelo. |
-
-**Clase: `PlantActionGatewayAdapter`**
-
-| Título | PlantActionGatewayAdapter |
-|---|---|
-| Descripción | Adaptador ACL que comunica una acción ya autorizada al contexto IoT Management, que conserva la responsabilidad de persistir el comando deseado, entregarlo mediante sincronización HTTP con Edge y gestionar aceptación, ejecución, fallo o caducidad. |
-
-**Clase: `PlantActionRepositoryImpl`**
-
-| Título | PlantActionRepositoryImpl |
-|---|---|
-| Descripción | Implementación de persistencia del historial de propuestas, confirmaciones y resultados de acciones para auditoría e idempotencia. |
-
-`GeminiAiServiceAdapter` es la implementación seleccionada de `IAiService` y del rol descrito como `AiServiceAdapter`. Usa salida estructurada/llamadas a herramientas para obtener propuestas, sin ejecutar herramientas dentro del cliente del modelo. Timeouts, cuota agotada o salida inválida producen un fallo controlado sin emitir comandos. `ConsultationRepositoryImpl` y `PlantActionRepositoryImpl` persisten en MySQL; `PlantActionGatewayAdapter` implementa el puerto `IPlantActionGateway` mediante la fachada de IoT dentro del backend.
-
-#### 5.7.5. Bounded Context Software Architecture Component Level Diagrams
-
-**Pendiente de actualización:** la imagen heredada muestra Angular/Ionic y solo asesoría. La nueva vista debe mostrar Vue y Flutter como clientes, controladores de consulta/acción, handlers de propuesta/confirmación/resultados, PlantActionPolicy, fachadas, GeminiAiServiceAdapter, repositorios y Google Gemini API. La comunicación con IoT ocurre dentro del Backend API; Edge aparece en su vista IoT correspondiente.
-
-Este diagrama de componentes representa cómo el sistema consume datos de plantas para alimentar la asesoría conversacional y, cuando corresponde, tramitar acciones sobre dispositivos.
-
-El `ChatbotController` recibe la consulta o solicitud del usuario. El `ChatbotCommandService` obtiene el contexto autorizado mediante `PlantProfilesContextFacade`, solicita al `AiServiceAdapter` una respuesta o intención estructurada y registra la interacción. Si se propone una acción, `PlantActionPolicy` valida permisos, dispositivo y límites; todas las acciones físicas propuestas esperan confirmación explícita del usuario para el MVP. Solo entonces se solicita la ejecución a IoT Management, que sincroniza el estado deseado con Edge y reporta el resultado correlacionado del actuador. Así, el LLM recomienda o propone, mientras que el backend y el bounded context IoT mantienen el control de autorización y ejecución.
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/PlantGuidance/PlantGuidance.png">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-#### 5.7.6. Bounded Context Software Architecture Code Level Diagrams
-
-En esta sección, se explica los diagramas que presentan un mayor detalle sobre la implementación de componentes en el bounded context PlantGuidance.
-
-##### 5.7.6.1. Bounded Context Domain Layer Class Diagrams
-
-El UML objetivo incorpora Consultation, PlantActionRequest, ActionParameters, PlantActionPolicy, ActionPolicyDecision, enumeraciones y repositorios. Una consulta puede originar cero o muchas propuestas; cada propuesta tiene cero o un comando IoT por identificador. Los diagramas heredados deben incluir el catálogo real y las transiciones de 5.7.1, con visibilidad y multiplicidades.
-
-<br>
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/PlantGuidance/PlantGuidance-1-UML.png" alt = "updated class diagram" width="90%">
-</p>
-<p align="center">
-  <img src="Images/cap4/BoundedContext/PlantGuidance/PlantGuidance-2-UML.png" alt = "updated class diagram" width="90%">
-</p>
-
-<p align="center">
-    Bounded Context Class Diagram - Elaboración propia
-</p>
-
-##### 5.7.6.2. Bounded Context Database Design Diagram
-
-| Tabla objetivo | Persistencia y restricciones |
-|---|---|
-| `consultations` | PK BIGINT, `user_id`, `plant_id`, mensaje, respuesta, captura autorizada, proveedor/modelo y `created_at`. |
-| `plant_action_requests` | PK UUID, FK local opcional `consultation_id`, `user_id`, `plant_id`, tipo, parámetros, estado, motivo, `command_id` nullable UNIQUE, caducidad, creación y actualización. |
-| `plant_action_audit` | PK BIGINT, FK a solicitud, transición, actor, decisión de política y fecha; no almacena claves ni imagen original. |
-
-La PK de solicitud se usa como clave idempotente al delegar a IoT. `plant_id` refiere a PlantProfiles sin convertir PlantGuidance en propietario de la tabla de plantas. La siguiente imagen heredada solo representa consultas y debe ampliarse con acciones y auditoría.
-
-<p align="center">
-  <img src="Images/cap4/BoundedContext/PlantGuidance/PlantGuidance Database.png" alt = "database diagram" width="80%">
-</p>
-
-<p align="center">
-  Elaboración propia
-</p>
-
-<div style="page-break-before: always;"></div>
-
-### 5.8. Bounded Context: EcoRewards y Web3
-
-EcoRewards evalúa cuidado verificable y emite opcionalmente Eco-Badges en Ethereum Sepolia. La integración seleccionada utiliza Alchemy como acceso RPC, Web3j en el Backend API Java y un contrato propio ERC-721 basado en OpenZeppelin. MetaMask pertenece al flujo web de IAM y firma únicamente la prueba de titularidad de la dirección; el backend firma la acuñación con una cuenta emisora del proyecto. Las medallas de testnet no representan dinero, créditos de pago ni un mercado de activos.
-
-#### 5.8.1. Domain Layer
-
-Los atributos siguientes son privados y los métodos públicos. La elegibilidad permanece disponible aunque el usuario no vincule una wallet o la red esté temporalmente indisponible.
-
-| Agregado | Atributos principales | Métodos y reglas |
-|---|---|---|
-| `EcoRewardProgress` | `id: UUID`, `userId: Long`, `plantId: Long`, `policyVersion: String`, `qualifyingSince: Instant?`, `lastQualifiedAt: Instant?`, `status: RewardProgressStatus`, `rewardId: UUID?` | `evaluate(snapshot, policy)`, `resetStreak(reason)`, `isEligible()`, `grantEligibility()`. La regla inicial exige 30 días verificables de humedad y luz dentro de rangos según especie. Una brecha superior a la permitida por la política rompe la racha. |
-| `EcoReward` | `id: UUID`, `progressId: UUID`, `userId: Long`, `plantId: Long`, `policyVersion`, `earnedAt: Instant`, `status: RewardStatus` | `award()` y `requestMint()`. La recompensa de dominio existe antes de la acuñación y no depende de disponibilidad de blockchain. Una planta obtiene una sola medalla para cada versión de política en el MVP. |
-| `RewardMintRequest` | `id: UUID`, `rewardId: UUID`, `walletAddress: WalletAddress`, `chainId: Long`, `contractAddress: String`, `tokenId: String?`, `transactionHash: String?`, `status: RewardMintStatus`, `consentedAt: Instant`, `submittedAt: Instant?`, `confirmedAt: Instant?`, `failureReason: String?` | `submit(hash)`, `confirm(tokenId)`, `fail(reason)` y `retry()`. Conserva dirección y red acordadas; repetir una solicitud no produce una segunda medalla. |
-
-| Value object / política | Definición |
-|---|---|
-| `RewardPolicy` | Versión, especie, humedad/luz y unidades, duración objetivo de 30 días, intervalo máximo entre lecturas y origen PHYSICAL requerido. Rangos revisados del proyecto; no generados por IA. |
-| `RewardProgressStatus` | TRACKING, ELIGIBLE, INELIGIBLE. El estado de acuñación se mantiene separado. |
-| `RewardStatus` | EARNED, MINT_REQUESTED, MINTED. |
-| `RewardMintStatus` | PENDING, SUBMITTED, CONFIRMED, FAILED. |
-| `WalletAddress` | Dirección Ethereum normalizada recibida desde una asociación activa y verificada de IAM. |
-| `BlockchainReference` | Red Ethereum Sepolia, `chainId = 11155111`, contrato, hash y token; solo contiene identificadores públicos. |
-
-`RewardEligibilityService` utiliza ventanas de telemetría con fecha de captura, deduplicadas y válidas. Evalúa los valores disponibles a la frecuencia acordada; no afirma observar continuamente la planta entre muestras. Sin un sensor de luz medido/calibrado, las condiciones de luz no se pueden verificar y esta política no concede la recompensa. Una imagen, una respuesta del LLM, una luz activada o una tarea marcada no sustituyen esa medición.
-
-`EcoRewardProgressRepository`, `EcoRewardRepository` y `RewardMintRequestRepository` son interfaces del dominio. `IRewardTokenGateway` es un puerto de aplicación. Los eventos incluyen `RewardEligibilityAchieved`, `RewardMintRequested`, `RewardMintConfirmed` y `RewardMintFailed`, con identificadores y fecha. La política aplicada no cambia retrospectivamente durante una racha sin reiniciar explícitamente su evaluación.
-
-#### 5.8.2. Interface Layer
-
-`EcoRewardController` obtiene `userId` del JWT y comprueba propiedad de la planta/recompensa. IAM es el único responsable de desafío, firma, vinculación y desvinculación de wallet; no existe un segundo endpoint de vinculación en EcoRewards.
-
-| Método / ruta objetivo | Contrato |
-|---|---|
-| GET /api/v1/rewards/progress/{plantId} | Progreso, política aplicada, calidad/ausencia de telemetría y elegibilidad de una planta propia. |
-| GET /api/v1/rewards/history | Recompensas del usuario, con estados de dominio y acuñación separados. |
-| POST /api/v1/rewards/{rewardId}/mint | Solicita emisión con consentimiento explícito e `Idempotency-Key`; toma la wallet activa desde IAM, no desde una dirección libre enviada por el cliente. |
-| GET /api/v1/rewards/{rewardId}/mint | Estado, red y hash/token disponibles; PENDING/SUBMITTED no se presentan como emisión confirmada. |
-
-La emisión no es automática por el hecho de vincular una wallet. Flutter consulta progreso y medallas mediante REST; la vinculación opcional se completa en la web mediante MetaMask. El consentimiento confirma la red de pruebas y la dirección destino seleccionada.
-
-#### 5.8.3. Application Layer
-
-| Handler / contrato | Responsabilidad y dependencias |
-|---|---|
-| `EvaluateRewardEligibilityHandler` | Consume `TelemetrySaved` de forma idempotente, consulta ventana mediante `IoTManagementContextFacade`, política revisada de especie y propiedad mediante `PlantProfilesContextFacade`; usa `RewardEligibilityService` y persiste progreso/recompensa antes de publicar elegibilidad. |
-| `RequestEcoRewardMintHandler` | Valida usuario, recompensa EARNED, wallet activa mediante `IAMWalletContextFacade` y consentimiento. Crea una única `RewardMintRequest` para la recompensa; repetir petición devuelve el estado existente. |
-| `SubmitEcoRewardMintHandler` | Tramita solicitudes persistidas PENDING mediante `IRewardTokenGateway`, guarda hash y estado SUBMITTED. Antes de firmar revalida asociación; no reemplaza silenciosamente la dirección tras un cambio de wallet. |
-| `ConfirmEcoRewardMintHandler` | Consulta recibo y estado on-chain, valida contrato, red, rewardId, destinatario y token. Aplica el número configurable de confirmaciones, registra CONFIRMED y publica evento después del commit. |
-| `GetRewardProgressQueryHandler` | Consulta progreso y explica requisitos faltantes sin invocar blockchain. |
-| `EcoRewardsContextFacade` | Consulta interna de recompensas; no expone repositorios, cuenta emisora ni credenciales RPC. |
-
-La solicitud persistida sirve como cola de trabajo recuperable. Un fallo RPC no revierte la elegibilidad ni bloquea telemetría. Ante un timeout con resultado desconocido, el handler consulta la transacción y el rewardId en el contrato antes de reenviar; un reintento no crea otra recompensa. El emisor serializa transacciones por cuenta y controla nonce para evitar colisiones. Los errores se conservan con reintentos limitados y estado visible.
-
-#### 5.8.4. Infrastructure Layer
-
-| Implementación | Responsabilidad |
-|---|---|
-| `AlchemyWeb3jRewardTokenAdapter` | Implementa `IRewardTokenGateway` usando Web3j y RPC HTTPS de Alchemy para Ethereum Sepolia. Verifica `chainId` antes de firmar y nunca usa claves del usuario. |
-| `EcoRewardNFT` | Contrato ERC-721 del proyecto basado en OpenZeppelin. Acuñación restringida al rol emisor, registro único de `rewardId` y evento `RewardMinted` con destinatario/token. El MVP no incorpora marketplace ni promete intransferibilidad sin una regla explícita del contrato. |
-| Repositorios JPA | Implementan los tres repositorios en MySQL y restricciones de unicidad e idempotencia. |
-| `BlockchainTransactionMonitor` | Trabajo programado del mismo backend para solicitudes PENDING/SUBMITTED, comprobación de recibos y confirmaciones. No implica otro microservicio. |
-| `IssuerSigner` | Firma con clave de la cuenta emisora obtenida de secretos protegidos del entorno, fuera del código y logs. Contrato, RPC, chainId y confirmaciones son configuración. |
-
-Ni el contrato ni los eventos públicos contienen fotografías, correo, nombre o telemetría. Se envían un identificador opaco de recompensa y metadatos mínimos de la medalla. La relación entre recompensa, usuario y planta permanece en MySQL. Una wallet desvinculada no modifica una medalla ya emitida; la solicitud pendiente requiere nueva validación/consentimiento antes de cambiar el destino.
-
-Los niveles gratuitos de proveedores y el gas de prueba dependen de cuotas y disponibilidad. El diseño maneja agotamiento de cuota y falta de saldo del emisor sin degradar el cuidado principal. La dirección del contrato, transacciones y enlaces de explorador solo se incorporarán al informe como evidencia después del despliegue real en Sepolia.
-
-#### 5.8.5. Bounded Context Software Architecture Component Level Diagrams
-
-**Pendiente de elaboración.** La vista C4 de componentes debe mostrar `EcoRewardController`, handlers de evaluación y acuñación, `RewardEligibilityService`, fachadas IAM/IoT/PlantProfiles, repositorios JPA, `BlockchainTransactionMonitor` y `AlchemyWeb3jRewardTokenAdapter` dentro del Backend API. MySQL y Ethereum Sepolia vía Alchemy son dependencias externas al contenedor. MetaMask se representa en la vista de IAM/web, sin conexión directa desde este módulo para firmar acuñaciones.
-
-#### 5.8.6. Bounded Context Software Architecture Code Level Diagrams
-
-##### 5.8.6.1. Bounded Context Domain Layer Class Diagrams
-
-**Pendiente de elaboración.** Incluir agregados, políticas, value objects, enumeraciones, interfaces de repositorio y métodos de 5.8.1 con visibilidad y multiplicidad. Cada progreso tiene cero o una recompensa; cada recompensa tiene cero o una solicitud de emisión cuyo historial puede registrar varios intentos técnicos sin originar nuevas medallas. El contrato inteligente es un elemento de infraestructura y no una entidad JPA del dominio.
-
-##### 5.8.6.2. Bounded Context Database Design Diagram
-
-**Pendiente de elaboración.** El esquema objetivo es:
-
-| Tabla | Campos y restricciones principales |
-|---|---|
-| `eco_reward_progress` | PK UUID, `user_id`, `plant_id`, `policy_version`, inicio/última lectura válida, estado; UNIQUE (`plant_id`, `policy_version`). |
-| `eco_rewards` | PK UUID, FK `progress_id` UNIQUE, `user_id`, `plant_id`, versión, fecha de obtención y estado. |
-| `reward_mint_requests` | PK UUID, FK `reward_id` UNIQUE, wallet, chainId, contrato, tokenId, hash, estado, consentimiento y fechas/error; UNIQUE (`chain_id`, `contract_address`, `token_id`) cuando tokenId existe. |
-| `reward_mint_attempts` | PK BIGINT, FK `mint_request_id`, intento, hash cuando exista, estado/error y fecha. |
-| `reward_processed_events` | PK `event_id`, fecha; deduplica evaluación de telemetría sin conceder dos veces la misma recompensa. |
-
-La asociación de wallet se consulta en IAM y no se duplica como una segunda identidad. `wallet_address` en la solicitud es una captura del destino consentido para esa emisión. Los repositorios solo acceden a las tablas de este contexto.
-
-#### 5.8.7. Flujo de elegibilidad y emisión
-
-1. IoT guarda telemetría y publica `TelemetrySaved` después del commit.
-2. EcoRewards comprueba origen, frecuencia, rangos versionados y continuidad verificable; una brecha o medición inválida reinicia la racha según la política.
-3. Al completar 30 días, persiste la recompensa EARNED y comunica la elegibilidad, sin exigir wallet.
-4. El usuario vincula opcionalmente su wallet mediante IAM y solicita la emisión con consentimiento explícito.
-5. El backend valida la asociación y firma con la cuenta emisora del proyecto; registra la solicitud y el hash sin declararla confirmada prematuramente.
-6. El monitor verifica el resultado en Sepolia y actualiza medalla/token; ante fallo conserva la recompensa ganada y permite reintento controlado.
-
-La demostración TP1 puede usar un conjunto de datos de prueba que represente las ventanas de 30 días para verificar la regla. Debe identificarse como simulación y no presentarse como evidencia de 30 días reales de cuidado ni de medición de luz física.
-
-<div style="page-break-before: always;"></div>
+| `Reward` | Reto y estado de emisión de una medalla. | `String id`; `Long ownerId`; `Long plantId`; `Long nodeId`; `Instant startedAt`; `Float humidityMin`; `Float humidityMax`; `Float lightMin`; `String status`; `int eligibleDays`; `String recipient`; `String transactionHash`; `String signedTransaction`; `String errorCode`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `WalletBinding` | Dirección de billetera verificada del usuario. | `Long ownerId`; `String address`; `Instant verifiedAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `WalletChallenge` | Desafío de firma con caducidad y control de consumo. | `String id`; `Long ownerId`; `String address`; `String message`; `Instant expiresAt`; `boolean consumed`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
+| `MintLock` | Registro de coordinación para emisión. | `Long id` | Constructores y acceso al estado; reglas coordinadas por servicios |
+
+### 5.8.2. Interface Layer
+
+Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+| Controlador real | Mapeos declarados |
+|---|---|
+| `RewardController` | BASE `/api/v1/rewards`; POST `/{id}/restart`; GET `/{id}`; POST `/{id}/claim`; POST sobre ruta base, GET sobre ruta base |
+| `WalletController` | BASE `/api/v1/wallet`; POST `/challenges`; POST `/verify`; GET sobre ruta base, DELETE sobre ruta base |
+
+### 5.8.3. Application Layer
+
+WalletService crea y verifica desafíos. RewardService inscribe retos con reglas aprobadas, consulta progreso y tramita reclamaciones. Los workers de recompensas y la integración SepoliaClient separan evaluación, envío y confirmaciones de la transacción.
+
+### 5.8.4. Infrastructure Layer
+
+Los repositorios JPA conservan vínculos, desafíos y recompensas. SepoliaClient utiliza Web3j; contracts contiene GreenBadge y sus pruebas EVM. La cuenta emisora pertenece al servidor y Rabby firma la vinculación del usuario desde la web. Flutter deriva esa verificación a la web.
+
+### 5.8.5. Bounded Context Software Architecture Component Level Diagrams
+
+La vista muestra responsabilidades dentro del mismo Backend API; MySQL es una dependencia de infraestructura.
+
+```mermaid
+flowchart LR
+  C["Interfaces REST: RewardController, WalletController"] --> A["Servicios de EcoRewards y Web3"]
+  A --> D["Modelo: Reward, WalletBinding, WalletChallenge, MintLock"]
+  A --> R["Repositorios Spring Data JPA"]
+  R --> DB[(MySQL)]
+  A --> E["SepoliaClient / Web3j"]
+```
+
+### 5.8.6. Bounded Context Software Architecture Code Level Diagrams
+
+#### 5.8.6.1. Bounded Context Domain Layer Class Diagrams
+
+```mermaid
+classDiagram
+  class Reward {
+    -String id
+    -Long ownerId
+    -Long plantId
+    -Long nodeId
+    -Instant startedAt
+    -Float humidityMin
+    -Float humidityMax
+    -Float lightMin
+    -String status
+    -int eligibleDays
+    -String recipient
+    -String transactionHash
+    -String signedTransaction
+    -String errorCode
+    -Long version
+  }
+  class WalletBinding {
+    -Long ownerId
+    -String address
+    -Instant verifiedAt
+    -Long version
+  }
+  class WalletChallenge {
+    -String id
+    -Long ownerId
+    -String address
+    -String message
+    -Instant expiresAt
+    -boolean consumed
+    -Long version
+  }
+  class MintLock {
+    -Long id
+  }
+```
+
+#### 5.8.6.2. Bounded Context Database Design Diagram
+
+Fuente: `V1__initial_schema.sql`; `V2__query_indexes.sql` agrega índices de consulta. El diagrama reproduce columnas del esquema inicial. `PK` identifica claves primarias; las referencias entre módulos se documentan como relaciones lógicas y no como claves foráneas inexistentes.
+
+```mermaid
+erDiagram
+  green_rewards {
+    integer eligible_days
+    float humidity_max
+    float humidity_min
+    float light_min
+    bigint node_id
+    bigint owner_id
+    bigint plant_id
+    datetime started_at
+    bigint version
+    varchar error_code
+    varchar id PK
+    varchar recipient
+    varchar status
+    varchar transaction_hash
+    LONGTEXT signed_transaction
+  }
+  wallet_bindings {
+    bigint owner_id PK
+    datetime verified_at
+    bigint version
+    varchar address
+  }
+  wallet_challenges {
+    bit consumed
+    datetime expires_at
+    bigint owner_id
+    bigint version
+    varchar message
+    varchar address
+    varchar id PK
+  }
+  mint_locks {
+    bigint id PK
+  }
+```
+
+Restricciones SQL adicionales: `unique (owner_id, plant_id)`; `unique (address)`.
 
 # Capítulo VI: Solution UI/UX Design
 
 ## 6.1. Style Guidelines
 
-Las guías de estilo de la solución definen los criterios visuales, comunicacionales e interactivos que orientan el diseño de la experiencia digital de **NaturaTech** y de su producto **PlantSync**. Su finalidad es asegurar consistencia entre la identidad de marca, la interfaz de usuario y las funcionalidades ofrecidas en la landing page, la aplicación web, la aplicación móvil y los componentes vinculados al ecosistema IoT.
+La identidad de PlantSync utiliza tonos botánicos, superficies claras u oscuras y mensajes orientados al cuidado. Los valores siguientes se toman de los archivos actuales; los wireframes y mock-ups posteriores conservan su valor como antecedentes de diseño.
 
 ### 6.1.1. General Style Guidelines
 
-<h4>Branding</h4>
+**Marca y tono.** NaturaTech identifica al equipo y PlantSync al producto. El logotipo se reutiliza en landing, web y assets móviles. Los mensajes priorizan una acción comprensible: agregar una planta, crear un cuidado, seleccionar una fotografía o revisar una propuesta. La interfaz comunica estados de carga y error sin presentar una recomendación como certeza botánica.
 
-**Brand Overview**
+| Elemento | Web — workspace.css | Móvil — AppTheme | Landing |
+|---|---|---|---|
+| Verde principal | `#315D45` | `#315D45` | Identidad verde; theme-color `#173E30` |
+| Verde secundario | `#718B63` | `#718B63` | Variaciones en CSS del sitio |
+| Fondo claro | `#F7F8F5` | `#F7F8F5` | Superficies y recursos botánicos |
+| Fondo oscuro | `#151D19` | `#151D19` | El sitio mantiene su propia composición |
+| Superficie oscura | `#1E2922` | `#1E2922` | Tarjetas definidas en styles.css |
+| Tipografía | Segoe UI y fuentes de sistema en workspace; style.css conserva reglas base | Roboto en títulos configurados por AppTheme | DM Sans y Manrope, cargadas en index.html |
 
-**NaturaTech** es una startup orientada al desarrollo de soluciones tecnológicas para el cuidado de plantas en el hogar, combinando monitoreo, automatización y asistencia digital con un enfoque de sostenibilidad y bienestar ambiental. Su primer producto es **PlantSync**, una solución digital disponible en entorno web y móvil que permite registrar plantas, monitorear su estado, gestionar tareas de cuidado, consultar información útil y acceder a recomendaciones personalizadas basadas en datos y contexto de uso.
-
-**Brand Name**
-
-El nombre **PlantSync** proviene de la idea de sincronizar el cuidado vegetal con la tecnología y con la rutina diaria del usuario. Esta denominación representa una plataforma que integra organización, monitoreo y acompañamiento digital para hacer más simple, accesible y constante el cuidado de las plantas en casa.
-
-**Colores**
-
-La propuesta cromática se basa principalmente en tonalidades de verde, debido a su fuerte asociación con naturaleza, crecimiento, equilibrio y bienestar. Este color principal se complementa con verdes oscuros para encabezados y elementos de contraste, verdes claros para resaltar áreas positivas, y tonos neutros como beige, blanco y gris para fondos y superficies limpias que favorezcan la lectura y reduzcan la fatiga visual.
-
-Asimismo, se incorporan colores funcionales para representar estados dentro del sistema, como rojo para alertas o problemas, amarillo para advertencias y verde para condiciones normales, especialmente en pantallas relacionadas con monitoreo, tareas y seguimiento del estado de las plantas.
-
-<p align="center">
-  <img src="https://i.imgur.com/eRBfgiy.png" alt="Paleta de colores de PlantSync con tonos verdes, neutros y colores funcionales para alertas, advertencias y estados normales" width="90%">
-</p>
-
-<h4>Tipografía</h4>
-
-La tipografía seleccionada para la solución está orientada a garantizar jerarquía visual, legibilidad y consistencia en dispositivos digitales. Para ello, se utilizarán las familias tipográficas **Poppins** y **Nunito**.
-
-**Poppins** será empleada principalmente en títulos, encabezados y botones de acción debido a su apariencia moderna, limpia y estructurada. **Nunito**, por su parte, será utilizada en textos descriptivos, mensajes auxiliares y cuerpos de contenido, ya que ofrece una lectura clara y amigable tanto en pantallas web como móviles.
-
-<p align="center">
-  <img src="https://i.imgur.com/SH4EL6p.png" alt="muestra de tipografías Poppins y Nunito" width="90%">
-</p>
-
-<h4>Lenguaje aplicado</h4>
-
-El lenguaje utilizado en la solución será claro, cercano y fácil de comprender para usuarios con distintos niveles de experiencia en jardinería y tecnología. El tono de comunicación será amigable y motivador, evitando tecnicismos innecesarios y priorizando mensajes breves, optimistas y orientados a la acción.
-
-Este estilo comunicacional busca acompañar al usuario durante toda su experiencia, reforzando hábitos positivos de cuidado y promoviendo una interacción intuitiva con mensajes consistentes, comprensibles y alineados con el contexto vegetal de la plataforma.
-
+La web contiene una hoja base y otra del workspace; se documentan las variables actuales del workspace sin afirmar que todos los componentes heredados tengan idéntica implementación. La legibilidad se apoya en jerarquía de títulos, texto auxiliar y espacio entre controles; no se declara una certificación de accesibilidad a partir de la paleta.
 
 ### 6.1.2. Web, Mobile and IoT Style Guidelines
 
-La solución ha sido diseñada bajo un enfoque visual minimalista, ordenado y adaptable, con el objetivo de facilitar la interacción del usuario en diferentes contextos de uso. Este enfoque abarca la landing page, la aplicación web, la aplicación móvil y los componentes visuales asociados a la integración con dispositivos IoT, manteniendo coherencia estética y funcional en todo el ecosistema digital.
+| Producto / componente | Implementación de presentación | Motivo de uso |
+|---|---|---|
+| Web | Vue, componentes PrimeVue, tarjetas y vistas de lista o tabla | Organizar jardín, formularios, tareas y estados de integraciones |
+| Móvil | Material 3, tarjetas, formularios con radio de 16 px y botones configurados con altura mínima de 48–50 px | Facilitar interacción táctil y conservar continuidad visual con la web |
+| Temas | Variables CSS según data-theme y ThemeData claro/oscuro | Adaptar fondos, superficies y texto sin alterar las reglas de negocio |
+| Estados vacíos | Accesos para agregar primera planta, dispositivo o cuidado | Ofrecer el siguiente paso al iniciar con una cuenta vacía |
+| Confirmaciones | Diálogos y propuestas con aceptar/cancelar | Explicar acciones sensibles antes de ejecutarlas |
+| Salud | Estado del trabajo, resultado, historial y mensajes de error | Evitar interpretar la carga de una foto como análisis ya completado |
+| IoT | Lecturas, nodo asociado y estado del comando | Diferenciar vinculación, disponibilidad de datos y ejecución |
+| Landing | Menú por secciones, recursos visuales, selector de idioma y adaptación a reduced motion | Comunicar el producto y permitir recorrer la información pública |
 
-<h4>Estilo visual de la landing page</h4>
-
-La landing page presenta una estructura clara y persuasiva, orientada a comunicar rápidamente la propuesta de valor del producto y facilitar la conversión. Su diseño prioriza una lectura fluida, bloques visuales bien definidos y secciones que resaltan beneficios, funcionamiento, planes y datos institucionales de la startup.
-
-La composición se apoya en jerarquías visuales simples, contrastes bien controlados y botones de llamado a la acción visibles, favoreciendo una experiencia confiable y comprensible desde el primer contacto con la marca.
-
-<h4>Estilo visual de la aplicación web y móvil</h4>
-
-La aplicación web y móvil comparte una misma línea gráfica para garantizar continuidad de uso entre plataformas. La interfaz prioriza claridad visual, uso moderado de color, tarjetas informativas, iconografía reconocible y componentes reutilizables que permitan al usuario identificar fácilmente acciones, estados y módulos principales.
-
-En la versión web, se aprovechan áreas más amplias para paneles, dashboards y vistas comparativas, mientras que en la versión móvil la información se reorganiza para priorizar accesos rápidos, navegación táctil y lectura vertical, manteniendo la misma identidad visual y semántica.
-
-<h4>Estilo visual de componentes IoT</h4>
-
-Los componentes relacionados con monitoreo e integración IoT deben transmitir precisión, confiabilidad y respuesta en tiempo real. Para ello, las métricas ambientales, estados de conexión y controles de actuadores se representarán mediante indicadores claros, tarjetas de datos, etiquetas de estado y colores funcionales que faciliten la interpretación rápida del usuario.
-
-El diseño de estos módulos debe mantener consistencia con la interfaz principal, evitando que la sección IoT parezca un sistema independiente. De esta manera, la visualización de humedad, temperatura, iluminación o acciones remotas se integra de forma natural al flujo general de cuidado de plantas.
-
-<h4>Botones</h4>
-
-Los botones constituyen elementos centrales de interacción dentro de la solución. Se utilizarán para ejecutar acciones como registrarse, iniciar sesión, agregar plantas, guardar cambios, programar tareas, activar funciones específicas y navegar entre módulos.
-
-Se establecerá una jerarquía visual entre botones primarios, secundarios y de advertencia, utilizando color, contraste y tamaño para diferenciar su relevancia dentro de cada contexto. Los botones principales emplearán el color verde predominante de la marca, mientras que los de confirmación o alerta utilizarán variantes funcionales según el tipo de acción.
-
-<h4>Imágenes</h4>
-
-Las imágenes estarán presentes tanto en la landing page como en la aplicación. En la landing, servirán para representar el uso del sistema, comunicar cercanía y reforzar visualmente la propuesta de valor. En la aplicación, podrán emplearse en perfiles de plantas, registros visuales de crecimiento e identificación mediante fotografías.
-
-Además, en los componentes asociados al monitoreo inteligente será conveniente incluir recursos gráficos o iconos que ayuden a representar sensores, conectividad y variables ambientales sin complejizar la interfaz.
-
-<h4>Pantallas emergentes</h4>
-
-Las pantallas emergentes se utilizarán para confirmar acciones importantes, notificar resultados, advertir sobre errores o presentar mensajes contextuales relevantes para el usuario. Estas ventanas deberán ser visualmente llamativas pero consistentes con la paleta de color general, utilizando una jerarquía clara entre mensaje, acción principal y acción secundaria.
-
-Su diseño debe favorecer decisiones seguras, especialmente en acciones sensibles como eliminación de registros, cambios importantes en la configuración o activación de funciones remotas.
-
-<h4>Encabezado</h4>
-
-En la landing page, el encabezado incluirá el logotipo, accesos a secciones principales y botones para ingresar o registrarse en la plataforma. Su diseño será fijo o persistentemente visible para facilitar el acceso rápido a los contenidos más relevantes.
-
-En la aplicación web y móvil, el encabezado podrá complementarse con elementos de contexto como el nombre del módulo actual, indicadores de perfil, accesos rápidos o notificaciones, manteniendo siempre simplicidad visual y claridad funcional.
-
-<h4>Pie de página</h4>
-
-El pie de página contendrá enlaces institucionales, medios de contacto, redes sociales, políticas y accesos complementarios a otras secciones del sitio. En la landing page, este componente servirá también como refuerzo de confianza y continuidad informativa, permitiendo al usuario acceder fácilmente a recursos de soporte y comunicación.
-
+Los colores no sustituyen las etiquetas de estado. La revisión de contraste, foco y teclado se documenta como alcance de evaluación en 7.3.3; las pruebas de widgets verifican casos concretos y no certifican todas las pantallas.
 
 ## 6.2. Information Architecture
 
@@ -4912,122 +3661,45 @@ El sistema de etiquetado ha sido definido para ser claro, directo y consistente 
 
 Las etiquetas se mantendrán uniformes entre web, móvil y componentes vinculados al monitoreo inteligente, lo que permite conservar continuidad semántica y facilitar el aprendizaje del sistema.
 
-### 6.2.3. SEO Tags and Meta Tags
+### 6.2.3. SEO Tags, Meta Tags and ASO Elements
 
-Las metaetiquetas permiten describir estructuralmente el contenido de la solución y mejorar su visibilidad en motores de búsqueda. Aunque no son visibles para el usuario final, cumplen un papel importante en la indexación de la landing page y en el posicionamiento digital de la marca NaturaTech y del producto PlantSync.
+Las etiquetas se contrastaron con los archivos index.html de landing y web. Se distinguen los valores implementados de los elementos que el enunciado solicita documentar pero que no están declarados.
 
-<h4>Landing Page</h4>
+| Elemento | Landing implementada | Web implementada |
+|---|---|---|
+| Title | `PlantSync — Intelligent care. Living rewards.` | `PlantSync · Cultiva el equilibrio` |
+| Description | `Autonomous plant care powered by IoT, AI and Web3. Discover PlantSync.` | `PlantSync: conoce tus plantas, organiza sus cuidados y cultiva el equilibrio.` |
+| Charset | UTF-8 | UTF-8 |
+| Viewport | width=device-width, initial-scale=1 | width=device-width, initial-scale=1.0 |
+| Idioma inicial | en | es |
+| Icono | assets/logo.png | /logo.png |
+| Theme color | #173e30 | No declarado en el index.html revisado |
+| Keywords | No declaradas | No declaradas |
+| Author | No declarado | No declarado |
 
-**Título**
-```html
-<title>NaturaTech | Tecnología inteligente para el cuidado de plantas</title>
-```
+La frase promocional de la landing se transcribe como metadato; el comportamiento real de las acciones es supervisado según 4.1.1 y 5.7. El informe no presenta keywords o author ficticios como código existente.
 
-**Codificación de caracteres**
-```html
-<meta charset="utf-8" />
-```
-
-**Meta Description**
-```html
-<meta
-  name="description"
-  content="NaturaTech es una startup que desarrolla soluciones digitales para el monitoreo, registro y cuidado inteligente de plantas mediante su app PlantSync en web y móvil."
-/>
-```
-
-**Keywords**
-```html
-<meta
-  name="keywords"
-  content="NaturaTech, PlantSync, cuidado de plantas, monitoreo de plantas, app para plantas, jardinería digital, recomendaciones para plantas, web y móvil"
-/>
-```
-
-**Author y Derechos de Autor**
-```html
-<meta name="author" content="Equipo NaturaTech" />
-<meta name="copyright" content="Copyright NaturaTech team" />
-```
-
-<h4>Web and Mobile Application</h4>
-
-**Título**
-```html
-<title>PlantSync | Gestiona y cuida tus plantas desde web y móvil</title>
-```
-
-**Codificación de caracteres**
-```html
-<meta charset="utf-8" />
-```
-
-**Meta Description**
-```html
-<meta
-  name="description"
-  content="PlantSync permite registrar plantas, consultar guías, gestionar tareas, recibir recordatorios y obtener recomendaciones personalizadas desde una experiencia web y móvil."
-/>
-```
-
-**Keywords**
-```html
-<meta
-  name="keywords"
-  content="PlantSync, NaturaTech, historial de riego, guías para plantas, monitoreo manual, recomendaciones por clima, app móvil de plantas, plataforma web de plantas"
-/>
-```
-
-**Author y Derechos de Autor**
-```html
-<meta name="author" content="Equipo NaturaTech" />
-<meta name="copyright" content="Copyright NaturaTech team" />
-```
+**ASO móvil.** El proyecto se identifica como PlantSync y pubspec.yaml declara la descripción «PlantSync: tu jardín, conectado contigo.», versión `1.0.0+1` y paquete Dart `flutter_app_biodemeter`. Existe un APK debug, pero no una ficha de tienda acreditada. App title comercial: PlantSync; subtitle, keywords y descripción de tienda no están publicados en los artefactos revisados. El nombre del paquete Dart no se confunde con el applicationId Android ni con un identificador de publicación en App Store.
 
 ### 6.2.4. Searching Systems
 
-Dado que la solución manejará una cantidad considerable de información, incluyendo guías, registros de plantas, historiales, tareas y datos de monitoreo, resulta fundamental implementar un sistema de búsqueda y filtrado eficiente. Este sistema debe permitir al usuario encontrar rápidamente el contenido que necesita, reduciendo el esfuerzo cognitivo y mejorando la fluidez de navegación.
+La vista web de plantas incluye una búsqueda local sobre la colección cargada y ofrece representación por tarjetas o tabla. El filtro se resuelve en el cliente y no constituye un motor de búsqueda global del backend. Los servicios de plantas permiten recuperar la colección por perfil y la ficha por identificador.
 
-Las principales opciones de búsqueda incluirán:
-
-- Búsqueda de guías y contenidos informativos.
-- Búsqueda de plantas registradas.
-- Búsqueda de tareas y actividades programadas.
-- Búsqueda de registros asociados a cada planta.
-- Búsqueda de información contextual relacionada con recomendaciones y monitoreo.
-
-Asimismo, se incorporarán filtros que permitan refinar los resultados según distintos criterios:
-
-- Tipo de planta.
-- Tipo de tarea.
-- Estado de la planta.
-- Tipo de guía.
-- Periodo de tiempo.
-- Estado de conectividad o condición monitoreada, cuando corresponda.
-
-Este sistema de búsqueda y filtrado resulta especialmente útil para usuarios con múltiples plantas registradas o con un uso más frecuente del monitoreo y del historial de cuidados, ya que permite identificar patrones, revisar eventos y acceder con rapidez a información relevante.
+Las tareas se consultan por planta, pendientes e historial; los análisis usan un listado paginado y acceso por identificador. Estos mecanismos delimitan el conjunto de datos que se presenta sin afirmar filtros por especie, tipo de guía o períodos que no estén implementados en cada pantalla. La landing se explora mediante secciones; no incorpora buscador de contenidos. Las consultas al asistente forman parte de la orientación conversacional y no reemplazan la búsqueda de registros persistidos.
 
 ### 6.2.5. Navigation Systems
 
-La navegación de la solución ha sido diseñada con un enfoque intuitivo, flexible y adaptable a diferentes dispositivos. Su objetivo es ofrecer una experiencia ordenada, evitando la saturación visual y facilitando el acceso a contenidos, acciones y módulos relevantes dentro del ecosistema digital.
+| Producto | Navegación real | Control de acceso / continuidad |
+|---|---|---|
+| Landing | Secciones Home, Product, Features, Reviews, Team y Contact; menú y desplazamiento en la misma página | Sitio público; validación del correo y enlace a la web |
+| Web personal | /my-space, /plants, /plants/:id, /tasks, /iot, /health, /assistant, /rewards y /profile | Router valida sesión mediante el store; backend autoriza cada recurso |
+| Web administrativa | /dashboard y /users | Rutas reservadas al rol administrador |
+| Web pública | /sign-in, /sign-up y /preview/* | Preview usa datos simulados y no valida una sesión real |
+| Móvil | Barra inferior con Mi jardín, Cuidados, Salud, Asistente y Más | Más abre Dispositivos, Medallas verdes y Mi perfil |
+| Billetera desde móvil | Apertura de /rewards en la web | El usuario inicia sesión con la misma cuenta y firma allí; no se envían tokens de sesión en la URL |
 
-<h4>Landing Page</h4>
+Vue Router conserva vistas de acceso denegado y ruta inexistente y redirige /chatbot a /assistant. La app móvil utiliza Navigator para las pantallas complementarias. La continuidad entre clientes procede de la API común y de la identidad visual; no se presume una transferencia automática de sesión entre navegador y app.
 
-La landing page utiliza un diseño de tipo **one-page scroll**, que permite recorrer el contenido mediante desplazamiento vertical continuo. Este modelo facilita una lectura lineal de la propuesta de valor, los beneficios, los planes, la información institucional y los llamados a la acción, todo dentro de una experiencia de navegación simple y predecible.
-
-Para reforzar la orientación, se incorpora un encabezado fijo con enlaces directos a las secciones principales, permitiendo al usuario desplazarse rápidamente sin necesidad de recorrer manualmente toda la página.
-
-<h4>Web Application</h4>
-
-La aplicación web adopta una navegación híbrida que combina accesos directos entre módulos con flujos guiados para tareas específicas. El usuario puede desplazarse libremente entre secciones como plantas, tareas, historial, sensores, Chatbot, perfil y configuración, mientras que ciertos procesos más estructurados mantienen una secuencia paso a paso.
-
-Este modelo permite equilibrar libertad de exploración con orden funcional, favoreciendo una experiencia de uso flexible, eficiente y orientada a objetivos.
-
-<h4>Mobile Application</h4>
-
-La aplicación móvil mantiene la lógica de navegación de la versión web, pero adaptada a pantallas más pequeñas y a patrones táctiles de uso. La distribución prioriza acciones rápidas, lectura vertical, accesibilidad con una sola mano y accesos compactos a los módulos principales, asegurando continuidad funcional sin perder claridad visual.
-
-De este modo, la experiencia entre plataformas se mantiene coherente, permitiendo al usuario interactuar con la solución desde distintos dispositivos sin necesidad de reaprender la estructura general del sistema.
 ## 6.3. Landing Page UI Design
 
 Enlace del Figma para visualización de el Landing Page UI Design: [Enlace del figma](https://www.figma.com/design/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=0-1&t=y4kxXaWBUrJgtPEo-1)
@@ -5124,75 +3796,74 @@ Historial organizado de las acciones realizadas sobre una planta, como riego, fe
 
 <a href="https://ibb.co/0VpKDycs"><img src="https://i.ibb.co/2Y0Sn3yZ/Historial-Planta.png" alt="Historial-Planta" border="0"></a>
 
-- Mis dispositivos IoT:  
+- Mis dispositivos IoT:
 Vista general que agrupa a las plantas que cuentan con dispositivos IoT conectados para su control, mostrando los resultados actualizados de la humedad del suelo, la temperatura y la humedad del aire. Puede hacerse clic en cada uno, para poder abrir el control personalizado por cada planta.
 
 <a href="https://ibb.co/yJQxBy4"><img src="https://i.ibb.co/qwr2FsJ/iotdevice-drawio.png" alt="iotdevice-drawio" border="0"></a>
 
-- Sensores y métricas de planta:  
+- Sensores y métricas de planta:
 Pantalla de seguimiento que presenta las mediciones obtenidas por los sensores por la planta seleccionada, como humedad del suelo, temperatura y humedad ambiental, permitiendo interpretar de forma clara el estado actual de la planta. Además, se cuenta con un análisis general de los resultados obtenidos durante un periodo de tiempo (dashboard para análitica)
 
 <a href="https://ibb.co/LD0QBVtK"><img src="https://i.ibb.co/spg5c8w7/sensors-drawio.png" alt="sensors-drawio" border="0"></a>
 
-- Actuadores de planta:  
+- Actuadores de planta:
 Interfaz destinada al control de actuadores como bomba para riego y las luces, donde el usuario puede activar o desactivar cada componente y revisar su estado para automatizar acciones de cuidado.
 
 <a href="https://ibb.co/zV1FjB6J"><img src="https://i.ibb.co/WvQ0qMVt/actuators-drawio.png" alt="actuators-drawio" border="0"></a>
 
 #### 6.4.1.2. Mobile Applications Wireframes
 
-- Login:  
+- Login:
 Pantalla de inicio de sesión que permite al usuario ingresar con correo (usuario) y contraseña; incluye logo, campos para credenciales, botón "Ingresar" y enlace para registrarse.
 
 <a href="https://ibb.co/99SpTT6x"><img src="https://i.ibb.co/TBdw886Q/1.png" alt="1" border="0"></a>
 
-- Registro:  
+- Registro:
 Pantalla de creación de cuenta con campos para nombre, apellido, email y contraseña, junto a un botón "Registrarse" para completar el alta.
 
 <a href="https://ibb.co/4ZK2fzHL"><img src="https://i.ibb.co/xSXYsWNb/2.png" alt="2" border="0"></a>
 
-- Navegación principal:  
+- Navegación principal:
 Interfaz con barra de navegación inferior que muestra las pestañas principales (Plantas, IoT, Tareas, Perfil) y un área de contenido central que cambia según la pestaña activa.
 
 <a href="https://ibb.co/qMTGy3bs"><img src="https://i.ibb.co/VWfyjcXS/3.png" alt="3" border="0"></a>
 
-- Mis Plantas (Dashboard):  
+- Mis Plantas (Dashboard):
 Vista en cuadrícula de tarjetas de plantas que muestran imagen, nombre y especie; incluye un botón flotante para añadir una nueva planta.
 
 <a href="https://ibb.co/d4j5Ykp9"><img src="https://i.ibb.co/hFLmz2d5/4.png" alt="4" border="0"></a>
 
-- Detalle de Planta:  
+- Detalle de Planta:
 Pantalla de ficha individual con imagen, especie y un historial de cuidados (p. ej. regada, abonada) presentado como lista de acciones recientes.
 
 <a href="https://ibb.co/GQ8Fvzxf"><img src="https://i.ibb.co/9H1G9Q8m/5.png" alt="5" border="0"></a>
 
-- Añadir Planta:  
+- Añadir Planta:
 Formulario sencillo para registrar una nueva planta con campos como nombre y especie y un botón "Guardar Planta" para confirmar el registro.
 
 <a href="https://ibb.co/WWq6wJvf"><img src="https://i.ibb.co/0j8cSbyr/6.png" alt="6" border="0"></a>
 
-- Panel IoT:  
+- Panel IoT:
 Panel de telemetría con lecturas en vivo (por ejemplo humedad y temperatura) y controles manuales para actuadores (como bomba o lámpara) con toggles.
 
 <a href="https://ibb.co/N6rVQ974"><img src="https://i.ibb.co/nsBgZ7RW/7.png" alt="7" border="0"></a>
 
-- Tareas / Cuidados:  
+- Tareas / Cuidados:
 Lista de tareas de cuidado con casillas de verificación, título de la tarea y fecha programada, que permite marcar tareas como completadas.
 
 <a href="https://ibb.co/b57tJRNH"><img src="https://i.ibb.co/3mkKzYSf/8.png" alt="8" border="0"></a>
 
-- Perfil:  
+- Perfil:
 Resumen del usuario con avatar, nombre y plan de suscripción, más accesos a opciones como configuración de notificaciones y gestión de suscripción.
 
 <a href="https://ibb.co/fYPfJm9g"><img src="https://i.ibb.co/hRtb0pc6/9.png" alt="9" border="0"></a>
 
-- Editar Perfil:  
+- Editar Perfil:
 Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un botón para guardar los cambios.
 
 <a href="https://ibb.co/PG98rmD9"><img src="https://i.ibb.co/whw1d0cw/10.png" alt="10" border="0"></a>
 
 <br><br>
-
 
 
 ### 6.4.2. Applications Wireflow Diagrams
@@ -5282,7 +3953,6 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 **User Goal:** Como usuario de PlantSync, quiero hacer preguntas rápidas sobre el cuidado o adquisición de mis plantas para obtener respuestas inmediatas sin tener que navegar por todo el sitio.
 
 **User Persona:** Personas con poca y mucha experiencia en el cuidado de plantas
-
 
 
 **Flujo:** Este flujo comienza cuando el usuario accede a la opción “Chatbot” desde el menú lateral o directamente desde una tarjeta destacada en el dashboard. Al ingresar, se presenta una interfaz de mensajería con un campo de texto inferior y mensajes de bienvenida del bot. El usuario escribe su consulta, por ejemplo: “¿Cada cuánto debo regar una lavanda?” o “¿Dónde puedo conseguir plantas para interior?”. El bot procesa la pregunta y responde con un mensaje textual y, si corresponde, con enlaces a guías, recomendaciones o catálogos. El usuario puede continuar haciendo más preguntas o cerrar el chat. En caso de ser un usuario PRO o Premium, también podrá acceder a respuestas más detalladas o enlaces externos. Este flujo está pensado para ofrecer una experiencia conversacional ágil que complemente la navegación tradicional, ideal para usuarios que prefieren resolver dudas en tiempo real.
@@ -5382,7 +4052,6 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 </p>
 
 <br><br>
-
 
 
 ### 6.4.3. Applications Mock-ups
@@ -5773,6 +4442,8 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 ## 6.5. Applications Prototyping
 
+**Actualización de alcance TF1 — del prototipo a la implementación.** Los enlaces y capturas de esta sección documentan el diseño de interacción. Al 29/11/2026 existen también un cliente web Vue y un cliente móvil Flutter, cuya implementación se describe en 7.2.2. La app móvil incluye salud de plantas, asistente, dispositivos y medallas; para verificar la billetera abre el cliente web. Sus prototipos no acreditan por sí solos una integración operativa. La landing implementada incorpora secciones de producto, funciones, reseñas, equipo y contacto, cambio de idioma y video del producto; los formularios validan el correo sin persistir suscripciones. Esta distinción permite conservar la evidencia de diseño sin confundirla con capturas de ejecución.
+
 **Ampliación TB2.** Los enlaces Figma existentes permiten recorrer jerarquía, navegación y transiciones. La retroalimentación prevista incluye validación junto al campo, indicador de envío, confirmación de guardado y retorno consistente desde modales. El foco debe volver al control que abrió el diálogo y los mensajes deben poder percibirse sin depender de animación o color. Estas condiciones se validarán en la interfaz ejecutable; Figma no demuestra semántica accesible ni consumo de API.
 
 <p align="center"><img src="Images/mockups/DashBoard_Plantas.png" alt="Pantalla de diseño web asociada al recorrido de plantas del prototipo" width="650"></p>
@@ -5785,8 +4456,6 @@ Esta sección presenta el prototipo de la aplicación web orientada al cuidado d
 link del prototipo de la aplicación web: [prototipo web](https://www.figma.com/proto/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=185-4&p=f&t=YaSL2qy6CTbiqSX6-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A4&starting-point-node-id=185%3A4&show-proto-sidebar=1)
 
 <a href="https://ibb.co/G3Gp6k6G"><img src="https://i.ibb.co/prNw7Z7N/prototype-web.png" alt="prototype-web" border="0"></a>
-
-
 
 
 Esta sección presenta el prototipo de la aplicación móvil orientada al cuidado de plantas mediante el uso de tecnología IoT, integrando sensores y actuadores para optimizar su mantenimiento. Las decisiones de interacción se basan en una arquitectura de información clara, donde la navegación principal se organiza mediante una barra inferior que permite acceder rápidamente a las vistas de plantas, tareas y perfil. A partir de la pantalla principal, el usuario puede visualizar sus plantas registradas y acceder al detalle de cada una, donde se muestran datos relevantes y opciones para monitoreo y control. Los flujos de interacción contemplan acciones como agregar nuevas plantas, vincular dispositivos IoT, revisar condiciones ambientales y ejecutar tareas automatizadas o manuales. La navegación sigue un enfoque intuitivo y jerárquico, alineado con los User Flow Diagrams, permitiendo transiciones fluidas entre pantallas y asegurando que el usuario pueda gestionar el cuidado de sus plantas de manera eficiente y centralizada.
@@ -5918,7 +4587,7 @@ A nivel físico y sistémico, el dispositivo ejecuta flujos de interacción auto
 
 # Capítulo VII: Product Implementation, Validation & Deployment
 
-Este capítulo documenta el avance TB2 con corte al **12 de noviembre de 2026**. Se contrastaron el informe, los repositorios locales de Web App y Web Service y el registro técnico de pruebas del 11 de noviembre. Se distingue entre implementación en código, ejecución local y comprobación contra servicios desplegados. Los videos están en preparación y las entrevistas de validación aún no se han realizado; sus guías no constituyen resultados de investigación.
+Este capítulo conserva el avance TB2 del **12 de noviembre de 2026** y lo amplía con la revisión TF1 del **29 de noviembre de 2026**. Para este último corte se contrastaron los repositorios locales de web, backend, móvil y landing. Sprint 1 conserva sus resultados históricos; Sprint 2 documenta el estado actual y las nuevas verificaciones. Se distingue entre implementación en código, ejecución local y comprobación de servicios publicados. Los registros de entrevistas y enlaces de videos incorporados en el informe se conservan como evidencia aportada por el equipo; su contenido audiovisual no se volvió a verificar en esta revisión.
 
 ## 7.1. Software Configuration Management
 
@@ -5954,8 +4623,8 @@ Las versiones exactas de dependencias se toman de `pom.xml`, `package.json` y lo
 | Backend RESTful API | [NaturaTech-web-service](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-service) | Rama local `main`; Spring Boot y contrato Solidity |
 | IoT Edge | [BioDemeter_Plantsync_Edge](https://github.com/BioDemeter-IoT/BioDemeter_Plantsync_Edge) | Repositorio antecedente aportado por el equipo; requiere comprobar compatibilidad con la API vigente |
 | IoT Wokwi | [BioDemeter_Plantsync_Wokwi](https://github.com/BioDemeter-IoT/BioDemeter_Plantsync_Wokwi) | Prototipo antecedente; no acredita un dispositivo conectado a Render |
-| Landing Page | Diseño en 6.3 y US01–US04 / US18–US24 | Falta registrar repositorio y URL propios si se entregará como producto independiente |
-| Mobile App | Prototipo Figma de 6.5 | No se identificó repositorio móvil ni binario verificable en los archivos examinados |
+| Landing Page | [NaturaTech-landing-page](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-landing-page) | Actualización TF1: implementación HTML/CSS/JavaScript; referencia de publicación `https://plantsync-landing.netlify.app/` en su README |
+| Mobile App | [NaturaTech-mobile-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-mobile-app) | Actualización TF1: código Flutter, pruebas y APK debug local del 27/11; no se acredita publicación en tiendas |
 
 **Política de ramas.** Se propone consolidar GitFlow: `main` para versiones publicables, `develop` para integración, `feature/<story>-<description>` para trabajo aislado, `release/<version>` para estabilización y `hotfix/<description>` para correcciones urgentes. El historial del informe sí muestra `main`, `develop`, ramas `feature/*` y merges; no permite afirmar que todos los repositorios ya aplican el flujo completo. Antes de adoptar `release/*` se debe acordar protección de ramas y revisión de pull requests.
 
@@ -6199,9 +4868,123 @@ La revisión identifica a `ALAYA1803` como autor de los commits recientes de fro
 
 La captura corresponde a la evidencia histórica ya incluida. Para TB2 se debe agregar un corte de Contributors/Pulse que muestre el intervalo de semanas 8–12 y los repositorios pertinentes, sin reasignar autorías ni inventar revisiones.
 
+### 7.2.2. Sprint 2
+
+El segundo bloque de implementación consolida la evolución de los productos digitales para TF1. El corte documental es el **29 de noviembre de 2026** y se apoya en los cuatro repositorios locales indicados por el equipo. Los commits permiten identificar cambios posteriores a TB2; no permiten reconstruir por sí solos reuniones, horas trabajadas, asignaciones ni aceptación de historias completas.
+
+#### 7.2.2.1. Sprint Planning 2
+
+| Campo | Registro sustentado |
+|---|---|
+| Sprint | Sprint 2 — consolidación para TF1 |
+| Base de revisión | Informe TB2 y código actual de web, backend, móvil y landing |
+| Objetivo del bloque documentado | Consolidar el acceso al jardín y a los cuidados, ampliar los clientes de las capacidades de IA, IoT y recompensas y actualizar la presentación pública del producto. Este objetivo describe el trabajo observado; no sustituye un acta de compromiso inicial. |
+| Cambios identificados | Ajustes de contratos y fechas, actualización del dashboard web, adaptación móvil al backend e incorporación del video del producto en la landing |
+| Referencia temporal | Cambios versionados del 24 al 29/11/2026 y revisión documental del 29/11/2026; las fechas oficiales de inicio y fin del sprint requieren el acta del equipo |
+| Reunión, participantes y acuerdos | No se dispone de un acta verificable en los archivos revisados |
+| Velocidad y horas | No calculables sin compromiso inicial, registro de esfuerzo y aceptación de historias |
+
+#### 7.2.2.2. Sprint Backlog 2
+
+La siguiente tabla organiza el trabajo observado para su revisión. Los identificadores `TF-Dxx` se crean como referencias documentales; no representan tickets históricos. No se asignan horas ni responsables que no estén registrados. Las capacidades emergentes se describen por su evidencia técnica y no se declaran aceptadas únicamente por existir una pantalla.
+
+| Referencia | Producto / trabajo | Relación con requisitos | Resultado observable al corte |
+|---|---|---|---|
+| TF-D01 | Dashboard y navegación web | Gestión de plantas, tareas y acceso a funcionalidades | Componentes Vue y rutas actualizados; suite frontend, tipos y build aprobados el 29/11 |
+| TF-D02 | Contratos de fechas y compatibilidad | Registro y edición de información de plantas | Commits backend y frontend del 24/11; corresponde comprobar el mismo contrato en cada cliente |
+| TF-D03 | Cliente móvil compartido | Acceso personal, jardín, cuidados y dispositivos | Implementación Flutter con BLoC, repositorios y Dio; configuración de la API común |
+| TF-D04 | Salud y asistente móvil | Análisis de fotografías y orientación por planta | Carga multipart, historial, conversación, confirmación/cancelación y consulta de estados en `WorkspaceApi` |
+| TF-D05 | Recompensas entre web y móvil | Seguimiento de retos y billetera | Rabby en web; Flutter consulta estado y abre la web para la verificación de billetera |
+| TF-D06 | Landing y comunicación del producto | Presentación de beneficios y acceso a la plataforma | HTML/CSS/JavaScript, selector de idioma, formularios de validación e iframe del video del producto |
+| TF-D07 | Documentación de cierre | Sustento técnico y requerimiento docente | Sprint 2 y tecnologías emergentes documentados; propuesta obligatoria de n8n en 4.1.1 |
+
+#### 7.2.2.3. Development Evidence for Sprint Review
+
+Se transcriben hashes, fechas y mensajes del historial local. El identificador de autor registrado para estos commits es `ALAYA1803`; no se utiliza ese dato para atribuir todo el trabajo del producto ni para inferir aportes de otros integrantes.
+
+| Repositorio | Commit | Fecha | Mensaje registrado | Evidencia asociada |
+|---|---|---|---|---|
+| NaturaTech-web-service | `cad20bc` | 24/11/2026 | `fix: correct form of date for frontend conection` | Ajuste de contrato de fechas |
+| NaturaTech-web-service | `28284fd` | 24/11/2026 | `fix: deploy a correction of gas` | Cambio relativo a la integración blockchain; el mensaje no prueba un despliegue |
+| NaturaTech-web-service | `f645717` | 29/11/2026 | `fix: correct documentation of princiapl readme` | Documentación del backend |
+| NaturaTech-web-app | `55fa632` | 24/11/2026 | `fix: add new design form backend` | Adaptación del cliente web |
+| NaturaTech-web-app | `98054a3` | 27/11/2026 | `feature: add new dashboard` | Actualización del dashboard |
+| NaturaTech-mobile-app | `dada009` | 27/11/2026 | `fix: correct design and links for a new backend and new funtions` | Adaptación visual, enlaces e integraciones móviles |
+| NaturaTech-landing-page | `123e03c` | 29/11/2026 | `chore: add new video about the product` | Incorporación del video del producto |
+
+Las rutas de código y los repositorios del anexo A permiten localizar los artefactos. La revisión respeta los mensajes originales, aunque algunos no sigan la convención propuesta en 7.1.2.
+
+#### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+| Producto / nivel | Evidencia | Resultado y límite |
+|---|---|---|
+| Web — ejecución del 29/11/2026 | `npm.cmd test` | **108 pruebas aprobadas en 12 archivos**. Se observaron advertencias de resolución de `router-link` en montajes de pruebas; no causaron fallos. El resultado no equivale a navegación E2E ni a conectividad real con proveedores. |
+| Web — ejecución del 29/11/2026 | `npm.cmd run type-check` | Finalización correcta de `vue-tsc --noEmit` |
+| Web — ejecución del 29/11/2026 | `npm.cmd run build` | Build Vite correcto; **297 módulos transformados** |
+| Backend — ejecución del 29/11/2026 | `.\mvnw.cmd verify` y reportes Surefire/JaCoCo | BUILD SUCCESS; 106 casos reportados, 0 fallos, 0 errores y 5 omitidos. Cobertura de instrucciones: 5084 cubiertas de 5885, **86,39 %**; control de cobertura aprobado. Los casos omitidos no se presentan como aprobados. |
+| Contrato — ejecución del 29/11/2026 | `npm.cmd test` en `contracts/`; `test/green-badge.test.cjs` | **1 prueba aprobada**, con despliegue EVM local, roles, emisión, duplicados, pausa y transferencias. No corresponde a una transacción en Sepolia. |
+| Simulador IoT — ejecución del 29/11/2026 | `python -m unittest discover -s simulator -v` | **5 pruebas aprobadas**: corte ante fallo de red del recibo, deduplicación sin prolongar activación, preparación de configuración, rechazo de comandos vencidos/sin límites y recuperación tras reinicio sin repetir ejecución. |
+| Móvil — ejecución del 29/11/2026 | `flutter test`, invocando el SDK configurado en package_config.json | **10 pruebas aprobadas**. Verifican los casos de workspace y widgets definidos en la suite; no equivalen a una prueba en teléfono o con proveedores reales. |
+| Landing — inspección estática | `index.html` y `script.js` | Se verificó la presencia de validación de correo, cambio de idioma, enlace a la web e iframe del producto. No se realizó una evaluación visual ni una prueba de recepción de correos. |
+
+No se recalcula cobertura global mezclando estos resultados. Las pruebas del navegador, del backend, de Flutter y del contrato verifican unidades distintas; su suma no expresa un porcentaje de funcionalidades completadas.
+
+Los cinco casos omitidos por Maven corresponden a cuatro pruebas de `MySqlMigrationTest` que requieren la propiedad `mysql.it` y una prueba `SepoliaLiveSmokeTest` que requiere `sepolia.live`. No se activaron estas integraciones durante esta revisión: el resultado no se utiliza como evidencia de migraciones sobre MySQL real ni de emisión en Sepolia. Las pruebas de contrato y simulador recién citadas se ejecutaron localmente y por separado.
+
+#### 7.2.2.5. Execution Evidence for Sprint Review
+
+La evidencia de este corte incluye pruebas y compilación web, Maven verify con control de cobertura, diez pruebas Flutter, inspección del código de los cuatro productos y un APK de desarrollo existente. No se inició una sesión autenticada en producción ni se realizaron acciones sobre dispositivos o billeteras de usuarios durante esta revisión.
+
+| Flujo | Recorrido implementado | Evidencia revisada y alcance |
+|---|---|---|
+| Jardín web | Acceso → listado → alta de planta → cuidados y dispositivos | Páginas Vue, servicios API y pruebas de flujos; la demo `/preview/*` conserva datos simulados y debe identificarse como tal |
+| Salud móvil | Selección de fotografía → envío → consulta del análisis → historial | `plant_health_page.dart` y `WorkspaceApi.submitImage`; validación de JPG/PNG/WebP y tamaño máximo de 10 MB en el cliente |
+| Asistente móvil | Contexto de planta → mensaje → revisión de propuesta → confirmación o cancelación | `chatbot_page.dart` y operaciones del workspace; no se omite la confirmación para acciones |
+| Dispositivos | Listado → registro/vinculación → consulta de sensores y comandos | `devices_page.dart`, funciones IoT y API; el nodo necesita una fuente activa de telemetría |
+| Medallas móvil | Consulta de billetera y retos → apertura de web para firma → actualización al regresar | `green_rewards_page.dart`; las emisiones `SUBMITTED` se consultan cada 15 segundos sin reenviar la reclamación |
+| Landing | Navegación por secciones → interacción con formulario → acceso a PlantSync | El formulario intercepta `submit`, valida formato y muestra un enlace a la web. No contiene envío HTTP de la suscripción. |
+
+El archivo `build/app/outputs/flutter-apk/app-debug.apk` existe en el proyecto móvil: **188 407 708 bytes**, con modificación registrada el **27/11/2026**. Su existencia acredita un artefacto de desarrollo disponible; no una instalación comprobada en teléfono, una firma de distribución ni publicación en tiendas.
+
+#### 7.2.2.6. Services Documentation Evidence for Sprint Review
+
+La API común concentra las reglas utilizadas por web y móvil. La documentación del backend incluye README, `docs/contrato-integracion-vigente.md`, `docs/configuracion-y-despliegue.md` y `docs/migraciones-mysql.md`. Swagger UI y OpenAPI son los puntos de consulta del contrato publicado; debe contrastarse su versión con el commit que se demuestre.
+
+| Capacidad | Ruta / operación revisada | Cliente y responsabilidad |
+|---|---|---|
+| Capacidades | `GET /api/v1/capabilities` | Indica las capacidades configuradas; no certifica disponibilidad efectiva de cada proveedor |
+| Tareas pendientes | `GET /api/v1/tasks/pending?plantId={id}` | Consulta autorizada por planta; base funcional de la propuesta de recordatorios con n8n |
+| Fotografías | `POST /api/v1/plant-analyses` y `GET /api/v1/plant-analyses/{id}` | Envío multipart con clave de idempotencia y seguimiento del trabajo |
+| Conversaciones | `POST /api/v1/agent/conversations` y `POST /api/v1/agent/conversations/{id}/messages` | Consulta con contexto de planta |
+| Propuestas | `POST /api/v1/actuator-command-proposals/{id}/confirm` o `/cancel` | Decisión explícita antes de tramitar la acción |
+| Comandos | `GET /api/v1/actuator-commands/{id}` | Seguimiento del estado; consultar no supone ejecución |
+| Billetera | `GET /api/v1/wallet` | Consulta de la vinculación; la firma Rabby se realiza desde la web |
+| Recompensas | `POST /api/v1/rewards` y `POST /api/v1/rewards/{id}/claim` | Inscripción y reclamación sujetas a autorización, elegibilidad y configuración |
+
+Estas rutas se contrastaron con el código y el consumidor móvil. La inspección no sustituye una prueba HTTP autenticada contra el entorno publicado.
+
+#### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+| Producto | Configuración / artefacto | Estado que puede sostenerse |
+|---|---|---|
+| Web | `netlify.toml`; referencia `https://plantsync-app.netlify.app/` | Configuración de publicación y build local comprobado; no se verificó el SHA servido por Netlify |
+| Backend | Dockerfile y `render.yaml`; referencia `https://plantsync-backend.onrender.com/` | Configuración para Render y persistencia MySQL; no se ejecutó un nuevo despliegue en esta revisión |
+| Base de datos | Perfil Render, Flyway y configuración para MySQL/Aiven | Persistencia y migraciones descritas en el repositorio; no se inspeccionó la consola cloud ni se modificaron datos |
+| Landing | HTML, CSS y JavaScript; referencia `https://plantsync-landing.netlify.app/` en su README | Sitio implementado en el repositorio; URL y commit publicados requieren comprobación de entrega |
+| Móvil | APK debug del 27/11/2026 y URL API definida con `API_BASE_URL` | Artefacto Android de desarrollo disponible; publicación en tiendas e instalación en dispositivo no acreditadas |
+| IA, IoT y Web3 | Adaptadores, simulador, contrato y opciones de configuración | Implementación en código; cada integración requiere evidencia propia para declararse operativa en el entorno final |
+
+La revisión documental no realizó push, despliegues ni emisión de transacciones. Para acreditar la versión final deben adjuntarse el commit desplegado y capturas o grabaciones del recorrido en cada producto, conservando las condiciones reales de habilitación de sus integraciones.
+
+#### 7.2.2.8. Team Collaboration Insights during Sprint
+
+La organización de GitHub contiene repositorios diferenciados para informe, web, servicio, móvil y landing. El historial local permite seguir la evolución entre productos: los cambios del 24/11 actualizan contratos y cliente web; los del 27/11 incorporan dashboard y adaptación móvil; los del 29/11 actualizan documentación y video. Esta secuencia aporta trazabilidad técnica de la integración.
+
+Los commits seleccionados registran el autor `ALAYA1803`. No se dispone en esta revisión de un acta de reparto, revisiones de pull requests ni analíticos actualizados que permitan describir la contribución de cada integrante a Sprint 2. Esa información debe incorporarse desde registros reales y guardar coherencia con Student Outcome y Participant Performance Report. No se infieren reuniones o revisiones entre pares a partir de la existencia de merges.
+
 ## 7.3. Validation Interviews
 
-**Estado:** el equipo confirmó que las entrevistas TB2 aún no cuentan con registros reales. Esta sección contiene el protocolo y seis fichas guía —tres por segmento— para conducirlas. Los textos de resultados están identificados como **ejemplos orientativos**, no como testimonios recogidos. Deben reemplazarse con observaciones, citas consentidas y tiempos de las grabaciones antes de entregar resultados de validación.
+**Estado al corte TF1:** esta sección contiene preguntas de validación y registros de entrevistas aportados por el equipo para web y móvil, con enlaces y capturas. La revisión del 29/11 no reprodujo las grabaciones ni midió tiempos de ejecución; por ello, los resúmenes se conservan como registros del equipo y no se convierten en tasas de éxito, puntuaciones o conclusiones cuantitativas nuevas. La evaluación heurística de 7.3.3 conserva su alcance documental TB2; no equivale a un análisis consolidado de todas las entrevistas posteriores.
 
 ### 7.3.1. Diseño de Entrevistas
 
@@ -6306,7 +5089,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-  <img src="images/entrevistadevalidacion/entrevista1.png" alt="Screenshot Entrevista 2" width="1000">
+  <em>Evidencia audiovisual: consultar el enlace de la entrevista consignado en esta ficha.</em>
     </td>
   </tr>
 </table>
@@ -6388,7 +5171,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-  <img src="images/entrevistadevalidacion/Entrevista Principiantes 1.png" alt="Screenshot Entrevista 2" width="1000">
+  <em>Evidencia audiovisual: consultar el enlace de la entrevista consignado en esta ficha.</em>
     </td>
   </tr>
 </table>
@@ -6512,7 +5295,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="images/entrevistadevalidacion/EntrevistaAppIoTExperto1.png" alt="Entrevista de la aplicación móvil con el primer experto en plantas" width="600">
+<em>Evidencia audiovisual: consultar el enlace de la entrevista consignado en esta ficha.</em>
     </td>
   </tr>
 </table>
@@ -6549,7 +5332,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="images/entrevistadevalidacion/EntrevistaAppIoTExperto2.png" alt="Entrevista de la aplicación móvil con el segundo experto en plantas" width="600">
+<em>Evidencia audiovisual: consultar el enlace de la entrevista consignado en esta ficha.</em>
     </td>
   </tr>
 </table>
@@ -6588,7 +5371,7 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="images/entrevistadevalidacion/EntrevistaAppIoTPrincipiante1.jpeg" alt="Entrevista de la aplicación móvil con el primer principiante en plantas" width="600">
+<em>Evidencia audiovisual: consultar el enlace de la entrevista consignado en esta ficha.</em>
     </td>
   </tr>
 </table>
@@ -6626,20 +5409,33 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
   <tr>
 <td colspan="2">
-<img src="images/entrevistadevalidacion/EntrevistaAppIoTPrincipiante2.jpeg" alt="Entrevista de la aplicación móvil con el primer principiante en plantas" width="600">
+<em>Evidencia audiovisual: consultar el enlace de la entrevista consignado en esta ficha.</em>
     </td>
   </tr>
 </table>
+
+**Síntesis cualitativa de los registros de validación.** Los resúmenes aportados convergen en el valor de organizar tareas y consultar orientación. Pedro Vargas destaca recordatorios y propone medir acidez del suelo; Dione Ostos valora la configuración de parámetros y, en el registro móvil, pide seguir probando antes de recomendar. Luz María Jorge solicita orientación sobre abonos. José Gutierrez aprecia el asistente y rechaza alertas sonoras molestas; Maria Fernanda Peña prefiere otra forma de aviso al zumbido. Los comentarios muestran preferencias distintas sobre sonido, por lo que no se deduce una aceptación uniforme de ese canal.
+
+| Hallazgo del registro | Relación con la solución actual | Interpretación para el cierre |
+|---|---|---|
+| Tareas y recordatorios valorados | Task, calendario móvil y NotificationService | Sustenta la pertinencia de organizar cuidados; no mide reducción real de olvidos |
+| Consulta al asistente valorada | Conversación por planta y clientes web/móvil | Apoya mantener orientación dentro del flujo; la utilidad depende de respuestas disponibles y comprensibles |
+| Interés por datos a distancia | Nodos y lecturas consultables | Requiere explicar fecha, ausencia de lectura y simulación |
+| Solicitudes de pH y orientación de abono | No existe un campo de pH ni un módulo especializado acreditado | Son solicitudes de evolución, no funcionalidades terminadas |
+| Preferencias diferentes sobre buzzer | Configuración de actuadores y avisos locales | Justifica control explícito del usuario; no asumir que un sonido conviene a todos |
+| Problemas de notificaciones y temperatura reportados en el resumen de Marcelo | Flujos de datos y presentación de estados | Mantener trazabilidad del caso y repetirlo antes de afirmar que quedó resuelto |
+
+Esta síntesis se basa en los textos del informe, no en una nueva reproducción de las grabaciones. La ficha rotulada Yakeli Apaza menciona Yanina en su resumen; se conserva como inconsistencia de identificación de la fuente y sus observaciones no se atribuyen a una persona distinta sin contrastar el video.
 
 ### 7.3.3. Evaluaciones según heurísticas
 
 **UX Heuristics & Principles Evaluation — Usability – Inclusive Design – Information Architecture**
 
-**CARRERA:** Ingeniería de Software. **CURSO:** Arquitecturas de Software Emergentes. **SECCIÓN:** 9077. **PROFESOR:** Jara Palacios, Marino Humberto. **AUDITOR:** revisión documental de NaturaTech; integrantes evaluadores por registrar al ejecutar la sesión. **CLIENTE(S):** participantes TB2 por registrar.
+**CARRERA:** Ingeniería de Software. **CURSO:** Arquitecturas de Software Emergentes. **SECCIÓN:** 9077. **PROFESOR:** Jara Palacios, Marino Humberto. **AUDITOR:** revisión documental de NaturaTech sobre código y artefactos; no corresponde a una nueva sesión presencial de auditoría. **CLIENTE(S):** revisión documental; los participantes de validación se identifican en 7.3.2.
 
 **SITE o APP A EVALUAR:** PlantSync Web App, sus diseños y la evidencia técnica registrada. **TAREAS A EVALUAR incluidas:** acceso, primera planta, creación de cuidados, vinculación de nodo, recuperación del asistente/análisis y comprensión de requisitos de recompensas. **No incluidas:** evaluación de una app móvil ejecutable, precisión clínica/botánica de IA, hardware físico, treinta días de seguimiento y éxito de una transacción Web3 real.
 
-Esta es una evaluación preliminar basada en revisión técnica y de diseño, no una lista de hallazgos obtenidos de entrevistas inexistentes. La severidad expresa impacto; no se reduce a 1 o 2 para producir una valoración positiva.
+Esta evaluación conserva los hallazgos técnicos documentados en TB2. La síntesis anterior incorpora los registros de entrevistas disponibles para TF1; no transforma retrospectivamente los hallazgos técnicos en observaciones de participantes. La severidad representa el impacto del problema y su estado se diferencia de una comprobación desplegada.
 
 **ESCALA DE SEVERIDAD**
 
@@ -6677,61 +5473,45 @@ Esta es una evaluación preliminar basada en revisión técnica y de diseño, no
 
 ## 7.4. Video About-the-Product
 
-El video presentará el problema de organizar cuidados, la propuesta de PlantSync y un recorrido comprensible para ambos segmentos. El tono será cercano y concreto, con subtítulos y texto legible. El modelo de negocio se explicará conforme a los planes del informe, sin presentar cobros ni resultados ambientales no verificados. Los testimonios se incorporarán únicamente después de las entrevistas y con consentimiento.
+**Actualización TF1 — evidencia en la landing.** `index.html` incorpora el video del producto mediante un iframe de YouTube con ID `5QurqyYYJQ4`, disponible como [Video About-the-Product](https://www.youtube.com/watch?v=5QurqyYYJQ4). Esto acredita su referencia e integración en el código del sitio; en esta revisión no se comprobó reproducción, duración ni cobertura de testimonios. El enlace Microsoft Stream aportado por el equipo se conserva a continuación. No se asignan tiempos ni testimonios sin contrastar la grabación.
 
-**Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20PRODUCT%20-%20NATURATECH.mp4?d=w273c141c09274f70a5dda85fb7e3caf9&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kZ4H0j"**. 
+El video del producto comunica la propuesta de PlantSync y acompaña los artefactos de implementación. Se conservan los enlaces aportados por el equipo; no se asignan timings ni testimonios que no hayan sido contrastados en el archivo audiovisual.
 
-| Tiempo propuesto | Contenido | Evidencia a mostrar |
-|---|---|---|
-| 00:00:00–00:00:20 | Problema y segmentos | Rutina de cuidados y propuesta de valor |
-| 00:00:20–00:00:55 | Primer uso | Registro, planta y tarea con interfaz real |
-| 00:00:55–00:01:25 | Capacidades emergentes | IA, dispositivo y recompensas; diferenciar lo operativo de la visión de producto |
-| 00:01:25–00:01:45 | Valor percibido | Testimonio autorizado si ya existe; de lo contrario, explicación del beneficio esperado |
-| 00:01:45–00:02:00 | Modelo de negocio y CTA | Planes del proyecto y acceso a la aplicación |
+**Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20PRODUCT%20-%20NATURATECH.mp4?d=w273c141c09274f70a5dda85fb7e3caf9&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kZ4H0j"**.
 
-Duración objetivo: **02:00**, dentro del rango solicitado; los tiempos son pauta de edición, no timings de un archivo existente. Como referencia visual se conserva el dashboard de 7.2.1.5; no se etiqueta como fotograma del video.
 
 # Conclusiones
-A partir del desarrollo del documento, se puede concluir que el proyecto propone una solución con un objetivo definido y con posibilidades concretas de generar un impacto positivo en el cuidado de las plantas y la sostenibilidad ambiental. La propuesta va más allá de realizar un simple seguimiento de las especies, ya que contempla aspectos como el registro y manejo de información, el análisis de las condiciones del entorno y el uso de herramientas inteligentes para facilitar la toma de decisiones. De esta manera, el sistema adquiere tanto un valor académico como práctico, debido a que busca facilitar la experiencia del usuario y contribuir a un mejor cuidado de las plantas.
 
-De igual manera, la organización planteada para el sistema demuestra un adecuado entendimiento de las necesidades que aborda el proyecto. La distribución de las responsabilidades en diferentes áreas y la definición de componentes específicos permiten construir una solución ordenada, modular y con capacidad de adaptación. Esta forma de estructurar el sistema facilita su comprensión y, al mismo tiempo, establece una base que puede favorecer su mantenimiento, crecimiento y evolución en etapas posteriores. Por ello, el proyecto cuenta con una base metodológica que puede servir como punto de partida para continuar con su implementación.
+PlantSync pasó de una propuesta de cuidado de plantas a un conjunto de productos implementados: landing pública, cliente web, cliente móvil y API REST. Los repositorios contienen los recorridos de autenticación, gestión del jardín, tareas y dispositivos, además de los consumidores y servicios de análisis de imágenes, asistente y recompensas. Esta integración constituye el resultado técnico verificable del proyecto; su grado de operación en cada entorno depende de la versión publicada y de los proveedores habilitados.
 
-Finalmente, el uso de tecnologías como la inteligencia artificial y el análisis de datos constituye uno de los aspectos más relevantes de la propuesta. Estas herramientas permiten aprovechar la información disponible para identificar determinadas condiciones, ofrecer recomendaciones que respondan a las necesidades de cada planta y brindar un mayor apoyo al usuario al momento de tomar decisiones. En consecuencia, el proyecto no se limita a funcionar como un mecanismo de monitoreo, sino que plantea una solución con características inteligentes que puede contribuir a automatizar determinadas tareas y, a la vez, fomentar prácticas más adecuadas y sostenibles en el cuidado de las plantas.
+La separación del backend por responsabilidades de dominio permite que web y móvil compartan autorización, persistencia y reglas de negocio. El resultado es una aplicación modular Spring Boot, acompañada por clientes Vue y Flutter. Esta distribución evita trasladar a cada interfaz la decisión sobre propiedad de plantas, elegibilidad de recompensas o validez de comandos. Las vistas estructurales y tácticas documentan el código actual; las capturas de modelado y prototipado conservan la evolución previa del diseño.
 
-## Conclusiones y recomendaciones TB2
+Las tecnologías emergentes tienen funciones delimitadas: Gemini apoya la orientación a partir de imágenes y conversaciones; IoT relaciona plantas, lecturas y comandos; Web3 representa medallas mediante un contrato inteligente. El simulador y las pruebas locales permiten verificar partes de esos flujos, pero no acreditan condiciones ambientales reales, precisión botánica, continuidad de treinta días ni emisión pública de una medalla. La confirmación del usuario y las validaciones del backend mantienen el control sobre las acciones propuestas por IA.
 
-El avance convierte parte de la propuesta de los capítulos I–VI en una aplicación web conectada con una API y persistencia cloud. Las pruebas HTTP acreditan registro, acceso y creación de recursos básicos. Esto demuestra viabilidad técnica inicial para organizar cuidados, pero no demuestra todavía que los usuarios olviden menos tareas, que sus plantas mejoren ni que exista demanda de pago.
+La revisión del 29/11/2026 ejecutó satisfactoriamente 108 pruebas frontend, comprobó tipos y generó el build web. Maven verify finalizó con 106 casos reportados, cinco omitidos y 86,39 % de cobertura de instrucciones. Las diez pruebas Flutter pasaron y se identificó un APK debug existente. Estos resultados sustentan la construcción y verificación de componentes concretos, sin reemplazar las pruebas autenticadas de extremo a extremo, la instalación en teléfono o la comprobación de integraciones externas.
 
-| Planteamiento Lean UX | Resultado contrastable al corte | Conclusión / siguiente experimento |
-|---|---|---|
-| El principiante necesita orientación comprensible para comenzar | Onboarding y formularios implementados; registro y creación comprobados por HTTP | Evaluar con José como arquetipo y participantes del segmento; medir éxito sin ayuda |
-| La persona experimentada necesita organizar cuidados y consultar información | Tareas, plantas e historial contemplados en diseño y código | Evaluar con el arquetipo Mariana y tareas de colección; medir localización, tiempo y errores |
-| La inteligencia y telemetría pueden apoyar decisiones | Adaptadores implementados; falla de Gemini registrada y ciclo IoT completo pendiente | No aceptar aún la hipótesis: validar proveedor, lectura reciente y comprensión del resultado |
-| Las recompensas pueden motivar continuidad | Flujo de requisitos y desafío de firma disponibles | Validar firma, contrato y seguimiento; no atribuir adherencia de 30 días a una demostración corta |
+El apartado 4.1.1 justifica la incorporación futura de n8n para recordatorios de tareas pendientes. La propuesta aprovecha la API y mantiene las reglas en el backend; explicita los contratos de integración, consentimiento y control de envíos aún necesarios. Conforme al requerimiento docente, se presenta como diseño de uso y no como una automatización implementada.
 
-Para Sprint 2 se prioriza: resolver y volver a probar Gemini; ejecutar el simulador con autenticación, telemetría y recibos; completar Rabby/Sepolia; correr migraciones sobre MySQL; realizar E2E de navegador y revisión accesible; publicar evidencia del commit desplegado. En producto, realizar las seis entrevistas, analizar también comentarios negativos y decidir mejoras según impacto. La cobertura técnica de 85,47 % es un indicador de pruebas de instrucciones, no un porcentaje de producto terminado.
-
-Las conclusiones generales anteriores expresan el potencial de la solución. Las conclusiones TB2 limitan las afirmaciones de logro a la evidencia presentada y dejan abiertas las hipótesis de valor que necesitan observación de usuarios.
+Las vistas estructurales del capítulo IV y el diccionario táctico del capítulo V se alinearon con el código revisado. Para la entrega, la comprobación de los commits efectivamente publicados, los recorridos autenticados y las intervenciones audiovisuales debe apoyarse en los registros originales del equipo. El proyecto permite organizar información y cuidados; comprobar ahorro de recursos, mejora en el estado de las plantas o adherencia de usuarios requiere una evaluación longitudinal que no forma parte de la evidencia técnica disponible.
 
 ## Video About-the-Team
+
+**Actualización TF1:** el enlace Stream siguiente fue aportado por el equipo. La landing contiene un espacio de video del equipo cuyo iframe inicia con `about:blank`; la publicación de ese video debe comprobarse por separado de la integración del video del producto. No se atribuyen intervenciones ni duración reales sin contrastar la grabación.
 
 **Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20TEAM%20-%20NATURATECH.mp4?d=w52af4ade7a1b4f47bd02ccf2fee76768&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uu0wpk"**.
 
 
-
-| Tiempo propuesto | Participación | Contenido |
-|---|---|---|
-| 00:00:00–00:01:00 | Equipo | Problema, segmentos y propuesta PlantSync |
-| 00:01:00–00:02:30 | Equipo | Evolución del diseño a la implementación; arquitectura y contratos |
-| 00:02:30–00:04:00 | Equipo | Qué funcionó, fallos encontrados y límites de la evidencia |
-| 00:04:00–00:05:00 | Equipo | Acuerdos de mejora para Sprint 2 y organización del trabajo |
-| 00:05:00–00:06:00 | Rodrigo Alaya Cabrera | Aporte personal y evidencia seleccionada |
-| 00:06:00–00:07:00 | Carlos Andrés Coca Lavado | Aporte personal y evidencia seleccionada |
-| 00:07:00–00:08:00 | Jocelyn Damaly Almerco Rojas | Aporte personal y evidencia seleccionada |
-| 00:08:00–00:09:00 | Ivan Jeanpierre La Madrid Lozano | Aporte personal y evidencia seleccionada |
-| 00:09:00–00:10:00 | Diego Sebastian Zuñiga Murillo | Aporte personal y evidencia seleccionada |
-
 # Bibliografía
+
+n8n. (s. f.). *Schedule Trigger*. https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/
+
+n8n. (s. f.). *HTTP Request*. https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/
+
+n8n. (s. f.). *Error handling*. https://docs.n8n.io/flow-logic/error-handling/
+
+NaturaTech. (2026). *NaturaTech-mobile-app* [Código fuente]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-mobile-app
+
+NaturaTech. (2026). *NaturaTech-landing-page* [Código fuente]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-landing-page
 
 Cervantes, H., & Kazman, R. (2016). *Designing software architectures: A practical approach*. Addison-Wesley Professional. https://www.informit.com/store/designing-software-architectures-a-practical-approach-9780134390857
 
@@ -6759,7 +5539,32 @@ NaturaTech. (2026). *NaturaTech-web-app* [Código fuente]. https://github.com/1A
 
 NaturaTech. (2026). *NaturaTech-web-service* [Código fuente]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-service
 
-Las fuentes del dominio botánico requieren incorporarse junto con las recomendaciones concretas que respalden. En este corte no se afirma exactitud diagnóstica ni se presentan resultados ambientales como hechos medidos.
+Las referencias técnicas sustentan el diseño y las herramientas utilizadas. Las respuestas del proveedor de IA se documentan como orientación; no se presentan como evidencia científica de precisión diagnóstica ni de resultados ambientales.
 
 # Anexos
 
+## Anexo A: Procedencia de evidencia TF1
+
+| Producto | Repositorio | Referencia del estado local revisado |
+|---|---|---|
+| Web | [NaturaTech-web-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-app) | HEAD `b16c301`; 108 pruebas, tipos y build ejecutados el 29/11/2026 |
+| Backend | [NaturaTech-web-service](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-service) | HEAD `f645717`; Maven verify, Surefire, JaCoCo y revisión de código, contrato y simulador |
+| Móvil | [NaturaTech-mobile-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-mobile-app) | HEAD `dada009`; diez pruebas Flutter ejecutadas y APK debug existente |
+| Landing | [NaturaTech-landing-page](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-landing-page) | HEAD `98da470`; HTML, JavaScript, formularios e iframe del producto |
+
+Los identificadores corresponden al historial local, no a una comprobación del commit desplegado. Los resultados ejecutados durante esta revisión se distinguen de los logs históricos y de las descripciones de los README de los proyectos.
+
+## Anexo B: Evidencias de entrega que requieren cierre
+
+| Requisito | Evidencia disponible | Evidencia adicional necesaria |
+|---|---|---|
+| Tecnologías emergentes y n8n | Apartado 4.1.1 con aplicación, justificación y límites | No se exige implementar n8n según la comunicación docente |
+| Sprint 2 | Secciones 7.2.2.1–7.2.2.8, commits y verificación web, backend y Flutter | Acta y tablero reales si se utilizaron; aceptación y reparto del trabajo |
+| Despliegue final | Configuraciones, URLs de referencia y APK debug | Commit publicado por producto y demostración reproducible |
+| Integraciones emergentes | Adaptadores, interfaces, simulador y prueba EVM local | Evidencia real de Gemini, ciclo IoT y firma/emisión en Sepolia según el alcance mostrado |
+| Entrevistas | Registros, capturas y enlaces aportados en 7.3.2 | Contrastar grabaciones y vincular hallazgos con mejoras; no inventar métricas |
+| Videos | Enlaces Stream y video del producto referenciado en landing | Comprobar acceso, duración y requisitos del enunciado; verificar video del equipo |
+| Student Outcome y colaboración | Tabla existente e historial de los repositorios | Acciones TF1 por integrante respaldadas por commits, artefactos o intervenciones reales |
+| Artefactos complementarios | Informe Markdown y código de los productos | Exportación PDF, presentación, informe de participación y archivos audiovisuales solicitados |
+
+Este cuadro delimita la documentación completada y los materiales que dependen de registros o demostraciones del equipo. No declara cumplidos requisitos cuya evidencia aún no se ha contrastado.
