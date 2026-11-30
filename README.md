@@ -355,53 +355,67 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
     </thead>
     <tbody>
         <tr>
-            <td>Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerarquicos, en el marco del desarrollo de un proyecto en ingeniería.</td>
+            <td>Comunico oralmente mis ideas y resultados con objetividad a personas de distintas especialidades y niveles, en el marco del proyecto de ingeniería.</td>
             <td>
                 <b>AV1:</b><br><br>
-                <b>Rodrigo Alaya Cabrera:</b> Conduje entrevistas con usuarios potenciales durante la fase de Needfinding, adaptando mi lenguaje para evitar tecnicismos y lograr extraer información objetiva sobre sus necesidades reales en el cuidado de plantas. Además, expuse mis ideas en las reuniones de equipo para definir el Startup Profile y el Lean UX.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Participé en las reuniones del equipo, realicé entrevistas y analicé sus resultados para identificar necesidades de los usuarios. También propuse la idea de incorporar una cámara que ayude a reconocer posibles enfermedades en las plantas.<br><br>
-                <b>Coca Lavado, Carlos Andrés:</b> Contribuí en la reunión para la definición de la linea evolutiva del proyecto y los segmentos objetivos que se evaluaran<br><br>
-                <b>Diego Zuñiga Murillo:</b> Realice las pruebas del trabajo y los analisis de entrevistas para la correcta identificacion de nuestros segmentos objetivo. Y<br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Presenté la propuesta PlantSync y expliqué las decisiones iniciales que guiaron el trabajo. También establecí la base del informe y expuse cómo se organizaba el proyecto.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Compartí con el equipo las ideas y observaciones que aporté al informe, procurando explicar su relación con las necesidades de los usuarios.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Expliqué las ideas y aportes que incorporé al informe y participé en el intercambio de propuestas del equipo.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Comuniqué al equipo mis aportes al informe y expliqué los puntos que ayudé a organizar y documentar.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Expliqué las contribuciones que realicé al informe y coordiné con el equipo la forma de presentarlas.<br><br>
                 <b>TB1:</b><br><br>
-                <b>Rodrigo Alaya Cabrera:</b> Sustenté oralmente las decisiones de diseño a nivel estratégico (Domain-Driven Design) y la arquitectura de software del sistema IoT. Expliqué la interacción entre los sensores, la IA y la aplicación de manera clara, adaptando el nivel de profundidad técnica para asegurar la comprensión tanto de desarrolladores como de evaluadores.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Participé en las reuniones de revisión del proyecto y compartí la propuesta de usar la cámara del dispositivo móvil para analizar las plantas y detectar posibles enfermedades, explicando cómo esta capacidad podría apoyar a los usuarios.<br><br>
-                <b>Coca Lavado, Carlos Andrés:</b> Contribuí activamente en las reuniones de revisión del proyecto, Realize las el analisis de la arquitecutra de la solución. Definición de segmentos objetivos y Startup Profile<br><br>
-                              <b>Diego Zuñiga Murillo:</b>Sustenté oralmente los diagramas de componentes y el diseño a nivel de código de los Bounded Contexts de CareScheduling e IoT Management. Expliqué ante el comité evaluador cómo se procesa en tiempo real la telemetría de los sensores y la lógica de programación de riegos, traduciendo conceptos de arquitectura orientada a dominios a un lenguaje claro para todos los asistentes.<br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Expliqué la aplicación completa que desarrollé individualmente y su relación con los requisitos y el diseño documentados en el informe.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Presenté los apartados del informe en los que colaboré y expliqué cómo apoyaban la comprensión de la solución. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Expliqué el contenido del informe que ayudé a preparar y cómo se relacionaba con la propuesta PlantSync. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Comuniqué los aportes que realicé al informe y expliqué su relación con el proyecto. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Expliqué las partes del informe en las que colaboré. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
                 <b>AV2:</b><br><br>
-                <b>- :</b><br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Expliqué los avances de la aplicación que desarrollé y cómo la documentación permitía entender sus componentes y su funcionamiento.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Comuniqué los avances y ajustes del informe en los que colaboré, usando los términos del proyecto para que el equipo pudiera revisarlos.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Expliqué los aportes que incorporé al informe y atendí las observaciones del equipo durante su revisión.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Presenté los cambios del informe en los que participé y expliqué su relación con los demás contenidos.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Compartí con el equipo el estado de mi colaboración documental y las observaciones que ayudé a integrar.<br><br>
                 <b>TB2:</b><br><br>
-                <b>- :</b><br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Expliqué el estado de la aplicación y la base del informe, distinguiendo lo implementado de lo que quedaba pendiente de validar.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Expliqué los apartados del informe en los que colaboré y distinguí la evidencia disponible de los aspectos pendientes.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Presenté mis aportes al informe y expliqué cómo contribuían a comunicar el estado del proyecto.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Comuniqué los cambios documentales en los que colaboré y expliqué la información que aún requería verificación.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Expliqué mi colaboración en el informe y la importancia de mantener claras las evidencias y los pendientes.
             </td>
             <td>
-                <b>AV1:</b> La comunicación oral adaptativa durante las entrevistas tempranas fue fundamental para identificar con precisión los "pain points" de los usuarios, lo que permitió validar nuestras hipótesis iniciales de negocio sin sesgar las respuestas.<br><br>
-                <b>TB1:</b> Exponer de manera estructurada los diagramas arquitectónicos y modelos de dominio garantizó que los lineamientos técnicos del proyecto PlantSync fueran comprendidos por todas las partes interesadas, demostrando dominio del tema y claridad expositiva.<br><br>
-                <b>AV2:</b><br><br>
-                <b>TB2:</b><br><br>
+                <b>Conclusión:</b> Concluimos que explicar el proyecto con claridad requiere relacionar la aplicación con los requisitos y el informe, y diferenciar lo implementado de lo que aún debe comprobarse. Reconozco el desarrollo individual de la aplicación por parte de Rodrigo y la colaboración documental del resto del equipo.
             </td>
         </tr>
         <tr>
-            <td>Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerarquicos, en el marco del desarrollo de un proyecto en ingeniería de Software </td>
+            <td>Comunico por escrito mis ideas y resultados con objetividad a personas de distintas especialidades y niveles, en el marco del proyecto de ingeniería de software.</td>
             <td>
                 <b>AV1:</b><br><br>
-                <b>Rodrigo Alaya Cabrera:</b> Redacté de forma estructurada los artefactos del Lean UX Process, perfiles de usuario (User Personas) y el registro analítico de entrevistas, asegurando que la información plasmada sea objetiva y fácilmente digerible para cualquier stakeholder del negocio o miembro del equipo.<br><br>
-                 <b>Jocelyn Damaly Almerco Rojas:</b> Organicé y analicé la información obtenida en las entrevistas de AV1, identificando hallazgos sobre las necesidades de los usuarios y comunicándolos de forma clara para apoyar el análisis del proyecto.<br><br>
-                 <b>Coca Lavado, Carlos Andrés:</b> Desarrolle correctamente las entrevistas en las que participe para la recopilación de datos brindados por nuestros usuarios<br><br>
-                               <b>Zúñiga Murillo Diego Sebastian:</b> Redacté el documento de Ubiquitous Language (Lenguaje Ubicuo) y estructuré la sección de análisis competitivo, estableciendo una terminología técnica común y unificada que permitió al equipo alinear los conceptos del dominio del negocio desde las primeras etapas del proyecto.<br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Redacté la base del informe y organicé su estructura inicial. Además, desarrollé individualmente la aplicación; documenté la solución para que sus objetivos y componentes pudieran comprenderse.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la redacción y revisión del informe, aportando contenido y ajustes coordinados con el equipo. No desarrollé la aplicación.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Colaboré en la elaboración y revisión del informe, aportando contenido y correcciones acordadas con el equipo. No desarrollé la aplicación.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Apoyé la redacción y organización del informe, revisando que mis aportes quedaran claros y relacionados con el proyecto. No desarrollé la aplicación.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Colaboré en la preparación y revisión del informe, coordinando mis aportes con el resto del equipo. No desarrollé la aplicación.<br><br>
                 <b>TB1:</b><br><br>
-                <b>Rodrigo Alaya Cabrera:</b> Elaboré y documenté la especificación de diseño táctico (Bounded Contexts), así como los diagramas a nivel de código y base de datos en el reporte oficial. Utilicé un lenguaje técnico estandarizado, formatos de tablas y notación UML/C4 para asegurar una lectura fluida y profesional.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Contribuí con la propuesta de incorporar análisis de imágenes para identificar posibles enfermedades en las plantas, comunicando su propósito y valor para el usuario como parte de las ideas consideradas para la solución PlantSync.<br><br>
-                <b>Coca Lavado, Carlos Andrés:</b> Participé en el apartado de mejorar nuestra solución movil/web para integrarla a las nuevas tecnologias emergentes y a su vez entregarle una nueva experiencia optima al usuario<br><br>
-                             <b>Zúñiga Murillo Diego Sebastian:</b> Redacté y documenté formalmente los resultados del EventStorming colaborativo, el descubrimiento de candidatos a contextos (Candidate Context Discovery) y los flujos de mensajes de dominio (Domain Message Flows). Utilicé un enfoque estructurado para plasmar cómo interactúan los microservicios, asegurando claridad técnica en el reporte para los evaluadores.<br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Documenté la aplicación que implementé y preparé la base de las secciones técnicas del informe para comunicar su estructura y funcionamiento.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Revisé y complementé el informe en las partes acordadas con el equipo, procurando que la información fuera comprensible y consistente. No desarrollé la aplicación.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Aporté redacción y revisión al informe, coordinando los cambios con el equipo para mantener una presentación coherente. No desarrollé la aplicación.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Colaboré en la organización y actualización del informe para facilitar la lectura de los contenidos del proyecto. No desarrollé la aplicación.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Apoyé la revisión y preparación del informe según las tareas coordinadas con el equipo. No desarrollé la aplicación.<br><br>
                 <b>AV2:</b><br><br>
-                <b>- :</b><br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Actualicé la documentación de la aplicación y mantuve la relación entre sus componentes y la base del informe.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la revisión y mejora de la redacción del informe, atendiendo las observaciones acordadas. No desarrollé la aplicación.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Revisé y complementé el informe con los aportes que coordiné con el equipo. No desarrollé la aplicación.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Apoyé la actualización y organización del informe para que sus secciones mantuvieran continuidad. No desarrollé la aplicación.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Colaboré en la revisión del informe y en la incorporación de ajustes coordinados. No desarrollé la aplicación.<br><br>
                 <b>TB2:</b><br><br>
-                <b>- :</b><br><br>
+                <b>Rodrigo Alaya Cabrera:</b> Integré la documentación de cierre de la aplicación y distinguí los resultados comprobados de los pendientes de validación.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la revisión y consolidación del informe, cuidando que las afirmaciones estuvieran respaldadas por la evidencia disponible. No desarrollé la aplicación.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Apoyé la revisión y consolidación del informe para comunicar con claridad el estado del proyecto. No desarrollé la aplicación.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Colaboré en la organización y actualización del informe, procurando mantener la coherencia entre sus secciones. No desarrollé la aplicación.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Contribuí a la revisión final del informe y a la incorporación de ajustes acordados. No desarrollé la aplicación.
             </td>
             <td>
-                <b>AV1:</b> Plasmar por escrito los hallazgos del análisis de requerimientos de manera ordenada facilitó la alineación de todo el equipo respecto a los objetivos del producto y características de los segmentos objetivo.<br><br>
-                <b>TB1:</b> La correcta y exhaustiva documentación de la arquitectura de software proporcionó una guía técnica sólida y sin ambigüedades, lo cual es esencial para que desarrolladores y diseñadores puedan implementar el sistema de manera coordinada.<br><br>
-                <b>AV2:</b><br><br>
-                <b>TB2:</b><br><br>
+                <b>Conclusión:</b> Concluimos que el informe permitió comunicar los objetivos, el diseño y el estado del proyecto a lectores técnicos y académicos. Rodrigo desarrolló la aplicación y estableció la base documental; los demás integrantes colaboramos en la preparación y revisión del informe. Esta distribución deja explícita la autoría de la implementación y reconoce el aporte documental del equipo.
             </td>
         </tr>
     </tbody>
@@ -443,6 +457,12 @@ Promovemos la ecología como prioridad, la innovación tecnológica como motor d
 
 El proyecto aborda la organización del cuidado de plantas domésticas. Las entrevistas registradas en el capítulo II describen necesidades de orientación, recordatorios y consulta de condiciones de la planta. Para una persona principiante, el problema es comprender qué cuidado realizar y mantener una rutina. Para una persona con experiencia, se añade la necesidad de organizar varias plantas y consultar información sin depender de registros dispersos.
 
+
+
+
+**Tabla N°1**
+*Antecedentes y problemática*
+
 | Dimensión 5W+2H | Delimitación de PlantSync |
 |---|---|
 | Who — quién | Personas principiantes y experimentadas en el cuidado doméstico de plantas; sus perfiles se desarrollan en 1.3 y 2.3 |
@@ -452,6 +472,15 @@ El proyecto aborda la organización del cuidado de plantas domésticas. Las entr
 | Why — por qué | El registro manual y las consultas aisladas separan información que el cuidador necesita revisar conjuntamente |
 | How — cómo se aborda | Landing de presentación, web y móvil conectados con una API que administra plantas, tareas, telemetría, orientación y recompensas |
 | How much — alcance cuantificable | Cuatro proyectos de producto revisados y cinco integrantes identificados en la carátula; no se cuenta con una medición longitudinal de supervivencia, ahorro de agua o retorno económico |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 La solución implementada concentra identidad, propiedad y reglas en una API Spring Boot. Vue y Flutter proporcionan los recorridos de gestión, mientras que la landing presenta el producto. El análisis fotográfico y el asistente consumen Gemini desde el servidor; el simulador IoT permite representar lecturas y recibos; el módulo de recompensas incorpora firma de billetera y emisión de medallas en Sepolia según su configuración.
 
@@ -518,9 +547,24 @@ Creemos que la implementación de un sistema de recompensas basado en Web3 y Sma
 #### 1.2.2.4. Lean UX Canvas
 
 
+
+
+**Figura N°1**
+*Lean UX Canvas*
+
 <p align="center">
+
     <img src="Images/canvas/leanux.png" alt="leanux" width="850px" height="450px"/>
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 [Enlace al tablero en Miro](https://miro.com/app/board/uXjVHfgR13k=/?share_link_id=679214059458)
 
@@ -568,6 +612,12 @@ Personas con amplia experiencia y colecciones botánicas que buscan optimizar el
 En la presente sección se analizaron a los principales competidores que representan el liderazgo actual en software de cuidado botánico e integración básica de hardware. El análisis permite identificar la brecha tecnológica que NaturaTech cubrirá mediante la implementación de tecnologías emergentes (Visión Computacional, Agentes Autónomos de IA integrados con IoT, y Smart Contracts sobre Web3), estableciendo una propuesta de valor única en el mercado y cumpliendo con los requerimientos de una arquitectura moderna y distribuida.
 
 ### 2.1.1. Análisis competitivo
+
+
+
+
+**Tabla N°2**
+*Análisis competitivo: Competitive Analysis Landscape*
 
 <table>
   <tr>
@@ -673,6 +723,15 @@ En la presente sección se analizaron a los principales competidores que represe
     <td>Migración de usuarios hacia apps basadas en datos reales.</td>
   </tr>
 </table>
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
@@ -822,6 +881,12 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
 
 <h4>Principiantes cuidadores de plantas:</h4>
 
+
+
+
+**Tabla N°3**
+*Principiantes cuidadores de plantas*
+
 <table cellpadding="8" cellspacing="0">
   <tbody>
     <tr>
@@ -859,7 +924,22 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 <br>
+
+
+
+
+**Tabla N°4**
+*Principiantes cuidadores de plantas*
 
 <table cellpadding="8" cellspacing="0">
   <tbody>
@@ -898,7 +978,22 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 <br>
+
+
+
+
+**Tabla N°5**
+*Principiantes cuidadores de plantas*
 
 <table cellpadding="8" cellspacing="0">
   <tbody>
@@ -937,11 +1032,26 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 
 <br>
 
 
 <h4>Expertos cuidadores de plantas:</h4>
+
+
+
+
+**Tabla N°6**
+*Expertos cuidadores de plantas*
 
 <table cellpadding="8" cellspacing="0">
   <tbody>
@@ -980,7 +1090,22 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 <br>
+
+
+
+
+**Tabla N°7**
+*Expertos cuidadores de plantas*
 
 <table cellpadding="8" cellspacing="0">
   <tbody>
@@ -1019,7 +1144,22 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 <br>
+
+
+
+
+**Tabla N°8**
+*Expertos cuidadores de plantas*
 
 <table cellpadding="8" cellspacing="0">
   <tbody>
@@ -1058,6 +1198,15 @@ Se han realizado las entrevistas de acuerdo al diseño de preguntas. Se puede vi
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 <br>
 
 <div style="break-after: page;"></div>
@@ -1071,6 +1220,12 @@ Los entrevistados Marcelo Barrientos Quispe, Marcelo Barrientos y Marcia Melgare
 
 Los entrevistados muestran interés por herramientas tecnológicas que simplifiquen estas tareas. Destacan principalmente el uso de inteligencia artificial para identificar plantas o diagnosticar problemas mediante fotografías, así como la posibilidad de recibir recomendaciones claras sin tener que buscar información en distintas fuentes. También existe interés en funciones relacionadas con sensores, automatización del riego y control remoto. En algunos casos, la gamificación mediante recompensas digitales podría ayudar a crear mayor constancia y convertir el cuidado de las plantas en una actividad más entretenida.
 
+
+
+
+**Tabla N°9**
+*Análisis de entrevistas*
+
 | **Característica** | **Frecuencia (n/3)** | **Porcentaje** | **Entrevistas relacionadas** |
 | --- | :---: | :---: | --- |
 | Necesidad de orientación para el cuidado de plantas | 3/3 | **100%** | 1(Marcelo Barrientos Quispe), 2(Marcelo Barrientos), 3(Marcia Melgarejo) |
@@ -1082,11 +1237,26 @@ Los entrevistados muestran interés por herramientas tecnológicas que simplifiq
 | Interés en gamificación o recompensas digitales | 1/3 | 33% | 3 |
 | Disposición a adquirir hardware o pagar por el servicio | 1/3 | 33% | 3 |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 **Segmento 2: Expertos cuidadores de plantas**
 
 Los entrevistados Henry Díaz Gutiérrez, Marllely Arias Segil y Dione Ostos Guillén cuentan con mayor experiencia en el cuidado de plantas y poseen conocimientos adquiridos mediante la práctica. Sin embargo, todavía enfrentan dificultades para identificar correctamente enfermedades, plagas, hongos o deficiencias, debido a que distintos problemas pueden presentar síntomas similares. Además, algunos realizan el seguimiento de sus plantas de manera manual, mediante observación directa de las hojas, la humedad del suelo o recordando cuándo realizaron determinadas actividades.
 
 En este segmento existe un interés considerable por utilizar inteligencia artificial como apoyo para reconocer especies, diagnosticar enfermedades mediante fotografías y recibir recomendaciones más precisas. También valoran funciones relacionadas con el clima, alertas de riego, fertilización y automatización mediante IoT. Aunque existe disposición a delegar algunas tareas al sistema, Henry y Marllely prefieren mantener cierto nivel de supervisión antes de permitir que la aplicación tome decisiones completamente autónomas. Asimismo, los tres entrevistados muestran disposición a pagar si la solución ofrece beneficios reales y mantiene un precio accesible.
+
+
+
+
+**Tabla N°10**
+*Análisis de entrevistas*
 
 | **Característica** | **Frecuencia (n/3)** | **Porcentaje** | **Entrevistas relacionadas** |
 | --- | :---: | :---: | --- |
@@ -1098,6 +1268,15 @@ En este segmento existe un interés considerable por utilizar inteligencia artif
 | Dificultad para identificar la causa exacta de problemas en las plantas | 2/3 | 67% | 4, 5 |
 | Preferencia por supervisar las decisiones automáticas del sistema | 2/3 | 67% | 4, 5 |
 | Interés en gamificación, medallas o Eco-Tokens | 2/3 | 67% | 4, 5 |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Ambos segmentos muestran interés en utilizar tecnología para facilitar el cuidado de plantas, especialmente mediante inteligencia artificial, reconocimiento mediante fotografías y automatización. Sin embargo, sus necesidades presentan algunas diferencias. Los principiantes requieren principalmente orientación, simplicidad y apoyo para saber qué hacer ante un problema, mientras que los usuarios con mayor experiencia buscan herramientas que complementen sus conocimientos, automaticen tareas repetitivas y les proporcionen información más precisa.
 
@@ -1112,18 +1291,54 @@ Después de realizar las entrevistas y detectar los problemas, necesidades y exp
 Para desarrollar estos artefactos se consideraron factores como edad, ocupación, ubicación, intereses y frustraciones de los entrevistados. Estos perfiles reflejan usuarios reales que desean incorporar plantas en su rutina diaria, pero requieren orientación clara y soluciones acordes a su estilo de vida. A continuación, se presentan los User Persona definidos.
 
 #### User Persona: Interesados en comenzar a cuidar plantas
+
+
+**Figura N°2**
+*user persona1*
+
 <p align="center">
+
   <img src="Images/cap2/user-persona1.jpg" alt="user-persona1" width="100%" />
+
+
 </p>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
 #### User Persona: Personas con experiencia en el cuidado de plantas
+
+
+**Figura N°3**
+*user persona2*
+
 <p align="center">
+
   <img src="Images/cap2/user-persona2.jpg" alt="user-persona2" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ### 2.3.2. User Task Matrix
 
 En esta sección se construye la User Task Matrix considerando los dos segmentos definidos y vinculados a los User Persona. Se analizan perfiles como estudiantes universitarios que buscan adquirir experiencia y gerentes interesados en incorporar talento joven para sus proyectos.
+
+
+
+
+**Tabla N°11**
+*User Task Matrix: Tarea*
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; text-align: center; width: 100%;">
   <thead>
@@ -1213,6 +1428,15 @@ En esta sección se construye la User Task Matrix considerando los dos segmentos
   </tbody>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 A partir de esta matriz se pueden extraer las siguientes conclusiones sobre las actividades de los User Persona:
 
 - Para el usuario con experiencia, las tareas más relevantes son evaluar la salud de sus plantas y llevar un registro de los cuidados. En contraste, el usuario principiante se enfoca más en aprender y en encontrar herramientas digitales de apoyo.
@@ -1226,30 +1450,96 @@ A partir de esta matriz se pueden extraer las siguientes conclusiones sobre las 
 <h4>Segmento 1 — Principiante cuidador de plantas</h4>
 
 A continuación se presenta el mapa de empatía correspondiente al segmento de principiantes, representado por Alejandro Flores, joven de 20 años de Chorrillos, Lima, quien se inició en el cuidado de plantas en 2025 sin conocimientos previos ni herramientas de apoyo.
+
+
+**Figura N°4**
+*Empathy Mapping 1*
+
 <p align="center">
+
   <img src="https://i.imgur.com/w0RteIM.png" alt="Empathy Mapping 1" width="800" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Segmento 2 — Experto cuidador de plantas</h4>
 A continuación se presenta el mapa de empatía correspondiente al segmento de expertos, representado por Leonor Gonzales, cuidadora de 60 años de San Miguel, Lima, con más de 6 años de experiencia en jardinería doméstica y una amplia colección de plantas que gestiona sin ningún sistema de registro formal.
+
+
+**Figura N°5**
+*Empathy Mapping 2*
+
 <p align="center">
+
   <img src="https://i.imgur.com/xSP5NY3.png" alt="Empathy Mapping 2" width="800" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <div style="page-break-before: always;"></div>
 
 
 #### 2.3.4. As-is Scenario Mapping
 
 Segmento 1: José Avedaño
+
+
+
+**Figura N°6**
+*AS IS SEGMENTO 1*
+
 ![AS IS SEGMENTO 1](https://imgur.com/6FZnUb2.jpg)
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
 Segmento 2: Mariana Mendoza
+
+
+
+**Figura N°7**
+*AS IS SEGMENTO 2*
+
 ![AS IS SEGMENTO 2](https://imgur.com/Uqkp5xK.jpg)
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 
 ## 2.4. Ubiquitous Language
 
 El glosario fija el significado de los conceptos de cuidado utilizados en requisitos e implementación. Las denominaciones se presentan en inglés y español para facilitar su relación con el código.
+
+
+
+
+**Tabla N°12**
+*Ubiquitous Language*
 
 | Término | Definición en PlantSync | Ejemplo |
 |---|---|---|
@@ -1266,6 +1556,15 @@ El glosario fija el significado de los conceptos de cuidado utilizados en requis
 | Green badge — medalla verde | Reconocimiento digital representado por GreenBadge en la red de pruebas Sepolia cuando la emisión está habilitada | Consultar la confirmación de una medalla |
 | Verified wallet — billetera verificada | Dirección vinculada a la cuenta después de un desafío de firma | Verificar la dirección desde la web con Rabby |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 La expresión Eco-Token aparece en artefactos iniciales y preguntas de entrevista como idea de gamificación. La implementación final revisada utiliza medallas GreenBadge; no existe una economía de tokens fungibles ni un canje comercial acreditado.
 
 # Capítulo III: Requirements Specification
@@ -1276,6 +1575,12 @@ El escenario To-Be organiza la experiencia habilitada por los clientes implement
 
 **Segmento principiante — primera planta y primer cuidado**
 
+
+
+
+**Tabla N°13**
+*To Be Scenario Mapping*
+
 | Fila / fase | Conocer el producto | Crear la cuenta y la planta | Organizar un cuidado | Consultar orientación | Revisar el progreso |
 |---|---|---|---|---|---|
 | Doing | Recorre producto, funciones y video de la landing | Se registra, inicia sesión y completa los datos de una planta | Crea una tarea con acción, fecha y notas | Selecciona una foto o consulta al asistente con contexto de planta | Consulta tareas y registra la finalización de un cuidado |
@@ -1284,7 +1589,22 @@ El escenario To-Be organiza la experiencia habilitada por los clientes implement
 | Cambio frente al As-Is | Presentación unificada | Ficha persistida en una cuenta | Fecha y tarea explícitas | Orientación dentro del flujo de gestión | Historial consultable |
 | Soporte implementado | Landing HTML y acceso web | IAM, Profiles y PlantProfiles | Task y clientes web/Flutter | intelligence, análisis y conversación | Consultas de tareas e historial |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 **Segmento experimentado — colección, datos y acciones supervisadas**
+
+
+
+
+**Tabla N°14**
+*To Be Scenario Mapping*
 
 | Fila / fase | Localizar una planta | Asociar un dispositivo | Consultar condiciones | Decidir un cuidado | Revisar trazabilidad |
 |---|---|---|---|---|---|
@@ -1293,6 +1613,15 @@ El escenario To-Be organiza la experiencia habilitada por los clientes implement
 | Feeling — objetivo de diseño | Orden en la colección | Confianza en la asociación | Claridad para decidir | Control de la intervención | Confianza sustentada en estados visibles |
 | Cambio frente al As-Is | Información agrupada por planta | Identidad del nodo persistida | Lecturas consultables | Confirmación y reglas del servidor | Seguimiento de tareas, comandos y retos |
 | Soporte implementado | Clientes web y móvil | iot y ResourceAccess | SensorReading y consultas | AgentService y Task | Propuestas, recibos y rewards |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Los recorridos de IA, actuadores y recompensas dependen de las capacidades habilitadas por la API. El simulador representa el dispositivo en el alcance revisado. La experiencia no presupone hardware físico, suscripciones de correo ni firma nativa de billetera en Flutter.
 
@@ -1311,6 +1640,12 @@ flowchart LR
 ```
 
 ## 3.2. User Stories
+
+
+
+
+**Tabla N°15**
+*User Stories*
 
 <table border="1">
   <tbody>
@@ -1995,11 +2330,26 @@ flowchart LR
     </tr>
   </tbody>
 </table>
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 <div style="page-break-before: always;"></div>
 
 ### 3.2.1. Technical Stories del contrato implementado
 
 Estas historias documentan responsabilidades del backend que no dependen de una pantalla específica. Sus identificadores organizan el contrato de cierre y no se presentan como tickets históricos ni incorporan estimaciones retrospectivas.
+
+
+
+
+**Tabla N°16**
+*Technical Stories del contrato implementado*
 
 | ID | Título | Descripción | Criterios de aceptación | Relación |
 |---|---|---|---|---|
@@ -2010,11 +2360,35 @@ Estas historias documentan responsabilidades del backend que no dependen de una 
 | TS05 | Verificación de billetera | Como Developer, quiero verificar un desafío de firma para asociar una dirección con su propietario | Given un desafío vencido o consumido, When se intenta verificar, Then se rechaza su reutilización | US49, US50 |
 | TS06 | Migraciones reproducibles | Como Developer, quiero versionar el esquema para separar cambios de datos y despliegue | Given una base compatible con la versión, When inicia el perfil MySQL, Then Flyway aplica sus migraciones y Hibernate valida el esquema según configuración | Persistencia transversal |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 ## 3.3. Impact Mapping
 
+
+
+**Figura N°8**
+*impact mapping*
+
 <p align="center">
+
   <img src="Images/cap3/Impact-Mapping_Novato.png" alt="impact mapping" width="80%">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <p align="center">
   Impact Mapping 1 - Elaboración propia
@@ -2023,9 +2397,24 @@ Estas historias documentan responsabilidades del backend que no dependen de una 
 <br>
 
 
+
+
+**Figura N°9**
+*impact mapping*
+
 <p align="center">
+
   <img src="Images/cap3/Impact-Mapping_Experto.png" alt="impact mapping" width="80%">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <p align="center">
   Impact Mapping 2 - Elaboración propia
@@ -2035,6 +2424,12 @@ Estas historias documentan responsabilidades del backend que no dependen de una 
 <div style="page-break-before: always;"></div>
 
 ## 3.4. Product Backlog
+
+
+
+
+**Tabla N°17**
+*Product Backlog*
 
 | # Orden | User Story Id | Título | Descripción | Story Points (1 / 2 / 3 / 5 / 8) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2089,8 +2484,23 @@ Estas historias documentan responsabilidades del backend que no dependen de una 
 | 49 | US49 | Emisión de medallas GreenBadge en Sepolia | Como usuario constante, quiero reclamar una medalla para mi billetera verificada cuando mi reto sea elegible, para conservar un reconocimiento digital de cuidado. | 8 |
 | 50 | US50 | Consulta de billetera y medallas | Como usuario, quiero consultar mi billetera vinculada y el estado de mis retos y medallas, para seguir mis logros. | 3 |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 
 **Trazabilidad del backlog al cierre.** Las estimaciones anteriores pertenecen al backlog del informe y no miden trabajo terminado. Las historias US10, US45 y US47–US50 se ajustan al contrato final: IA en servidor, avisos locales, análisis orientativo, acciones supervisadas y medallas reclamables. No se convierten en resultados las ideas de tienda móvil, cobro, asignación automática por especie o hardware que no estén acreditadas.
+
+
+
+
+**Tabla N°18**
+*Product Backlog*
 
 | Grupo de historias | Evidencia en productos | Delimitación de cumplimiento |
 |---|---|---|
@@ -2104,10 +2514,34 @@ Estas historias documentan responsabilidades del backend que no dependen de una 
 | Recompensas: US49, US50 | rewards, GreenBadge, firma web y consulta móvil | Sepolia es testnet; las pruebas locales no acreditan treinta días ni una emisión pública |
 | Tema visual: US17 | Store de tema web y AppTheme Flutter | Se acredita código y pruebas concretas, no una auditoría visual de todos los componentes |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 
 <br>
 
+
+
+
+**Figura N°10**
+*Product Backlog*
+
 <img src="Images/cap3/Product_Backlog.png" alt = "impact-mapping" width="100%">
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 <p align="center">
   Product Backlog - Elaboración propia
@@ -2130,6 +2564,12 @@ En PlantSync, este propósito se materializa en un backend REST desarrollado con
 
 Las tecnologías se incorporan a procesos concretos del cuidado de plantas. Su aporte se explica a continuación junto con el alcance que puede sustentarse en los repositorios revisados al 29/11/2026.
 
+
+
+
+**Tabla N°19**
+*Design Purpose*
+
 | Tecnología / capacidad | Aplicación en PlantSync | Aporte al problema y decisión de diseño | Evidencia y alcance |
 |---|---|---|---|
 | Inteligencia artificial generativa y análisis de imágenes | El módulo `intelligence` recibe fotografías para análisis asíncrono y gestiona conversaciones contextualizadas por planta. La web y Flutter permiten enviar imágenes, consultar estados e historial e interactuar con el asistente. | Convierte una fotografía o consulta en orientación de cuidado. Separar la integración del proveedor permite validar formatos, limitar solicitudes y comunicar resultados inconclusos o errores sin bloquear la gestión del jardín. | `AnalysisController`, `AnalysisService`, `AgentService` y `WorkspaceApi` móvil. Existe integración con Gemini en código; su disponibilidad y calidad de respuesta deben comprobarse con el proveedor real. Una recomendación no acredita un diagnóstico botánico exacto. |
@@ -2138,6 +2578,15 @@ Las tecnologías se incorporan a procesos concretos del cuidado de plantas. Su a
 | Web3 y contratos inteligentes | El módulo `rewards` vincula billeteras mediante desafíos de firma, gestiona retos y se integra con el contrato Solidity `GreenBadge` en Ethereum Sepolia. La web incorpora conexión con Rabby; Flutter consulta el estado y abre la web para verificar la billetera. | Representa un logro de cuidado mediante una medalla verificable. Las reglas de elegibilidad se evalúan en el backend; blockchain registra la emisión, no certifica por sí misma el estado biológico de la planta. | `WalletService`, `RewardService`, contrato y prueba EVM local. Sepolia es una red de pruebas. El código y la prueba local no demuestran una emisión pública ni treinta días de cuidado cumplidos. |
 | Servicios cloud como soporte de integración | Los proyectos contienen configuración para Netlify, Render y MySQL en Aiven. | Permiten que web y móvil consuman una API común y separan la distribución de los clientes de la persistencia y los proveedores. | Archivos de configuración y URLs de referencia. Cloud es el soporte de ejecución de las capacidades emergentes; una URL configurada no prueba la publicación del último commit. |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 El valor arquitectónico de esta combinación está en conectar información, orientación y seguimiento de cuidados con responsabilidades explícitas. La landing comunica la propuesta; los clientes presentan los recorridos; el backend autoriza y conserva el estado; los adaptadores conectan proveedores y dispositivos. No se atribuyen al producto ahorros de agua, mejoras de supervivencia o cambios de hábitos que no hayan sido medidos.
 
 **Apartado obligatorio: uso propuesto de n8n y justificación**
@@ -2145,6 +2594,12 @@ El valor arquitectónico de esta combinación está en conectar información, or
 Se propone utilizar **n8n para orquestar recordatorios de tareas de cuidado pendientes**. Este apartado describe cómo se incorporaría al proyecto; **n8n no está implementado ni desplegado en los repositorios revisados**. La propuesta satisface el requerimiento docente de identificar y justificar un proceso sin exigir su implementación.
 
 El proceso parte de una capacidad existente: PlantSync registra tareas asociadas a plantas y ofrece `GET /api/v1/tasks/pending?plantId={id}`. Este endpoint comprueba el acceso a la planta. n8n actuaría como consumidor de la API y coordinador de la comunicación; las tareas y su cumplimiento continuarían bajo la responsabilidad del backend. Su finalidad sería acercar al usuario los cuidados que requieren atención sin exigirle abrir continuamente la aplicación.
+
+
+
+
+**Tabla N°20**
+*Design Purpose*
 
 | Paso propuesto | Nodo / responsabilidad | Aplicación al proceso |
 |---|---|---|
@@ -2155,6 +2610,15 @@ El proceso parte de una capacidad existente: PlantSync registra tareas asociadas
 | 5. Notificar | Conector de correo configurado para el proyecto | Enviar un resumen de cuidados y un enlace a PlantSync únicamente a usuarios que hayan aceptado ese canal. El recordatorio no marcaría la tarea como completada. |
 | 6. Conservar trazabilidad | Registro de estado de entrega, por incorporar | Guardar identificador del envío, tarea y resultado para revisar fallos y resolver reintentos sin repetir comunicaciones ya confirmadas. |
 | 7. Tratar errores | Flujo de error con `Error Trigger` | Registrar fallos de ejecución y avisar al responsable operativo mediante el canal que se configure. |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ```mermaid
 flowchart LR
@@ -2180,6 +2644,12 @@ Los insumos reúnen funcionalidades relevantes, atributos de calidad y restricci
 
 #### 4.1.2.1. Primary Functionality (Primary User Stories)
 
+
+
+
+**Tabla N°21**
+*Primary Functionality (Primary User Stories)*
+
 | User Story ID | Título | Descripción / impacto arquitectónico | Criterios relevantes | Agrupación funcional |
 |---|---|---|---|---|
 | US14 / US13 | Registro e inicio de sesión | Establecen identidad común para web y móvil | Dada una cuenta válida, cuando se autentica, entonces accede a sus recursos; una solicitud sin sesión no accede a recursos privados | Identidad |
@@ -2190,9 +2660,24 @@ Los insumos reúnen funcionalidades relevantes, atributos de calidad y restricci
 | US32 / US33 | Riego y luz | Requieren validaciones y seguimiento de acciones | Dada una propuesta vigente, cuando el propietario confirma, entonces el servidor valida las condiciones antes de crear el comando | Acciones supervisadas |
 | US04 | Acceso desde landing | Conecta presentación pública con productos digitales | Dado el acceso habilitado, cuando el visitante sigue el enlace, entonces llega a PlantSync web | Descubrimiento |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 La selección reutiliza identificadores del capítulo III. La asignación automática de umbrales por especie incluida en US06 no se deduce del alta de una planta: el código actual conserva umbrales configurables. Las historias US49 y US50 corresponden a recompensas y su alcance se detalla en 5.8.
 
 #### 4.1.2.2. Quality Attribute Scenarios
+
+
+
+
+**Tabla N°22**
+*Quality Attribute Scenarios*
 
 | ID / atributo | Fuente | Estímulo | Artefacto | Entorno | Respuesta | Medida de aceptación |
 |---|---|---|---|---|---|---|
@@ -2204,7 +2689,22 @@ La selección reutiliza identificadores del capítulo III. La asignación autom�
 | QA06 Modificabilidad | Equipo | Ajusta modelo Gemini | Configuración / GeminiClient | Cambio de proveedor configurado | Encapsular parámetros fuera de las vistas | Sin claves de proveedor en los clientes; configuración del modelo en backend |
 | QA07 Trazabilidad | Nodo/simulador | Reporta recibo de comando | AgentDeviceController | Comando vigente | Actualizar su estado y permitir consulta | Identificador correlacionable; no equiparar entrega con ejecución |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 #### 4.1.2.3. Constraints
+
+
+
+
+**Tabla N°23**
+*Constraints*
 
 | Technical Story ID | Restricción | Descripción | Criterio de aceptación | Ámbito |
 |---|---|---|---|---|
@@ -2216,11 +2716,26 @@ La selección reutiliza identificadores del capítulo III. La asignación autom�
 | C06 | Alcance Web3 | Medallas en Sepolia y firma Rabby desde web | No describir tokens de valor económico ni firma nativa Flutter inexistente | Recompensas |
 | C07 | n8n documental | El docente exige identificar un uso, sin implementarlo | Justificación obligatoria en 4.1.1 con proceso, integración y límites | Informe |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 Los identificadores QA y C organizan este análisis documental; no se presentan como tickets históricos del equipo.
 
 ### 4.1.3. Architectural Drivers Backlog
 
 La prioridad se deriva del impacto sobre datos, acciones y continuidad de uso. No se afirma una sesión de Quality Attribute Workshop que no tenga acta disponible.
+
+
+
+
+**Tabla N°24**
+*Architectural Drivers Backlog*
 
 | Driver ID | Driver | Descripción | Importancia para stakeholders | Complejidad técnica |
 |---|---|---|---|---|
@@ -2233,9 +2748,24 @@ La prioridad se deriva del impacto sobre datos, acciones y continuidad de uso. N
 | AD07 | C06 | Vinculación de billetera y medallas verificables | Medium | High |
 | AD08 | C07 | Automatización de recordatorios justificada con n8n | High | Low para documentación; implementación fuera del alcance |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 ### 4.1.4. Architectural Design Decisions
 
 La implementación se apoya en un monolito modular y clientes separados. La evaluación siguiente explica las decisiones observables frente a alternativas; no convierte las alternativas en implementaciones del proyecto.
+
+
+
+
+**Tabla N°25**
+*Architectural Design Decisions*
 
 | Driver | Alternativa evaluada | Ventaja | Costo / limitación | Decisión observada |
 |---|---|---|---|---|
@@ -2249,6 +2779,15 @@ La implementación se apoya en un monolito modular y clientes separados. La eval
 | AD05 | Adaptador en servidor | Centraliza cuotas, formato y manejo de errores | El backend coordina la integración | Adoptado con GeminiClient |
 | AD07 | Registro exclusivamente local | Menor complejidad de operación | No produce medalla verificable en cadena | Se usa para progreso; emisión adicional en Sepolia |
 | AD08 | Orquestación externa n8n | Permite coordinar consultas y notificaciones | Requiere contrato de servicio y control de envíos | Propuesta documentada, sin implementación |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 4.1.5. Quality Attribute Scenario Refinements
 
@@ -2278,133 +2817,433 @@ __Paleta de colores aplicados a los post-its utilizados:__
 + 🟪 Lila: Policy (Regla de negocio: "Si pasa X, entonces haz Y").
 
 __Primer paso:__
+
+
+**Figura N°11**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso1.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 1 - Elaboración propia
 </p>
 
 __Segundo paso:__
+
+
+**Figura N°12**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso2.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 2 - Elaboración propia
 </p>
 
 __Tercer paso:__
+
+
+**Figura N°13**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso3.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 3 - Elaboración propia
 </p>
 
 __Cuarto paso:__
+
+
+**Figura N°14**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso4_1.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 4.1 - Elaboración propia
 </p>
+
+
+**Figura N°15**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso4_2.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 4.2 - Elaboración propia
 </p>
 
 __Quinto paso:__
+
+
+**Figura N°16**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso5_1.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 5.1 - Elaboración propia
 </p>
+
+
+**Figura N°17**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso5_2.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 5.2 - Elaboración propia
 </p>
+
+
+**Figura N°18**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso5_3.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 5.3 - Elaboración propia
 </p><p align="center">
+
+
+
+**Figura N°19**
+*EventStorming*
+
   <img src="Images/cap4/Miro/EventStorming-Paso5_4.jpeg">
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 </p>
 <p align="center">
   Event Storming 5.4 - Elaboración propia
 </p><p align="center">
+
+
+
+**Figura N°20**
+*EventStorming*
+
   <img src="Images/cap4/Miro/EventStorming-Paso5_5.jpeg">
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 </p>
 <p align="center">
   Event Storming 5.5 - Elaboración propia
 </p>
 
 __Sexto paso:__
+
+
+**Figura N°21**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso6_1.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 6.1 - Elaboración propia
 </p>
+
+
+**Figura N°22**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso6_2.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 6.2 - Elaboración propia
 </p>
+
+
+**Figura N°23**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso6_3.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 6.3 - Elaboración propia
 </p>
+
+
+**Figura N°24**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso6_4.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 6.4 - Elaboración propia
 </p>
+
+
+**Figura N°25**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso6_5.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 6.5 - Elaboración propia
 </p>
 
 __Séptimo paso:__
+
+
+**Figura N°26**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso7_1.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 7.1 - Elaboración propia
 </p>
+
+
+**Figura N°27**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso7_2.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 7.2 - Elaboración propia
 </p>
+
+
+**Figura N°28**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso7_3.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 7.3 - Elaboración propia
 </p>
+
+
+**Figura N°29**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso7_4.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 7.4 - Elaboración propia
 </p>
+
+
+**Figura N°30**
+*EventStorming*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/EventStorming-Paso7_5.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Event Storming 7.5 - Elaboración propia
 </p>
@@ -2414,41 +3253,116 @@ __Séptimo paso:__
 Después de completar la sesión de tormenta de eventos, se realizó un análisis detallado de los eventos detectados con la herramienta Miro para identificar los contextos candidatos más relevantes para el dominio. Este trabajo implicó reconocer patrones y relaciones entre eventos y crear flujos a partir de ellos. Como resultado, se organizaron una serie de eventos que correspondían a un mismo proceso dentro de la aplicación.
 
 __IoT Management context:__
+
+
+**Figura N°31**
+*Candidate Context Discovery*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/Candidate_IoT Management.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   IoT Management - Elaboración propia
 </p>
 
 __Profiles context:__
+
+
+**Figura N°32**
+*Candidate Context Discovery*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/Candidate_Profiles.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   Profiles - Elaboración propia
 </p>
 
 __PlantGuidance context:__
+
+
+**Figura N°33**
+*Candidate Context Discovery*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/Candidate_PlantGuidance.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   PlantGuidance - Elaboración propia
 </p>
 
 __PlantProfiles context:__
+
+
+**Figura N°34**
+*Candidate Context Discovery*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/Candidate_PlantProfiles.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   PlantProfiles - Elaboración propia
 </p>
 
 __IAM context:__
+
+
+**Figura N°35**
+*Candidate Context Discovery*
+
 <p align="center">
+
   <img src="Images/cap4/Miro/Candidate_IAM.jpeg">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 <p align="center">
   IAM - Elaboración propia
 </p>
@@ -2478,100 +3392,376 @@ Finalmente, utilizando la herramienta Miro, se realizó la división de estos bo
 En esta sección se desarrollan los Domain Message Flow Models para representar cómo fluyen los mensajes entre usuarios, sistemas externos y bounded contexts en los escenarios principales del sistema. Estos diagramas permiten visualizar la secuencia de commands, events y queries que ocurren durante cada proceso, facilitando la comprensión de las interacciones del dominio y validando que las responsabilidades de cada contexto estén correctamente definidas.
 
 <h4>Scenario: User Registration</h4>
+
+
+**Figura N°36**
+*user registration scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario1.png" alt="user registration scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: User Login</h4>
+
+
+**Figura N°37**
+*user login scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario2.png" alt="user login scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Registering a New Plant</h4>
+
+
+**Figura N°38**
+*registering a new plant scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario3.png" alt="registering a new plant scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Linking an IoT Device to a Plant</h4>
+
+
+**Figura N°39**
+*linking an iot device to a plant scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario4.png" alt="linking an iot device to a plant scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Receiving Temperature and Humidity Sensor Data</h4>
+
+
+**Figura N°40**
+*receiving temperature and humidity sensor data scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario5.png" alt="receiving temperature and humidity sensor data scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Generating Plant Alerts From Sensor Data</h4>
+
+
+**Figura N°41**
+*generating plant alerts from sensor data scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario6.png" alt="generating plant alerts from sensor data scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Activating an IoT Actuator Automatically</h4>
+
+
+**Figura N°42**
+*activating an iot actuator automatically scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario7.png" alt="activating an iot actuator automatically scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Viewing Plant Health Status</h4>
+
+
+**Figura N°43**
+*viewing plant health status scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario8.png" alt="viewing plant health status scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Scheduling a Plant Care Task</h4>
+
+
+**Figura N°44**
+*scheduling a plant care task scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario9.png" alt="scheduling a plant care task scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Getting Plant Care Guidance From RootBot (bot temporal name)</h4>
+
+
+**Figura N°45**
+*getting plant care guidance from rootbot scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario10.png" alt="getting plant care guidance from rootbot scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Scenario: Viewing Plant Care History</h4>
+
+
+**Figura N°46**
+*viewing plant care history scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario11.png" alt="viewing plant care history scenario" width="100%" />
+
+
 </p>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
 <h4>Scenario: Viewing Sensor History and Insights</h4>
+
+
+**Figura N°47**
+*viewing sensor history and insights scenario*
+
 <p align="center">
+
   <img src="Images/cap4/message_modeling/Scenario12.png" alt="viewing sensor history and insights scenario" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ### 4.2.4. Bounded Context Canvases
 
 En esta sección se desarrollan los Bounded Context Canvases correspondientes a los contextos identificados en la arquitectura del dominio. Cada canvas permite describir el propósito, responsabilidades, comunicaciones, lenguaje ubicuo, decisiones de negocio, supuestos, métricas y preguntas abiertas de un bounded context específico. De esta manera, se documenta con mayor detalle el rol que cumple cada contexto dentro del sistema y se facilita la validación de su diseño.
 
 <h4>IOT Management</h4>
+
+
+**Figura N°48**
+*iot management canvas*
+
 <p align="center">
+
   <img src="Images/cap4/canvas-context/bounded-context-canva1.png" alt="iot management canvas" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Plant Profile</h4>
+
+
+**Figura N°49**
+*plant profile canvas*
+
 <p align="center">
+
   <img src="Images/cap4/canvas-context/bounded-context-canva2.png" alt="plant profile canvas" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Care Scheduling</h4>
+
+
+**Figura N°50**
+*care scheduling canvas*
+
 <p align="center">
+
   <img src="Images/cap4/canvas-context/bounded-context-canva3.png" alt="care scheduling canvas" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Analytics</h4>
+
+
+**Figura N°51**
+*analytics canvas*
+
 <p align="center">
+
   <img src="Images/cap4/canvas-context/bounded-context-canva4.png" alt="analytics canvas" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>Plant Guidance</h4>
+
+
+**Figura N°52**
+*plant guidance canvas*
+
 <p align="center">
+
   <img src="Images/cap4/canvas-context/bounded-context-canva5.png" alt="plant guidance canvas" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4>IAM</h4>
+
+
+**Figura N°53**
+*iam canvas*
+
 <p align="center">
+
   <img src="Images/cap4/canvas-context/bounded-context-canva6.png" alt="iam canvas" width="100%" />
+
+
 </p>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
 **Síntesis de canvases alineada con la implementación final**
+
+
+
+
+**Tabla N°26**
+*IAM*
 
 | Contexto | Capacidades y modelo propios | Entradas / salidas | Dependencias y límite |
 |---|---|---|---|
@@ -2584,6 +3774,15 @@ En esta sección se desarrollan los Bounded Context Canvases correspondientes a 
 | PlantGuidance | Conversation, ActionProposal y AiQuota | Mensaje, propuesta, confirmación y recibos | Comparte intelligence; consulta planta/nodo y valida reglas |
 | EcoRewards | Reward, WalletBinding y WalletChallenge | Firma, inscripción, progreso y reclamación | Reglas del backend y SepoliaClient; no certifica salud botánica |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 ### 4.2.5. Context Mapping
 
 En esta sección se desarrolló un conjunto de context maps con el propósito de representar y analizar las relaciones existentes entre los bounded contexts que conforman el sistema. Con base en la información recopilada, se estudiaron diferentes alternativas de diseño, considerando los posibles cambios en la estructura del sistema al reorganizar, agrupar, dividir o mantener aisladas determinadas capabilities. Para este análisis se tomaron en cuenta distintos patrones de Domain-Driven Design, entre ellos Customer/Supplier, Conformist, Anti-corruption Layer y Shared Kernel. La evaluación de estas alternativas permitió determinar el enfoque más adecuado para organizar la arquitectura del dominio. A continuación, se detallan las opciones consideradas para Tavolo y se presenta la propuesta finalmente seleccionada.
@@ -2592,25 +3791,70 @@ En esta sección se desarrolló un conjunto de context maps con el propósito de
 
 En esta alternativa se mantienen los seis bounded contexts separados, con relaciones claramente definidas entre ellos. Esta opción permite una mejor separación de responsabilidades, ya que cada contexto se concentra en una funcionalidad específica del sistema, facilitando su comprensión y evolución. Como desventaja, implica una mayor cantidad de dependencias e interacciones entre contextos, lo que incrementa la complejidad de integración y sincronización.
 
+
+
+**Figura N°54**
+*1st option context mapping*
+
 <p align="center">
+
   <img src="Images/cap4/contex-mapping/context-mapping1.png" alt="1st option context mapping" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4> Opción 2: </h4>
 
 En esta alternativa se agrupan los bounded contexts PlantProfile y Care Scheduling en un solo contexto denominado Plant Management, debido a que ambos trabajan directamente sobre la gestión de plantas y sus cuidados programados. Esta opción reduce la cantidad de relaciones entre contextos y simplifica la coordinación entre el perfil de la planta y sus tareas de mantenimiento. Sin embargo, como desventaja, el nuevo contexto concentra más responsabilidades, mezclando la administración de información de la planta con la planificación de tareas, lo que podría dificultar su evolución independiente si el sistema crece.
 
+
+
+**Figura N°55**
+*1st option context mapping*
+
 <p align="center">
+
   <img src="Images/cap4/contex-mapping/context-mapping2.png" alt="1st option context mapping" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <h4> Opción 3: </h4>
 
 En esta alternativa se agrupan los bounded contexts IoT Management y Analytics en un solo contexto denominado IoT Operations, debido a que ambos trabajan directamente con la captura, procesamiento e interpretación de datos provenientes de sensores. Esta opción simplifica la comunicación entre el hardware y el análisis de datos, reduciendo dependencias internas del flujo IoT. Sin embargo, como desventaja, mezcla la gestión técnica de dispositivos con la generación de insights y alertas, lo que podría dificultar la evolución independiente de ambas capacidades si el sistema crece.
 
+
+
+**Figura N°56**
+*1st option context mapping*
+
 <p align="center">
+
   <img src="Images/cap4/contex-mapping/context-mapping3.png" alt="1st option context mapping" width="100%" />
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 La opción de separación funcional se conserva como base del diseño. En la implementación final, IAM, Profiles, PlantProfiles, CareScheduling e IoT se reconocen en paquetes propios; análisis y orientación se implementan conjuntamente en intelligence y las recompensas en rewards. Las capturas anteriores muestran alternativas del modelado estratégico, mientras que el siguiente mapa describe las dependencias observables en el backend actual. La separación es lógica dentro de una aplicación; no supone despliegues independientes.
 
@@ -2730,10 +3974,25 @@ Paquete de implementación: `com.plantsync.platform.iam`.
 
 Gestiona el registro, la autenticación y los roles. La billetera se administra en el módulo rewards y no forma parte del agregado User.
 
+
+
+
+**Tabla N°27**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `User` | Identidad con correo, contraseña protegida y roles. | `String email`; `String password`; `Set<Role> roles` | `addRole()`, `addRoles()`, `updateInformation()` |
 | `Role` | Rol del catálogo de autorización. | `Long id`; `Roles name` | `getStringName()` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Tipos de valor y enumeraciones del paquete: `Roles`.
 
@@ -2741,12 +4000,27 @@ Tipos de valor y enumeraciones del paquete: `Roles`.
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
+
+
+
+**Tabla N°28**
+*Interface Layer*
+
 | Controlador real | Mapeos declarados |
 |---|---|
 | `AuthenticationController` | BASE `/api/v1/authentication`; POST `/sign-in`; POST `/sign-up` |
 | `MeController` | BASE `/api/v1/me`; GET sobre ruta base |
 | `RolesController` | BASE `/api/v1/roles`; GET sobre ruta base |
 | `UsersController` | BASE `/api/v1/users`; GET `/{userId}`; PUT `/{id}`; GET sobre ruta base |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.1.3. Application Layer
 
@@ -2826,9 +4100,24 @@ Paquete de implementación: `com.plantsync.platform.profiles`.
 
 Mantiene el perfil personal asociado al usuario: nombre, imagen y valores de plan y estado de pago. Estos campos no acreditan una pasarela de cobro implementada.
 
+
+
+
+**Tabla N°29**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `Profile` | Datos personales y preferencias comerciales del perfil. | `PersonName personName`; `String profilePictureBase64`; `SubscriptionPlan subscriptionPlan`; `UserId userId`; `PaymentStatus paymentStatus` | `updateInformation()` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Tipos de valor y enumeraciones del paquete: `PaymentStatus`, `PersonName`, `SubscriptionPlan`, `UserId`.
 
@@ -2836,10 +4125,25 @@ Tipos de valor y enumeraciones del paquete: `PaymentStatus`, `PersonName`, `Subs
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
+
+
+
+**Tabla N°30**
+*Interface Layer*
+
 | Controlador real | Mapeos declarados |
 |---|---|
 | `ProfilesCommandController` | BASE `/api/v1/profiles`; PUT `/{id}`; POST sobre ruta base |
 | `ProfilesQueryController` | BASE `/api/v1/profiles`; GET `/{profileId}`; GET `/by-user-id`; GET sobre ruta base |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.2.3. Application Layer
 
@@ -2904,9 +4208,24 @@ Paquete de implementación: `com.plantsync.platform.plantprofiles`.
 
 Mantiene el registro de cada planta, su especie, descripción, fechas y parámetros de cuidado. La propiedad se expresa mediante ProfileId; los datos de sensores pertenecen a IoT.
 
+
+
+
+**Tabla N°31**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `Plant` | Planta y parámetros configurados para su cuidado. | `PlantName name`; `String species`; `String description`; `LocalDate acquisitionDate`; `HumidityLevel humidity`; `LocalDate nextWateringDate`; `String imageUrl`; `Boolean notificationsEnabled`; `Float temperatureThresholdMin`; `Float temperatureThresholdMax`; `Float lightThresholdMin`; `Float humidityThresholdMin`; `Float humidityThresholdMax`; `ProfileId profileId` | `updateInformation()` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Tipos de valor y enumeraciones del paquete: `HumidityLevel`, `PlantName`.
 
@@ -2914,11 +4233,26 @@ Tipos de valor y enumeraciones del paquete: `HumidityLevel`, `PlantName`.
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
+
+
+
+**Tabla N°32**
+*Interface Layer*
+
 | Controlador real | Mapeos declarados |
 |---|---|
 | `PlantCommandController` | BASE `/api/v1/plants`; DELETE `/{plantId}`; PUT `/{plantId}`; POST sobre ruta base |
 | `PlantQueryController` | BASE `/api/v1/plants`; GET `/by-profile/{profileId}`; GET `/{plantId}`; GET sobre ruta base |
 | `WeatherQueryController` | BASE `/api/v1/weather`; GET `/city` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.3.3. Application Layer
 
@@ -3001,17 +4335,38 @@ Paquete de implementación: `com.plantsync.platform.iot`.
 
 Registra nodos asociados a perfiles y plantas, lecturas de sensores y comandos de actuadores. Se conservan los estados deseados y reportados del nodo y el instante de vinculación.
 
+
+
+
+**Tabla N°33**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `IoTNode` | Nodo registrado, propietario lógico y estados de actuadores. | `java.time.Instant linkedAt`; `String nodeCode`; `NodeStatus status`; `PlantId plantId`; `ProfileId profileId`; `DesiredActuatorState desiredState`; `ReportedActuatorState reportedState` | Constructores y acceso al estado; reglas coordinadas por servicios |
 | `SensorReading` | Medición fechada producida por un nodo. | `Long id`; `Long nodeId`; `Integer lightPercent`; `Integer gasPercent`; `Float airTemperature`; `Integer humidityPercent`; `LocalDateTime timestamp` | Constructores y acceso al estado; reglas coordinadas por servicios |
 | `ActuatorCommand` | Registro de comando del módulo IoT y su estado. | `Long id`; `Long nodeId`; `ActuatorType actuatorType`; `ActuatorAction action`; `CommandStatus status`; `LocalDateTime issuedAt` | `markAsExecuted()` |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 Tipos de valor y enumeraciones del paquete: `ActuatorAction`, `ActuatorType`, `BuzzerMode`, `CommandStatus`, `DesiredActuatorState`, `LedMode`, `NodeStatus`, `ReportedActuatorState`, `ServoMode`.
 
 ### 5.4.2. Interface Layer
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+
+
+
+**Tabla N°34**
+*Interface Layer*
 
 | Controlador real | Mapeos declarados |
 |---|---|
@@ -3024,6 +4379,15 @@ Los controladores exponen recursos JSON y delegan en servicios. La autorización
 | `NodeActuatorSyncController` | BASE `/api/v1/iot/nodes`; PUT `/{nodeCode}/actuators/desired`; PUT `/{nodeCode}/actuators/reported`; GET `/{nodeCode}/sync/status`; GET `/{nodeCode}/sync/config` |
 | `PlantLatestReadingController` | BASE `/api/v1/iot/plants/{plantId}/readings`; GET `/latest` |
 | `SensorReadingController` | BASE `/api/v1/iot/readings`; POST sobre ruta base |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.4.3. Application Layer
 
@@ -3137,18 +4501,48 @@ Paquete de implementación: `com.plantsync.platform.tasks`.
 
 Organiza cuidados programados y su cumplimiento. Task vincula acción, fecha, planta, perfil, notas y humedad opcional. El registro manual de una tarea completada no demuestra la ejecución de un dispositivo.
 
+
+
+
+**Tabla N°35**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `Task` | Actividad programada y registro de cumplimiento. | `LocalDate scheduledDate`; `String action`; `LocalDateTime completedAt`; `PlantId plantId`; `ProfileId profileId`; `Integer humidity`; `String notes` | `complete()`, `updateInformation()` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.5.2. Interface Layer
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
+
+
+
+**Tabla N°36**
+*Interface Layer*
+
 | Controlador real | Mapeos declarados |
 |---|---|
 | `TaskCommandController` | BASE `/api/v1/tasks`; POST `/completed`; PATCH `/{taskId}/complete`; DELETE `/{taskId}`; POST sobre ruta base |
 | `TaskQueryController` | BASE `/api/v1/tasks`; GET `/history`; GET `/pending`; GET sobre ruta base |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.5.3. Application Layer
 
@@ -3218,18 +4612,48 @@ Paquete de implementación: `com.plantsync.platform.intelligence`.
 
 Representa trabajos de análisis fotográfico mediante PlantAnalysis. Un trabajo conserva propietario, planta opcional, clave de solicitud, huella del contenido, estado y resultado. No existe un agregado Recommendation independiente en el código actual.
 
+
+
+
+**Tabla N°37**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `PlantAnalysis` | Trabajo asíncrono de análisis de una fotografía. | `String id`; `Long ownerId`; `Long plantId`; `String requestKey`; `String fingerprint`; `String status`; `byte[] image`; `String resultJson`; `String errorCode`; `Instant createdAt`; `Instant startedAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.6.2. Interface Layer
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
 
+
+
+
+**Tabla N°38**
+*Interface Layer*
+
 | Controlador real | Mapeos declarados |
 |---|---|
 | `AnalysisController` | BASE `/api/v1/plant-analyses`; GET `/{id}`; DELETE `/{id}`; GET sobre ruta base |
 | `CapabilitiesController` | GET `/api/v1/capabilities` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.6.3. Application Layer
 
@@ -3307,21 +4731,51 @@ Paquete de implementación: `com.plantsync.platform.intelligence`.
 
 Gestiona conversaciones y propuestas supervisadas. Conversation conserva mensajes JSON; ActionProposal mantiene planta, nodo, actuador, duración y estados de propuesta y comando. AiQuota limita consultas por propietario y día.
 
+
+
+
+**Tabla N°39**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `Conversation` | Conversación persistida de un propietario. | `String id`; `Long ownerId`; `String messagesJson`; `Instant createdAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
 | `ActionProposal` | Propuesta supervisada y seguimiento de su comando. | `String id`; `Long ownerId`; `String conversationId`; `Long plantId`; `Long nodeId`; `String nodeCode`; `String actuator`; `int durationSeconds`; `String status`; `String commandStatus`; `Instant createdAt`; `Instant expiresAt`; `Instant confirmedAt`; `Instant commandExpiresAt`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
 | `AiQuota` | Contador diario de consultas del propietario. | `Long ownerId`; `LocalDate day`; `int requests` | Constructores y acceso al estado; reglas coordinadas por servicios |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 ### 5.7.2. Interface Layer
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+
+
+
+**Tabla N°40**
+*Interface Layer*
 
 | Controlador real | Mapeos declarados |
 |---|---|
 | `AgentController` | BASE `/api/v1`; POST `/agent/conversations`; GET `/agent/conversations/{id}`; POST `/agent/conversations/{id}/messages`; GET `/actuator-command-proposals/{id}`; POST `/actuator-command-proposals/{id}/confirm`; POST `/actuator-command-proposals/{id}/cancel`; GET `/actuator-commands/{id}` |
 | `AgentDeviceController` | BASE `/api/v1/iot/edge/nodes/{nodeCode}/agent-commands`; POST `/{id}/receipt`; GET sobre ruta base |
 | `ChatController` | POST `/api/v1/chat` |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.7.3. Application Layer
 
@@ -3429,6 +4883,12 @@ Paquete de implementación: `com.plantsync.platform.rewards`.
 
 Gestiona desafíos de firma, vinculación de billetera y retos de cuidado. Reward conserva propietario, planta, nodo, inicio, umbrales, días elegibles y seguimiento de emisión. WalletChallenge tiene expiración y consumo; WalletBinding conserva la dirección verificada.
 
+
+
+
+**Tabla N°41**
+*Domain Layer*
+
 | Clase | Propósito | Atributos propios | Operaciones explícitas |
 |---|---|---|---|
 | `Reward` | Reto y estado de emisión de una medalla. | `String id`; `Long ownerId`; `Long plantId`; `Long nodeId`; `Instant startedAt`; `Float humidityMin`; `Float humidityMax`; `Float lightMin`; `String status`; `int eligibleDays`; `String recipient`; `String transactionHash`; `String signedTransaction`; `String errorCode`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
@@ -3436,14 +4896,38 @@ Gestiona desafíos de firma, vinculación de billetera y retos de cuidado. Rewar
 | `WalletChallenge` | Desafío de firma con caducidad y control de consumo. | `String id`; `Long ownerId`; `String address`; `String message`; `Instant expiresAt`; `boolean consumed`; `Long version` | Constructores y acceso al estado; reglas coordinadas por servicios |
 | `MintLock` | Registro de coordinación para emisión. | `Long id` | Constructores y acceso al estado; reglas coordinadas por servicios |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 ### 5.8.2. Interface Layer
 
 Los controladores exponen recursos JSON y delegan en servicios. La autorización final se ejecuta en backend; los filtros de interfaz no sustituyen la comprobación de propiedad.
+
+
+
+
+**Tabla N°42**
+*Interface Layer*
 
 | Controlador real | Mapeos declarados |
 |---|---|
 | `RewardController` | BASE `/api/v1/rewards`; POST `/{id}/restart`; GET `/{id}`; POST `/{id}/claim`; POST sobre ruta base, GET sobre ruta base |
 | `WalletController` | BASE `/api/v1/wallet`; POST `/challenges`; POST `/verify`; GET sobre ruta base, DELETE sobre ruta base |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 ### 5.8.3. Application Layer
 
@@ -3564,6 +5048,12 @@ La identidad de PlantSync utiliza tonos botánicos, superficies claras u oscuras
 
 **Marca y tono.** NaturaTech identifica al equipo y PlantSync al producto. El logotipo se reutiliza en landing, web y assets móviles. Los mensajes priorizan una acción comprensible: agregar una planta, crear un cuidado, seleccionar una fotografía o revisar una propuesta. La interfaz comunica estados de carga y error sin presentar una recomendación como certeza botánica.
 
+
+
+
+**Tabla N°43**
+*General Style Guidelines*
+
 | Elemento | Web — workspace.css | Móvil — AppTheme | Landing |
 |---|---|---|---|
 | Verde principal | `#315D45` | `#315D45` | Identidad verde; theme-color `#173E30` |
@@ -3573,9 +5063,24 @@ La identidad de PlantSync utiliza tonos botánicos, superficies claras u oscuras
 | Superficie oscura | `#1E2922` | `#1E2922` | Tarjetas definidas en styles.css |
 | Tipografía | Segoe UI y fuentes de sistema en workspace; style.css conserva reglas base | Roboto en títulos configurados por AppTheme | DM Sans y Manrope, cargadas en index.html |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 La web contiene una hoja base y otra del workspace; se documentan las variables actuales del workspace sin afirmar que todos los componentes heredados tengan idéntica implementación. La legibilidad se apoya en jerarquía de títulos, texto auxiliar y espacio entre controles; no se declara una certificación de accesibilidad a partir de la paleta.
 
 ### 6.1.2. Web, Mobile and IoT Style Guidelines
+
+
+
+
+**Tabla N°44**
+*Web, Mobile and IoT Style Guidelines*
 
 | Producto / componente | Implementación de presentación | Motivo de uso |
 |---|---|---|
@@ -3587,6 +5092,15 @@ La web contiene una hoja base y otra del workspace; se documentan las variables 
 | Salud | Estado del trabajo, resultado, historial y mensajes de error | Evitar interpretar la carga de una foto como análisis ya completado |
 | IoT | Lecturas, nodo asociado y estado del comando | Diferenciar vinculación, disponibilidad de datos y ejecución |
 | Landing | Menú por secciones, recursos visuales, selector de idioma y adaptación a reduced motion | Comunicar el producto y permitir recorrer la información pública |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Los colores no sustituyen las etiquetas de estado. La revisión de contraste, foco y teclado se documenta como alcance de evaluación en 7.3.3; las pruebas de widgets verifican casos concretos y no certifican todas las pantallas.
 
@@ -3647,9 +5161,30 @@ El sistema de etiquetado ha sido definido para ser claro, directo y consistente 
 
 <h4>Tipos de etiquetas en la interfaz</h4>
 
+
+
+**Figura N°57**
+*Ejemplo de navegación*
+
 <p align="center">
+
   <img src="https://i.imgur.com/hziWznJ.jpeg" alt="Ejemplo de navegación" width="90%">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+**Tabla N°45**
+*Tipos de etiquetas en la interfaz*
 
 | Tipo de etiqueta | Ejemplo                  | Aparición                                        |
 |------------------|--------------------------|--------------------------------------------------|
@@ -3659,11 +5194,26 @@ El sistema de etiquetado ha sido definido para ser claro, directo y consistente 
 | Navegación       |  “Tareas”, “Chatbot” | Menú principal, barra lateral o navegación inferior |
 | Estado           | “Último riego hace 3 días” | Dentro de tarjetas o secciones de seguimiento |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 Las etiquetas se mantendrán uniformes entre web, móvil y componentes vinculados al monitoreo inteligente, lo que permite conservar continuidad semántica y facilitar el aprendizaje del sistema.
 
 ### 6.2.3. SEO Tags, Meta Tags and ASO Elements
 
 Las etiquetas se contrastaron con los archivos index.html de landing y web. Se distinguen los valores implementados de los elementos que el enunciado solicita documentar pero que no están declarados.
+
+
+
+
+**Tabla N°46**
+*SEO Tags, Meta Tags and ASO Elements*
 
 | Elemento | Landing implementada | Web implementada |
 |---|---|---|
@@ -3677,6 +5227,15 @@ Las etiquetas se contrastaron con los archivos index.html de landing y web. Se d
 | Keywords | No declaradas | No declaradas |
 | Author | No declarado | No declarado |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 La frase promocional de la landing se transcribe como metadato; el comportamiento real de las acciones es supervisado según 4.1.1 y 5.7. El informe no presenta keywords o author ficticios como código existente.
 
 **ASO móvil.** El proyecto se identifica como PlantSync y pubspec.yaml declara la descripción «PlantSync: tu jardín, conectado contigo.», versión `1.0.0+1` y paquete Dart `flutter_app_biodemeter`. Existe un APK debug, pero no una ficha de tienda acreditada. App title comercial: PlantSync; subtitle, keywords y descripción de tienda no están publicados en los artefactos revisados. El nombre del paquete Dart no se confunde con el applicationId Android ni con un identificador de publicación en App Store.
@@ -3689,6 +5248,12 @@ Las tareas se consultan por planta, pendientes e historial; los análisis usan u
 
 ### 6.2.5. Navigation Systems
 
+
+
+
+**Tabla N°47**
+*Navigation Systems*
+
 | Producto | Navegación real | Control de acceso / continuidad |
 |---|---|---|
 | Landing | Secciones Home, Product, Features, Reviews, Team y Contact; menú y desplazamiento en la misma página | Sitio público; validación del correo y enlace a la web |
@@ -3697,6 +5262,15 @@ Las tareas se consultan por planta, pendientes e historial; los análisis usan u
 | Web pública | /sign-in, /sign-up y /preview/* | Preview usa datos simulados y no valida una sesión real |
 | Móvil | Barra inferior con Mi jardín, Cuidados, Salud, Asistente y Más | Más abre Dispositivos, Medallas verdes y Mi perfil |
 | Billetera desde móvil | Apertura de /rewards en la web | El usuario inicia sesión con la misma cuenta y firma allí; no se envían tokens de sesión en la URL |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Vue Router conserva vistas de acceso denegado y ruta inexistente y redirige /chatbot a /assistant. La app móvil utiliza Navigator para las pantallas complementarias. La continuidad entre clientes procede de la API común y de la identidad visual; no se presume una transferencia automática de sesión entre navegador y app.
 
@@ -3709,25 +5283,145 @@ Enlace del Figma para visualización de el Landing Page UI Design: [Enlace del f
 En esta sección se presenta una versión básica de nuestra landing page para navegador de escritorio. En ella se incluyen los elementos clave para generar una buena primera impresión en el usuario: una breve introducción sobre el proyecto, una explicación simplificada de su funcionamiento, el uso de herramientas IoT en el monitoreo de la planta, el uso de IA botánica para resolver dudas, la visualización de los distintos planes disponibles, el FAQ y, finalmente, una pequeña presentación de nuestra startup y nuestro grupo de trabajo.
 
 
+
+
+
+**Figura N°58**
+*Landing Page Wireframe*
+
 <a href="https://ibb.co/xSL39dWw"><img src="https://i.ibb.co/Fb3nZC2c/wire1.png" alt="wire1" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°59**
+*Landing Page Wireframe*
 
 <a href="https://ibb.co/HpY5K1kP"><img src="https://i.ibb.co/vvm0cgKd/wire2.png" alt="wire2" border="0"></a>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°60**
+*Landing Page Wireframe*
+
 <a href="https://ibb.co/gb6myw0r"><img src="https://i.ibb.co/xK3XhGn2/wire3.png" alt="wire3" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 ### 6.3.2. Landing Page Mock-up
 
 A partir de nuestro wireframe, que representa una versión básica de la landing page, se desarrolló la versión final. Esta mantiene los mismos apartados definidos previamente, incorporando además los colores seleccionados y un lenguaje pensado para ser claro y amigable para el usuario.
 
+
+
+
+**Figura N°61**
+*Landing Page Mock up*
+
 <a href="https://ibb.co/WpHHM6HX"><img src="https://i.ibb.co/3YTTj7Tb/mock1.png" alt="mock1" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°62**
+*Landing Page Mock up*
 
 <a href="https://ibb.co/Zz7XBj7V"><img src="https://i.ibb.co/23Hhv9Hy/mock2.png" alt="mock2" border="0"></a>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°63**
+*Landing Page Mock up*
+
 <a href="https://ibb.co/rW2g8cL"><img src="https://i.ibb.co/MXkbwGj/mock3.png" alt="mock3" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°64**
+*Landing Page Mock up*
 
 <a href="https://ibb.co/TMK9RXrF"><img src="https://i.ibb.co/s958QStM/mock4.png" alt="mock4" border="0"></a>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°65**
+*Landing Page Mock up*
+
 <a href="https://ibb.co/20FdTVRP"><img src="https://i.ibb.co/zWmZz9Cb/mock5.png" alt="mock5" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 ## 6.4. Applications UX/UI Design
 
@@ -3745,123 +5439,453 @@ Se prioriza el uso de etiquetas claras y botones con alto contraste para mejorar
 
 Pantalla principal del usuario donde se muestra el listado de todas sus plantas registradas. Desde esta vista, puede consultar el estado general de cada planta, acceder a su información detallada, editar sus datos o agregar una nueva.
 
+
+
+
+**Figura N°66**
+*Mis Plantas*
+
 <a href="https://ibb.co/svgK5zrV"><img src="https://i.ibb.co/tMHqZF5J/Mis-Plantas.png" alt="Mis-Plantas" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 
 - Tareas:
 
 Sección con formato de calendario que presenta los recordatorios programados para cada planta, como riegos, fertilización y otras tareas. Facilita la organización de la rutina de cuidado del usuario.
 
+
+
+
+**Figura N°67**
+*tareas*
+
 <a href="https://ibb.co/v47YTWP0"><img src="https://i.ibb.co/DfxpvFC0/tareas.png" alt="tareas" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Chatbot:
 
 Pantalla principal del asistente virtual (RootBot), desde la cual el usuario puede iniciar una conversación para resolver dudas rápidas relacionadas con el cuidado de plantas.
 
+
+
+
+**Figura N°68**
+*chatbot*
+
 <a href="https://ibb.co/v6prJzqz"><img src="https://i.ibb.co/DHh67KWK/chatbot.png" alt="chatbot" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Configuración personal
 
 Panel en el que el usuario puede actualizar su información personal, configurar las notificaciones y administrar su tipo de suscripción (básico, PRO o premium).
 
+
+
+
+**Figura N°69**
+*Configuracion Personal*
+
 <a href="https://ibb.co/KchvWvv1"><img src="https://i.ibb.co/DPW2Q22q/Configuracion-Personal.png" alt="Configuracion-Personal" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Añadir Planta:
 
 Interfaz de registro asistido para añadir una nueva planta. Contempla campos como nombre asignado, especie, fecha de adquisición y la opción de habilitar notificaciones.
 
+
+
+
+**Figura N°70**
+*A adir Planta*
+
 <a href="https://ibb.co/ch4r4X1G"><img src="https://i.ibb.co/7ts1sNXw/A-adir-Planta.png" alt="A-adir-Planta" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Ver Guía:
 
 Pantalla que presenta el contenido completo de una guía específica, con indicaciones paso a paso, recursos visuales ilustrativos y consejos prácticos para el usuario.
 
+
+
+
+**Figura N°71**
+*Ver Planta*
+
 <a href="https://ibb.co/qYpdJ3nQ"><img src="https://i.ibb.co/wh4RcFLm/Ver-Planta.png" alt="Ver-Planta" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Chateando con ChatBot:
 
 Vista de la conversación en curso con el bot, donde el usuario puede realizar consultas sobre el cuidado o la adquisición de plantas y recibir respuestas adaptadas al contexto.
 
+
+
+
+**Figura N°72**
+*Chat Chatbot*
+
 <a href="https://ibb.co/4RHdr3RN"><img src="https://i.ibb.co/chjLnVhT/Chat-Chatbot.png" alt="Chat-Chatbot" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Ver Planta:
 
 Pantalla que muestra la información completa de una planta específica, incluyendo su imagen, especie, historial de cuidados y recomendaciones según el clima.
 
+
+
+
+**Figura N°73**
+*Ver Planta*
+
 <a href="https://ibb.co/qYpdJ3nQ"><img src="https://i.ibb.co/wh4RcFLm/Ver-Planta.png" alt="Ver-Planta" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Ver historial de planta:
 
 Historial organizado de las acciones realizadas sobre una planta, como riego, fertilización o cambios de estado, complementado con gráficas sencillas que muestran la humedad y su evolución.
 
+
+
+
+**Figura N°74**
+*Historial Planta*
+
 <a href="https://ibb.co/0VpKDycs"><img src="https://i.ibb.co/2Y0Sn3yZ/Historial-Planta.png" alt="Historial-Planta" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Mis dispositivos IoT:
 Vista general que agrupa a las plantas que cuentan con dispositivos IoT conectados para su control, mostrando los resultados actualizados de la humedad del suelo, la temperatura y la humedad del aire. Puede hacerse clic en cada uno, para poder abrir el control personalizado por cada planta.
 
+
+
+
+**Figura N°75**
+*iotdevice drawio*
+
 <a href="https://ibb.co/yJQxBy4"><img src="https://i.ibb.co/qwr2FsJ/iotdevice-drawio.png" alt="iotdevice-drawio" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Sensores y métricas de planta:
 Pantalla de seguimiento que presenta las mediciones obtenidas por los sensores por la planta seleccionada, como humedad del suelo, temperatura y humedad ambiental, permitiendo interpretar de forma clara el estado actual de la planta. Además, se cuenta con un análisis general de los resultados obtenidos durante un periodo de tiempo (dashboard para análitica)
 
+
+
+
+**Figura N°76**
+*sensors drawio*
+
 <a href="https://ibb.co/LD0QBVtK"><img src="https://i.ibb.co/spg5c8w7/sensors-drawio.png" alt="sensors-drawio" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Actuadores de planta:
 Interfaz destinada al control de actuadores como bomba para riego y las luces, donde el usuario puede activar o desactivar cada componente y revisar su estado para automatizar acciones de cuidado.
 
+
+
+
+**Figura N°77**
+*actuators drawio*
+
 <a href="https://ibb.co/zV1FjB6J"><img src="https://i.ibb.co/WvQ0qMVt/actuators-drawio.png" alt="actuators-drawio" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 #### 6.4.1.2. Mobile Applications Wireframes
 
 - Login:
 Pantalla de inicio de sesión que permite al usuario ingresar con correo (usuario) y contraseña; incluye logo, campos para credenciales, botón "Ingresar" y enlace para registrarse.
 
+
+
+
+**Figura N°78**
+*Login*
+
 <a href="https://ibb.co/99SpTT6x"><img src="https://i.ibb.co/TBdw886Q/1.png" alt="1" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Registro:
 Pantalla de creación de cuenta con campos para nombre, apellido, email y contraseña, junto a un botón "Registrarse" para completar el alta.
 
+
+
+
+**Figura N°79**
+*Registro*
+
 <a href="https://ibb.co/4ZK2fzHL"><img src="https://i.ibb.co/xSXYsWNb/2.png" alt="2" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Navegación principal:
 Interfaz con barra de navegación inferior que muestra las pestañas principales (Plantas, IoT, Tareas, Perfil) y un área de contenido central que cambia según la pestaña activa.
 
+
+
+
+**Figura N°80**
+*Navegación principal*
+
 <a href="https://ibb.co/qMTGy3bs"><img src="https://i.ibb.co/VWfyjcXS/3.png" alt="3" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Mis Plantas (Dashboard):
 Vista en cuadrícula de tarjetas de plantas que muestran imagen, nombre y especie; incluye un botón flotante para añadir una nueva planta.
 
+
+
+
+**Figura N°81**
+*Mis Plantas (Dashboard)*
+
 <a href="https://ibb.co/d4j5Ykp9"><img src="https://i.ibb.co/hFLmz2d5/4.png" alt="4" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Detalle de Planta:
 Pantalla de ficha individual con imagen, especie y un historial de cuidados (p. ej. regada, abonada) presentado como lista de acciones recientes.
 
+
+
+
+**Figura N°82**
+*Detalle de Planta*
+
 <a href="https://ibb.co/GQ8Fvzxf"><img src="https://i.ibb.co/9H1G9Q8m/5.png" alt="5" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Añadir Planta:
 Formulario sencillo para registrar una nueva planta con campos como nombre y especie y un botón "Guardar Planta" para confirmar el registro.
 
+
+
+
+**Figura N°83**
+*Añadir Planta*
+
 <a href="https://ibb.co/WWq6wJvf"><img src="https://i.ibb.co/0j8cSbyr/6.png" alt="6" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Panel IoT:
 Panel de telemetría con lecturas en vivo (por ejemplo humedad y temperatura) y controles manuales para actuadores (como bomba o lámpara) con toggles.
 
+
+
+
+**Figura N°84**
+*Panel IoT*
+
 <a href="https://ibb.co/N6rVQ974"><img src="https://i.ibb.co/nsBgZ7RW/7.png" alt="7" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Tareas / Cuidados:
 Lista de tareas de cuidado con casillas de verificación, título de la tarea y fecha programada, que permite marcar tareas como completadas.
 
+
+
+
+**Figura N°85**
+*Tareas / Cuidados*
+
 <a href="https://ibb.co/b57tJRNH"><img src="https://i.ibb.co/3mkKzYSf/8.png" alt="8" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Perfil:
 Resumen del usuario con avatar, nombre y plan de suscripción, más accesos a opciones como configuración de notificaciones y gestión de suscripción.
 
+
+
+
+**Figura N°86**
+*Perfil*
+
 <a href="https://ibb.co/fYPfJm9g"><img src="https://i.ibb.co/hRtb0pc6/9.png" alt="9" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 - Editar Perfil:
 Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un botón para guardar los cambios.
 
+
+
+
+**Figura N°87**
+*Editar Perfil*
+
 <a href="https://ibb.co/PG98rmD9"><img src="https://i.ibb.co/whw1d0cw/10.png" alt="10" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 <br><br>
 
@@ -3885,9 +5909,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Este flujo comienza cuando el usuario ingresa a la sección "Mis Plantas" y hace clic en el botón “Agregar Planta”. Se abre un formulario donde debe completar campos como nombre personalizado, especie, fecha de adquisición, subir una foto opcional, y seleccionar si desea recibir recordatorios. Además, puede indicar su nivel de experiencia y activar el monitoreo manual asistido. Una vez completado, pulsa “Añadir” y es redirigido al dashboard con la planta registrada y visible. Este flujo está pensado especialmente para usuarios principiantes que requieren orientación paso a paso.
 
+
+
+**Figura N°88**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes1.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3899,9 +5938,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** El flujo inicia desde la sección “Guías”, donde el usuario visualiza un catálogo de recomendaciones. Filtra por categoría o especie y selecciona una guía específica. Al hacer clic en “Ver guía”, accede a una vista con información detallada, pasos visuales, imágenes y consejos según el tipo de planta. Desde ahí, el usuario puede regresar al catálogo o asociar la guía a una planta registrada. Este flujo está enfocado tanto en principiantes como en expertos que buscan información puntual.
 
+
+
+**Figura N°89**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes2.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3913,9 +5967,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Desde “Mis Plantas”, el usuario selecciona una planta específica y accede a su vista detallada. Allí, hace clic en “Ver Historial”, lo que lo dirige a una pantalla donde puede visualizar los registros de cuidado (riego, fertilización, observaciones) ordenados cronológicamente. También accede a un gráfico de humedad que le permite analizar el estado de la planta a lo largo del tiempo. Este flujo está pensado para usuarios que buscan tomar decisiones basadas en datos.
 
+
+
+**Figura N°90**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes3.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3927,9 +5996,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** En el apartado de "Mis Plantas", cuando el usuario desea consultar recomendaciones basadas en el clima, debe hacer clic sobre una de sus plantas previamente registradas. Luego, en la parte inferior izquierda de la pantalla, se mostrará la temperatura actual junto con sugerencias específicas según las condiciones climáticas del día.
 
+
+
+**Figura N°91**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes4.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3941,9 +6025,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Desde el ícono de perfil o el menú lateral, el usuario accede a “Configuración personal”. Aquí puede modificar sus datos (nombre, email), activar o desactivar notificaciones, y gestionar su plan de suscripción. Si decide cambiar de plan, selecciona uno nuevo y confirma. Al guardar los cambios, recibe una notificación y es redirigido a su perfil actualizado. Este flujo aplica tanto a usuarios nuevos como recurrentes.
 
+
+
+**Figura N°92**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes5.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3957,9 +6056,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Este flujo comienza cuando el usuario accede a la opción “Chatbot” desde el menú lateral o directamente desde una tarjeta destacada en el dashboard. Al ingresar, se presenta una interfaz de mensajería con un campo de texto inferior y mensajes de bienvenida del bot. El usuario escribe su consulta, por ejemplo: “¿Cada cuánto debo regar una lavanda?” o “¿Dónde puedo conseguir plantas para interior?”. El bot procesa la pregunta y responde con un mensaje textual y, si corresponde, con enlaces a guías, recomendaciones o catálogos. El usuario puede continuar haciendo más preguntas o cerrar el chat. En caso de ser un usuario PRO o Premium, también podrá acceder a respuestas más detalladas o enlaces externos. Este flujo está pensado para ofrecer una experiencia conversacional ágil que complemente la navegación tradicional, ideal para usuarios que prefieren resolver dudas en tiempo real.
 
+
+
+**Figura N°93**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes6.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3977,9 +6091,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Este flujo inicia en el panel de la planta seleccionada, donde el usuario accede a la sección de configuración de hardware. Al hacer clic en "Conectar Dispositivo", el sistema vincula el equipo y la interfaz transiciona para mostrar el tablero de telemetría. Esto habilita el acceso en tiempo real a las lecturas de los sensores (humedad, temperatura) y a los controles de los actuadores (sistemas de riego). Si el usuario selecciona "Desconectar", el flujo muestra una confirmación y posteriormente inactiva estos controles manuales y automáticos en la interfaz.
 
+
+
+**Figura N°94**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes7.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -3991,9 +6120,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** El recorrido comienza en el catálogo principal "Mis Plantas". El usuario hace clic sobre la tarjeta de una especie particular y es redirigido a la vista de detalle. El sistema extrae de la base de datos y despliega en pantalla la información estructurada sobre la planta, mostrando indicadores visuales y de texto sobre la frecuencia ideal de riego, exposición solar necesaria, tipo de sustrato y humedad recomendada.
 
+
+
+**Figura N°95**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes8.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4005,9 +6149,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** La secuencia parte desde el menú principal o barra de navegación lateral, donde el usuario selecciona la opción "Mi Perfil". La interfaz muestra primero los datos en modo de solo lectura. Al pulsar el botón "Editar", se habilita un formulario que permite modificar el nombre, correo electrónico y preferencias. El recorrido finaliza cuando el usuario presiona "Guardar Cambios", momento en el que el sistema valida la información, muestra una alerta de éxito y retorna a la vista actualizada del perfil.
 
+
+
+**Figura N°96**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes9.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4019,9 +6178,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** El proceso abarca desde la landing page o pantalla de inicio de sesión. El usuario selecciona "Registrarse" y es dirigido a un formulario en blanco. Aquí ingresa sus credenciales básicas (nombre, correo electrónico, contraseña y confirmación de contraseña). Tras completar los campos y pulsar "Crear Cuenta", el sistema ejecuta las validaciones de seguridad. Una vez aprobado, el flujo redirige automáticamente al usuario a su nuevo Dashboard principal, completando el onboarding.
 
+
+
+**Figura N°97**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes10.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4033,9 +6207,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Este flujo comienza cuando el usuario ingresa a la sección "Mis Plantas" y hace clic en el botón “Agregar Planta”. Se abre un formulario donde debe completar campos como nombre personalizado, especie, fecha de adquisición, subir una foto opcional, y seleccionar si desea recibir recordatorios. Además, puede indicar su nivel de experiencia y activar el monitoreo manual asistido. Una vez completado, pulsa “Añadir” y es redirigido al dashboard con la planta registrada y visible. Este flujo está pensado especialmente para usuarios principiantes que requieren orientación paso a paso.
 
+
+
+**Figura N°98**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes11.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4047,9 +6236,24 @@ Formulario para actualizar datos del usuario (nombre, plan de suscripción) y un
 
 **Flujo:** Partiendo de la vista detallada de una planta, el usuario hace clic en la pestaña "Historial". El flujo ilustra cómo la interfaz cambia para desplegar una línea de tiempo cronológica. En esta pantalla, el usuario puede visualizar y filtrar eventos pasados, tales como registros de riego activados por los actuadores, alertas automáticas emitidas por los sensores ambientales y notas o cuidados manuales que el usuario haya registrado previamente.
 
+
+
+**Figura N°99**
+*Wireflow*
+
 <p align="center">
+
   <img src="Images/wireframes/Wireframes12.png" alt="Wireflow" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4076,88 +6280,268 @@ Los siguientes prototipos visuales se han desarrollado a partir de los wireframe
 
 Vista principal del usuario con el listado de todas sus plantas registradas. Desde aquí puede visualizar el estado general de cada planta, acceder a sus detalles, editarla o añadir una nueva.
 
+
+
+**Figura N°100**
+*MisPlantas*
+
 <p align="center">
+
   <img src="Images/mockups/DashBoard_Plantas.png" alt="MisPlantas" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Guías:
 
 Catálogo de recomendaciones organizadas por tema (riego, luz, fertilizante, plagas). Permite a los usuarios consultar guías según sus necesidades o tipo de planta.
 
+
+
+**Figura N°101**
+*Guías*
+
 <p align="center">
+
   <img src="Images/mockups/Guias Dashboard MockUp.png" alt="Guías" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Tareas:
 
 Sección tipo calendario que muestra los recordatorios programados para cada planta, incluyendo riegos, fertilización u otras tareas. Ayuda al usuario a organizar su rutina de cuidado permitiendole informar que planta ya cuidó o no.
 
-<p align="center">
-  <img src="Images/mockups/Tareas.png" alt="Tareas" width="1000">
-</p>
+
+
+**Figura N°102**
+*Tareas*
 
 <p align="center">
-  <img src="Images/mockups/Tareas Recordatorio.png" alt="TareasRecordatorio" width="1000">
+
+  <img src="Images/mockups/Tareas.png" alt="Tareas" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+**Figura N°103**
+*TareasRecordatorio*
+
+<p align="center">
+
+  <img src="Images/mockups/Tareas Recordatorio.png" alt="TareasRecordatorio" width="1000">
+
+
+</p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Chatbot:
 
 Vista principal del asistente virtual (RootBot), que permite al usuario iniciar una conversación para resolver dudas rápidas sobre el cuidado de plantas.
 
+
+
+**Figura N°104**
+*ChatBot*
+
 <p align="center">
+
   <img src="Images/mockups/chatbot1.png" alt="ChatBot" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Configuración personal
 
 Panel donde el usuario puede actualizar su información personal, configurar notificaciones y gestionar su tipo de suscripción (básico, PRO o premium).
 
-<p align="center">
-  <img src="Images/mockups/profile config.png" alt="Configuraciones" width="1000">
-</p>
+
+
+**Figura N°105**
+*Configuraciones*
 
 <p align="center">
-  <img src="Images/mockups/Eleccion de plan.png" alt="ConfiguracionPLan" width="1000">
+
+  <img src="Images/mockups/profile config.png" alt="Configuraciones" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+**Figura N°106**
+*ConfiguracionPLan*
+
+<p align="center">
+
+  <img src="Images/mockups/Eleccion de plan.png" alt="ConfiguracionPLan" width="1000">
+
+
+</p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Añadir Planta:
 
 Formulario guiado para registrar una nueva planta. Incluye campos como nombre personalizado, especie, fecha de adquisición y opción para activar notificaciones.
 
+
+
+**Figura N°107**
+*AddPlanta*
+
 <p align="center">
+
   <img src="Images/mockups/añadirplanta.png" alt="AddPlanta" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Ver Guía:
 
 Pantalla con el contenido detallado de una guía específica, incluyendo instrucciones paso a paso, imágenes ilustrativas y recomendaciones prácticas.
 
+
+
+**Figura N°108**
+*ViewGuide*
+
 <p align="center">
+
   <img src="Images/mockups/guia.png" alt="ViewGuide" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Chateando con ChatBot:
 
 Vista activa de la conversación con el bot. El usuario realiza preguntas relacionadas al cuidado o adquisición de plantas y recibe respuestas contextualizadas.
 
+
+
+**Figura N°109**
+*ChatBotConversation*
+
 <p align="center">
+
   <img src="Images/mockups/chatbot2.png" alt="ChatBotConversation" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 + Ver Planta:
 
 Pantalla detallada con toda la información de una planta específica, incluyendo foto, especie, historial de cuidado y recomendaciones por clima.
 
+
+
+**Figura N°110**
+*VerPlanta*
+
 <p align="center">
+
   <img src="Images/mockups/perfilplanta.png" alt="VerPlanta" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - Ver historial de planta:
 
 Registro cronológico de las acciones realizadas sobre una planta (riego, fertilización, cambios de estado), acompañado de gráficas simples de humedad y evolución.
 
+
+
+**Figura N°111**
+*Historial*
+
 <p align="center">
+
   <img src="Images/mockups/historialPlanta.png" alt="Historial" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4169,58 +6553,169 @@ A continuación, se presentan los mock-ups diseñados para la aplicación móvil
 - **Iniciar Sesión:**
 Interfaz para que los usuarios ya registrados ingresen a su cuenta utilizando su correo electrónico y contraseña.
 
+
+
+**Figura N°112**
+*Iniciar Sesión*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_login.png" alt="Iniciar Sesión" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - **Registro de Usuario:**
 Formulario de creación de cuenta donde los nuevos usuarios pueden registrarse ingresando sus datos personales básicos y credenciales.
 
+
+
+**Figura N°113**
+*Registro de Usuario*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_registro.png" alt="Registro de Usuario" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - **Mis Plantas (Inicio):**
 Pantalla principal (Dashboard) donde el usuario visualiza su colección de plantas registradas, su estado actual y accesos rápidos a las acciones de cuidado.
 
+
+
+**Figura N°114**
+*Mis Plantas*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_mis_plantas.png" alt="Mis Plantas" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - **Detalles y Cuidados de la Planta:**
 Vista específica de una planta (ej. Monstera Deliciosa) que muestra indicadores vitales detallados como temperatura, humedad, luz requerida y consejos específicos de cuidado.
 
+
+
+**Figura N°115**
+*Detalles de la Planta*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_detalles_planta.png" alt="Detalles de la Planta" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 
 - **Calendario de Tareas y Recordatorios:**
 Vista en formato de agenda donde el usuario puede realizar el seguimiento diario de las actividades pendientes (riego, abono, limpieza) programadas para sus plantas y marcarlas como completadas.
 
+
+
+**Figura N°116**
+*Calendario de Tareas*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_calendario.png" alt="Calendario de Tareas" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 - **Búsqueda y Agregar Planta:**
 Sección que permite al usuario buscar nuevas plantas en la base de datos mediante una barra de búsqueda para añadirlas a su colección personal.
 
+
+
+**Figura N°117**
+*Buscar Planta*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_agregar_planta.png" alt="Buscar Planta" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 
 - **Perfil y Ajustes:**
 Pantalla de gestión de la cuenta de usuario donde se pueden modificar datos personales, preferencias de notificaciones, seguridad y soporte de la aplicación.
 
+
+
+**Figura N°118**
+*Perfil y Ajustes*
+
 <p align="center">
+
   <img src="Images/mockups/mobile_perfil.png" alt="Perfil y Ajustes" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 
 <br><br>
 
 ### 6.4.4. Applications User Flow Diagrams
+
+
+
+
+**Tabla N°48**
+*Applications User Flow Diagrams*
 
 | User Persona / aplicación | User Goal | Happy Path | Unhappy Paths y recuperación |
 |---|---|---|---|
@@ -4228,6 +6723,15 @@ Pantalla de gestión de la cuenta de usuario donde se pueden modificar datos per
 | José Avendaño — móvil, prototipo | Registrar y consultar una planta durante su rutina | Inicio → agregar planta → detalle → calendario | Sin datos: acceso a creación; permiso de cámara rechazado: alternativa de archivo cuando se implemente; campos incompletos: validación |
 | Mariana Mendoza — web | Organizar su colección y decidir cuidados con información | Login → planta → historial → tarea → estado actualizado | Sesión vencida: reautenticar; dato antiguo: advertir antigüedad; falla de IA: informar y permitir reintento, sin inventar resultados |
 | Mariana Mendoza — móvil, prototipo | Consultar condiciones y controlar cuidados de forma segura | Plantas → detalle → nodo → lectura → propuesta → confirmación | Nodo sin comunicación: no asumir telemetría; orden pendiente: esperar recibo; firma rechazada: permitir cancelar sin perder el resto del recorrido |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, perfil y dispositivos. La tabla extiende su lectura con rutas de error para el contrato actual. Las vistas móviles y sus rutas se consideran prototipos hasta contar con implementación y ejecución móvil verificables.
 
@@ -4243,9 +6747,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Este flujo comienza cuando el usuario ingresa a la sección "Mis Plantas" y hace clic en el botón “Agregar Planta”. Se abre un formulario donde debe completar campos como nombre personalizado, especie, fecha de adquisición, subir una foto opcional, y seleccionar si desea recibir recordatorios. Además, puede indicar su nivel de experiencia y activar el monitoreo manual asistido. Una vez completado, pulsa “Añadir” y es redirigido al dashboard con la planta registrada y visible. Este flujo está pensado especialmente para usuarios principiantes que requieren orientación paso a paso.
 
+
+
+**Figura N°119**
+*User Flow Diagram 1*
+
 <p align="center">
+
   <img src="Images/mockups/addplant.png" alt="User Flow Diagram 1" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4257,9 +6776,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** El flujo inicia desde la sección “Guías”, donde el usuario visualiza un catálogo de recomendaciones. Filtra por categoría o especie y selecciona una guía específica. Al hacer clic en “Ver guía”, accede a una vista con información detallada, pasos visuales, imágenes y consejos según el tipo de planta. Desde ahí, el usuario puede regresar al catálogo o asociar la guía a una planta registrada. Este flujo está enfocado tanto en principiantes como en expertos que buscan información puntual.
 
+
+
+**Figura N°120**
+*User Flow Diagram 2*
+
 <p align="center">
+
   <img src="Images/mockups/consultarguias.png" alt="User Flow Diagram 2" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4271,9 +6805,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Desde “Mis Plantas”, el usuario selecciona una planta específica y accede a su vista detallada. Allí, hace clic en “Ver Historial”, lo que lo dirige a una pantalla donde puede visualizar los registros de cuidado (riego, fertilización, observaciones) ordenados cronológicamente. También accede a un gráfico de humedad que le permite analizar el estado de la planta a lo largo del tiempo. Este flujo está pensado para usuarios que buscan tomar decisiones basadas en datos.
 
+
+
+**Figura N°121**
+*User Flow Diagram 3*
+
 <p align="center">
+
   <img src="Images/mockups/verhistorial.png" alt="User Flow Diagram 3" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4285,9 +6834,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** En el apartado de "Mis Plantas", cuando el usuario desea consultar recomendaciones basadas en el clima, debe hacer clic sobre una de sus plantas previamente registradas. Luego, en la parte inferior izquierda de la pantalla, se mostrará la temperatura actual junto con sugerencias específicas según las condiciones climáticas del día.
 
+
+
+**Figura N°122**
+*User Flow Diagram 4*
+
 <p align="center">
+
   <img src="Images/mockups/consultarclima.png" alt="User Flow Diagram 4" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4299,9 +6863,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Desde el ícono de perfil o el menú lateral, el usuario accede a “Configuración personal”. Aquí puede modificar sus datos (nombre, email), activar o desactivar notificaciones, y gestionar su plan de suscripción. Si decide cambiar de plan, selecciona uno nuevo y confirma. Al guardar los cambios, recibe una notificación y es redirigido a su perfil actualizado. Este flujo aplica tanto a usuarios nuevos como recurrentes.
 
+
+
+**Figura N°123**
+*User Flow Diagram 5*
+
 <p align="center">
+
   <img src="Images/mockups/cambiarconfig.png" alt="User Flow Diagram 5" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 <br><br>
 
@@ -4313,9 +6892,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Este flujo comienza cuando el usuario accede a la opción “Chatbot” desde el menú lateral o directamente desde una tarjeta destacada en el dashboard. Al ingresar, se presenta una interfaz de mensajería con un campo de texto inferior y mensajes de bienvenida del bot. El usuario escribe su consulta, por ejemplo: “¿Cada cuánto debo regar una lavanda?” o “¿Dónde puedo conseguir plantas para interior?”. El bot procesa la pregunta y responde con un mensaje textual y, si corresponde, con enlaces a guías, recomendaciones o catálogos. El usuario puede continuar haciendo más preguntas o cerrar el chat. En caso de ser un usuario PRO o Premium, también podrá acceder a respuestas más detalladas o enlaces externos. Este flujo está pensado para ofrecer una experiencia conversacional ágil que complemente la navegación tradicional, ideal para usuarios que prefieren resolver dudas en tiempo real.
 
+
+
+**Figura N°124**
+*User Flow Diagram 6*
+
 <p align="center">
+
   <img src="Images/mockups/consultarchatbot.png" alt="User Flow Diagram 6" width="1000">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 
 <br><br>
@@ -4334,9 +6928,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Este flujo comienza cuando el usuario toca el botón flotante "+" en la esquina inferior derecha de la sección "Mis Plantas". Se abre un formulario secuencial optimizado para mobile donde ingresa el nombre personalizado de la planta, selecciona la especie de un dropdown, ingresa la fecha de adquisición en formato dd/mm/yyyy, activa o desactiva notificaciones con un toggle, y completa un campo URL para la foto de la planta. El usuario revisa los datos con un deslizamiento vertical y toca el botón verde "Añadir" para confirmar. Inmediatamente es redirigido a la pantalla "Mis Plantas" donde la nueva planta aparece en el grid de tarjetas con su imagen y nombre. Este flujo está optimizado para entrada rápida de datos en pantalla táctil.
 
+
+
+**Figura N°125**
+*User Flow Diagram 1 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/addplant.png" alt="User Flow Diagram 1 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4348,9 +6957,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Desde la pantalla "Mis Plantas", el usuario toca una tarjeta de planta específica. Se abre la vista detallada de esa planta mostrando una imagen grande en la parte superior, el nombre de la planta (ej: "Mi Monstera"), la especie científica (ej: "Monstera Deliciosa"), y un ícono de notificaciones activas. Debajo aparece la sección "Sobre esta planta" con descripción general y características. En la sección "Cuidados" se muestran requisitos específicos como luz indirecta, riego cada 1-2 semanas, temperatura de 18-25°C, y humedad alta. Al final hay dos botones: "Notificaciones" (verde) para configurar alertas y "Conectar IoT" (naranja) para vincular un sensor. El usuario puede deslizar hacia atrás para regresar al listado de plantas. Este flujo proporciona información contextual rápida sobre cada planta.
 
+
+
+**Figura N°126**
+*User Flow Diagram 2 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/plant_detail.png" alt="User Flow Diagram 2 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4362,9 +6986,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** El usuario toca la pestaña "Tareas" en el menú inferior de la app. Se abre una lista vertical de tarjetas de tareas pendientes, cada una mostrando un icono descriptivo (gota para riego, sol para luz, hoja para fertilización), el tipo de tarea, la planta afectada, cuándo debe realizarse, y un checkbox a la derecha. Las tarjetas tienen fondo oscuro (gris oscuro) con texto claro. En la parte superior derecha aparece un ícono con el número "17" indicando el total de tareas pendientes. El usuario puede deslizar el listado verticalmente para ver todas las tareas, o tocar una tarjeta para ver detalles y confirmar la tarea. Este flujo centraliza todas las acciones de cuidado que el usuario debe realizar en sus plantas.
 
+
+
+**Figura N°127**
+*User Flow Diagram 3 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/tasks_list.png" alt="User Flow Diagram 3 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4376,9 +7015,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Desde la vista detallada de una planta, el usuario toca el botón naranja "Conectar IoT". Se abre un modal que pregunta "¿Deseas conectar este dispositivo?" mostrando el tipo de dispositivo disponible: "Arduino Sensor Node". El usuario toca el toggle azul para confirmar la conexión. Una vez activado, el botón cambia de estado (toggle en posición ON) indicando que el dispositivo está siendo vinculado. El sistema comunica la conexión exitosa y el usuario cierra el modal regresando a la vista de detalle de la planta. Este flujo habilita funcionalidades avanzadas de monitoreo con IoT para usuarios tecnológicos.
 
+
+
+**Figura N°128**
+*User Flow Diagram 4 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/iot_connection.png" alt="User Flow Diagram 4 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4390,9 +7044,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Después de conectar un dispositivo IoT, el usuario toca el botón "Manejo IoT" (azul) en la vista de la planta. Se abre la pantalla "Panel IoT" con el título "Telemetría en Vivo" mostrando un listado de medidas en tiempo real: Humedad del Suelo (65.5%), Temperatura del Aire (24.3°C), Intensidad de Luz (450 lux), Radiación UVB (3.50 mW/cm²). Debajo aparece una sección "Nutrientes NPK" con valores de Nitrógeno (N), Fósforo (P) y Potasio (K). Al final hay una sección "Control Manual (Actuadores)" con toggles para activar/desactivar Bomba de Agua y Lámpara UV. El usuario puede deslizar verticalmente para ver todos los datos, o deslizar hacia atrás para regresar a la vista anterior. Este flujo proporciona monitoreo detallado para usuarios avanzados.
 
+
+
+**Figura N°129**
+*User Flow Diagram 5 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/iot_telemetry.png" alt="User Flow Diagram 5 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4404,9 +7073,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** El usuario accede a la pestaña "Tareas" donde visualiza un listado completo de tarjetas de tareas agrupadas cronológicamente. Cada tarjeta muestra un icono de tarea (gota azul para riego, sol naranja para luz, hoja verde para fertilización), una descripción clara (ej: "Regada exitosamente - Hace 2 días-Mi Monstera"), el tiempo transcurrido desde que se generó la tarea, y un checkbox circular a la derecha sin marcar. Las tarjetas tienen fondo gris oscuro con texto blanco. El encabezado muestra "Cuidados" con un ícono de número "17" indicando la cantidad total de tareas. El usuario puede deslizar hacia abajo para ver más tareas, o tocar una tarjeta para abrirla y realizar la acción. Este flujo proporciona una vista unificada de todas las responsabilidades de cuidado.
 
+
+
+**Figura N°130**
+*User Flow Diagram 6 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/tasks_management.png" alt="User Flow Diagram 6 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4418,9 +7102,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** Desde el listado de tareas, el usuario toca una tarjeta de tarea (ej: "Regada exitosamente"). Se abre un modal de confirmación preguntando "¿Completaste exitosamente regada en Mi Monstera?" con dos opciones: "Cancelar" y "Aceptar" (con toggle azul activado). El usuario toca "Aceptar" para confirmar que completó la acción. El sistema registra la tarea como completada, el modal se cierra, y el checkbox en la tarjeta se marca (pasa de vacío a marcado). Opcionalmente, la tarjeta puede cambiar a un estado visual diferente (atenuado o con check verde) indicando finalización. El usuario es automáticamente devuelto al listado de tareas donde puede confirmar otras acciones pendientes. Este flujo asegura un registro preciso de acciones completadas.
 
+
+
+**Figura N°131**
+*User Flow Diagram 7 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/task_confirmation.png" alt="User Flow Diagram 7 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4432,9 +7131,24 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Flujo:** El usuario toca el ícono de perfil (usuario) en la pestaña "Perfil" del menú inferior. Se abre la pantalla "Mi Perfil" mostrando un avatar circular en la parte superior, una sección "Información de Perfil" con Nombre Completo (ej: "David Perez Garcia") y Email (ej: "david.perez@example.com"), un botón morado "Editar Perfil" y una sección "Plan de Suscripción" mostrando el plan actual (ej: "Plan Actual: BASIC") con un icono de carrito. Al tocar "Editar Perfil", se abre una pantalla con campos editables para Nombres, Apellidos y Correo. El usuario modifica los datos, toca el botón "Guardar Cambios" (verde) y regresa a la pantalla de perfil con los datos actualizados. Este flujo permite personalización y gestión de cuenta en mobile.
 
+
+
+**Figura N°132**
+*User Flow Diagram 8 Mobile*
+
 <p align="center">
+
   <img src="Images/mockups/mobile/edit_profile.png" alt="User Flow Diagram 8 - Mobile" width="600">
+
+
 </p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
 
 ---
 
@@ -4446,8 +7160,35 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 **Ampliación TB2.** Los enlaces Figma existentes permiten recorrer jerarquía, navegación y transiciones. La retroalimentación prevista incluye validación junto al campo, indicador de envío, confirmación de guardado y retorno consistente desde modales. El foco debe volver al control que abrió el diálogo y los mensajes deben poder percibirse sin depender de animación o color. Estas condiciones se validarán en la interfaz ejecutable; Figma no demuestra semántica accesible ni consumo de API.
 
+
+
+
+
+
+**Figura N°133**
+*Pantalla de diseño web asociada al recorrido de plantas del prototipo*
+
 <p align="center"><img src="Images/mockups/DashBoard_Plantas.png" alt="Pantalla de diseño web asociada al recorrido de plantas del prototipo" width="650"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+**Figura N°134**
+*Pantalla de diseño móvil asociada al recorrido de plantas del prototipo*
+
 <p align="center"><img src="Images/mockups/mobile_mis_plantas.png" alt="Pantalla de diseño móvil asociada al recorrido de plantas del prototipo" width="300"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
 
 **Video de demostración web — Microsoft Stream:** **[PEGAR ENLACE REAL]**; mostrar registro, creación de planta, tarea y recuperación ante error. **Video de demostración móvil — Microsoft Stream:** **[PEGAR ENLACE REAL]**; mostrar listado, detalle, vinculación y perfil. Los enlaces interactivos se conservan a continuación. El video de entrevistas iniciales no se reutiliza como demostración de prototipo.
 
@@ -4455,14 +7196,44 @@ Esta sección presenta el prototipo de la aplicación web orientada al cuidado d
 
 link del prototipo de la aplicación web: [prototipo web](https://www.figma.com/proto/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=185-4&p=f&t=YaSL2qy6CTbiqSX6-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A4&starting-point-node-id=185%3A4&show-proto-sidebar=1)
 
+
+
+
+**Figura N°135**
+*prototype web*
+
 <a href="https://ibb.co/G3Gp6k6G"><img src="https://i.ibb.co/prNw7Z7N/prototype-web.png" alt="prototype-web" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 
 Esta sección presenta el prototipo de la aplicación móvil orientada al cuidado de plantas mediante el uso de tecnología IoT, integrando sensores y actuadores para optimizar su mantenimiento. Las decisiones de interacción se basan en una arquitectura de información clara, donde la navegación principal se organiza mediante una barra inferior que permite acceder rápidamente a las vistas de plantas, tareas y perfil. A partir de la pantalla principal, el usuario puede visualizar sus plantas registradas y acceder al detalle de cada una, donde se muestran datos relevantes y opciones para monitoreo y control. Los flujos de interacción contemplan acciones como agregar nuevas plantas, vincular dispositivos IoT, revisar condiciones ambientales y ejecutar tareas automatizadas o manuales. La navegación sigue un enfoque intuitivo y jerárquico, alineado con los User Flow Diagrams, permitiendo transiciones fluidas entre pantallas y asegurando que el usuario pueda gestionar el cuidado de sus plantas de manera eficiente y centralizada.
 
 link del prototipo de la aplicación móvil: [prototipo móvil](https://www.figma.com/proto/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=2088-401&p=f&t=abAPWSt2DZDGdUK0-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A4&starting-point-node-id=2088%3A401&show-proto-sidebar=1)
 
+
+
+
+**Figura N°136**
+*prototype*
+
 <a href="https://ibb.co/ddVhZnw"><img src="https://i.ibb.co/8WfhkFL/prototype.png" alt="prototype" border="0"></a>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
 
 
 ## 6.6. IoT Device Design
@@ -4593,6 +7364,12 @@ Este capítulo conserva el avance TB2 del **12 de noviembre de 2026** y lo ampl�
 
 ### 7.1.1. Software Development Environment Configuration
 
+
+
+
+**Tabla N°49**
+*Software Development Environment Configuration*
+
 | Categoría | Producto | Versión / propósito en PlantSync | Acceso oficial |
 |---|---|---|---|
 | Project Management | GitHub | Repositorios, revisión de cambios e historial; no se encontró un tablero TB2 publicado en el informe | https://github.com |
@@ -4612,9 +7389,24 @@ Este capítulo conserva el avance TB2 del **12 de noviembre de 2026** y lo ampl�
 | Software Deployment | Render / Aiven / Netlify | API, base de datos MySQL y aplicación web respectivamente | https://render.com / https://aiven.io / https://www.netlify.com |
 | Software Documentation | Markdown / Mermaid / OpenAPI | Informe, arquitectura y contrato REST | https://www.markdownguide.org / https://mermaid.js.org / https://www.openapis.org |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 Las versiones exactas de dependencias se toman de `pom.xml`, `package.json` y los archivos de bloqueo de cada repositorio. La presencia de una herramienta en el diseño no acredita una suscripción contratada ni su uso por todos los integrantes.
 
 ### 7.1.2. Source Code Management
+
+
+
+
+**Tabla N°50**
+*Source Code Management*
 
 | Producto digital | Repositorio / evidencia | Alcance del corte |
 |---|---|---|
@@ -4626,6 +7418,15 @@ Las versiones exactas de dependencias se toman de `pom.xml`, `package.json` y lo
 | Landing Page | [NaturaTech-landing-page](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-landing-page) | Actualización TF1: implementación HTML/CSS/JavaScript; referencia de publicación `https://plantsync-landing.netlify.app/` en su README |
 | Mobile App | [NaturaTech-mobile-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-mobile-app) | Actualización TF1: código Flutter, pruebas y APK debug local del 27/11; no se acredita publicación en tiendas |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 **Política de ramas.** Se propone consolidar GitFlow: `main` para versiones publicables, `develop` para integración, `feature/<story>-<description>` para trabajo aislado, `release/<version>` para estabilización y `hotfix/<description>` para correcciones urgentes. El historial del informe sí muestra `main`, `develop`, ramas `feature/*` y merges; no permite afirmar que todos los repositorios ya aplican el flujo completo. Antes de adoptar `release/*` se debe acordar protección de ramas y revisión de pull requests.
 
 **Versionamiento.** Se adopta como criterio de publicación Semantic Versioning 2.0.0: `MAJOR.MINOR.PATCH`; `v1.0.0` será una etiqueta de entrega cuando se cumplan sus criterios, no una etiqueta existente acreditada en este corte. Cambios incompatibles del contrato requieren incremento mayor; capacidades compatibles, menor; correcciones compatibles, parche.
@@ -4633,6 +7434,12 @@ Las versiones exactas de dependencias se toman de `pom.xml`, `package.json` y lo
 **Mensajes.** Para nuevos commits se establece `<type>(<scope>): <description>` con `feat`, `fix`, `docs`, `test`, `chore`, `refactor` y `build`. Los mensajes históricos se transcriben literalmente, incluso cuando no cumplen la convención. No se reescribe evidencia para aparentar uniformidad. Referencias: [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/), [SemVer](https://semver.org/spec/v2.0.0.html) y [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 ### 7.1.3. Source Code Style Guide & Conventions
+
+
+
+
+**Tabla N°51**
+*Source Code Style Guide & Conventions*
 
 | Lenguaje / artefacto | Convención de trabajo | Comprobación |
 |---|---|---|
@@ -4643,6 +7450,15 @@ Las versiones exactas de dependencias se toman de `pom.xml`, `package.json` y lo
 | SQL / Flyway | Migraciones versionadas; no modificar una migración ya aplicada; cambios de esquema revisables | Pruebas MySQL y validación de esquema; H2 no reemplaza esta comprobación |
 | REST / JSON | Recursos en inglés, verbos HTTP semánticos, errores seguros y DTOs explícitos | OpenAPI, pruebas de autorización y consumo desde frontend |
 | Gherkin | `Feature`, `Scenario`, `Given`, `When`, `Then` en inglés; un comportamiento observable por escenario | Las especificaciones de 7.2.1.4 son propuestas; falta integrarlas con un runner BDD |
+
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
 
 Las convenciones son criterios para revisión; no se declara conformidad automática con una guía externa que no esté configurada como verificador. Las claves, JWT, contraseñas, frases semilla y claves privadas quedan fuera del repositorio y de las capturas del informe.
 
@@ -4658,7 +7474,18 @@ El despliegue vigente separa **Netlify → Render → Aiven MySQL**. Spring Boot
 6. Confirmar navegación SPA, CORS y registro/login desde Netlify. Ejecutar el recorrido con cuenta nueva y registrar commit, fecha y resultado.
 7. Habilitar cada integración después de comprobarla: Gemini con consulta y fotografía botánica; simulador con telemetría y recibo; Sepolia con firma de usuario, contrato y cuenta emisora autorizada.
 
+
+
+
+
+
+**Figura N°137**
+*Diagrama de despliegue del diseño arquitectónico original*
+
 <p align="center"><img src="Images/cap4/C4/diagram_deploy.png" alt="Diagrama de despliegue del diseño arquitectónico original" width="850"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
 
 La imagen conserva la arquitectura de diseño del capítulo IV. Sus proveedores y nodos deben contrastarse con la configuración vigente; no es una captura de la consola Render ni acredita despliegue físico. La siguiente vista explicita el entorno implementado y las conexiones aún sujetas a validación:
 
@@ -4682,6 +7509,9 @@ Se organiza la evidencia disponible bajo Sprint 1 conforme a la rúbrica TB2. La
 
 #### 7.2.1.1. Sprint Planning 1
 
+**Tabla N°52**
+*Sprint Planning 1*
+
 | Campo | Contenido |
 |---|---|
 | Sprint # | Sprint 1 |
@@ -4696,13 +7526,38 @@ Se organiza la evidencia disponible bajo Sprint 1 conforme a la rúbrica TB2. La
 | Sprint 1 Velocity | No calculable sin compromiso inicial y aceptación de historias completas |
 | Sum of Story Points | Subconjunto de trazabilidad de 7.2.1.2: 32 puntos del Product Backlog; no constituye velocidad ni compromiso histórico |
 
+**Nota.** Elaboración propia.
+
+
 #### 7.2.1.2. Sprint Backlog 1
 
 Se reutilizan los identificadores y estimaciones del Product Backlog. Los identificadores `TB2-Txx` organizan esta revisión y no se presentan como tickets históricos. No hay horas ni asignaciones individuales verificadas para estas tareas; el autor de un commit no reemplaza un registro de asignación. `Done` solo procede al satisfacer todos los criterios de la historia.
 
+**Figura N°138**
+*Product Backlog previo, referencia de priorización*
+
 <p align="center"><img src="Images/cap3/Product_Backlog.png" alt="Product Backlog previo, referencia de priorización" width="850"></p>
 
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+
 **Tablero Sprint 1:** pendiente de agregar URL y captura del tablero real. La imagen anterior acredita el Product Backlog previo, no un tablero Sprint 1 actualizado.
+
+
+
+
+**Tabla N°53**
+*Sprint Backlog 1*
 
 | User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---|---|---|
@@ -4716,11 +7571,26 @@ Se reutilizan los identificadores y estimaciones del Product Backlog. Los identi
 | US02 | Vinculación de dispositivo IoT con la cuenta | TB2-T08 | Link an owned node | Crear nodo asociado; falta flujo con cliente móvil y telemetría de extremo a extremo | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Parcial |
 | US11 | Subir fotos de una planta | TB2-T09 | Validate image analysis | Carga asíncrona, historial y error seguro del proveedor | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | Bloqueado para resultado real de IA |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 Los puntos del subconjunto son 2 + 1 + 3 + 5 + 3 + 5 + 5 + 5 + 3 = **32**. Esta suma proviene del capítulo III y no mide trabajo terminado. Las ampliaciones del agente y Web3 deben vincularse también a sus criterios del backlog antes de cerrar el sprint.
 
 #### 7.2.1.3. Development Evidence for Sprint Review
 
 Los hashes y mensajes siguientes se consultaron directamente con `git log`. Se conserva su escritura original; todos los commits de código listados pertenecen a la rama local `main`. El contenido del informe se consulta en `develop`.
+
+
+
+
+**Tabla N°54**
+*Development Evidence for Sprint Review*
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
 |---|---|---|---|---|---|
@@ -4732,11 +7602,24 @@ Los hashes y mensajes siguientes se consultaron directamente con `git log`. Se c
 | NaturaTech-web-service | main | `4078ffb` | `doc: Change a principal readme` | Sin cuerpo | 2026-11-12 |
 | NaturaTech-report | develop | `a60165a` | `Merge pull request #26 from 1ASI0728-2620-9077-NaturaTech/main` | `compare` | 2026-11-12 |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 Estos commits acreditan cambios versionados; no prueban por sí solos que Render o Netlify hayan publicado exactamente ese SHA ni que una integración externa responda correctamente.
 
 #### 7.2.1.4. Testing Suite Evidence for Sprint Review
 
 El registro técnico del 11/11/2026 informa **99 pruebas frontend aprobadas**, type checking y build correctos. En backend, `mvn verify` finalizó con **88 pruebas ejecutadas y 4 pruebas MySQL omitidas**, y **85,47 % de cobertura de instrucciones** frente a un umbral de 80 %. No se vuelven a presentar esos resultados como una nueva ejecución del 12/11 ni como cobertura de todos los requisitos.
+
+
+**Tabla N°55**
+*Testing Suite Evidence for Sprint Review*
 
 | Nivel | Evidencia en código | Alcance / limitación |
 |---|---|---|
@@ -4746,6 +7629,9 @@ El registro técnico del 11/11/2026 informa **99 pruebas frontend aprobadas**, t
 | Rewards | `TelemetryEligibilityTest`, `SepoliaClientTest`, `RewardWorkerTest` | Reglas y adaptadores; no acreditan una transacción real en Sepolia |
 | Frontend | Suite Vitest / Vue Test Utils | Modales, errores, onboarding y flujo de firma con proveedor sustituido en pruebas; no sustituye un E2E con Rabby |
 | Acceptance Tests | Especificaciones Gherkin siguientes | Propuestas documentales; no se encontraron `.feature` ni Step Definitions ejecutables en el backend revisado |
+
+**Nota.** Elaboración propia.
+
 
 **Especificación propuesta `registration.feature` — US14 / US13.** Su incorporación como prueba ejecutable requiere un runner BDD y Step Definitions; no se atribuye una clase inexistente.
 
@@ -4795,14 +7681,35 @@ Feature: First plant onboarding
     And it should allow me to review the collection before retrying
 ```
 
+
+
+
+**Tabla N°56**
+*Testing Suite Evidence for Sprint Review*
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
 |---|---|---|---|---|---|
 | NaturaTech-web-service | main | `5a96dfc` | `fix: fix the agent of gemini` | Sin cuerpo; incluye cambios bajo `src/test` | 2026-11-11 |
 | NaturaTech-web-service | main | `09944af` | `fix: add new rules from deployment in render` | Sin cuerpo; incluye cambios bajo `src/test` | 2026-11-11 |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
 La tabla conserva mensajes `fix:` porque son los reales. No existe un commit `test:` dedicado que deba inventarse para completar la evidencia.
 
 #### 7.2.1.5. Execution Evidence for Sprint Review
+
+
+
+
+**Tabla N°57**
+*Execution Evidence for Sprint Review*
 
 | Recorrido | Resultado registrado el 11/11/2026 | Qué falta demostrar |
 |---|---|---|
@@ -4814,14 +7721,33 @@ La tabla conserva mensajes `fix:` porque son los reales. No existe un commit `te
 | Billetera | Consulta y desafío 200 | Firma Rabby real, rechazo/cambio de cuenta y emisión autorizada |
 | Landing, idioma, términos | Diseño e historias disponibles | Publicación identificada, ambos idiomas y enlaces legales efectivos |
 
+**Nota.** Elaboración propia.
+
+
+
+**Figura N°139**
+*Diseño la app web*
+
 <p align="center"><img src="Images/mockups/DashBoard_Plantas.png" alt="Diseño de referencia de Mis plantas; no es captura de la prueba HTTP" width="700"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+**Figura N°140**
+*Diseño de la app web*
+
 <p align="center"><img src="Images/mockups/Tareas.png" alt="Diseño de referencia de tareas de cuidado" width="700"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
 
 **Sprint Review — Microsoft Stream:** **[PEGAR AQUÍ EL ENLACE REAL]**. **Fecha, duración y SHA mostrado:** **[COMPLETAR AL PUBLICAR]**. Grabar una cuenta nueva, los estados vacíos, formularios, persistencia, manejo de fallos y estado real de las integraciones. Las imágenes anteriores son artefactos de diseño existentes, no capturas de ejecución de Render.
 
 #### 7.2.1.6. Services Documentation Evidence for Sprint Review
 
 Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los fragmentos JSON siguientes ilustran campos del contrato y omiten datos personales; no son transcripciones de usuarios reales. Cuando el cuerpo completo no está acreditado se indica expresamente, en lugar de inventar un esquema.
+
+**Tabla N°58**
+*Services Documentation Evidence for Sprint Review*
 
 | Endpoint | Verbo HTTP | Descripción / Acción | Parámetros / Request Body | Response de ejemplo (JSON) + HTTP |
 |---|---|---|---|---|
@@ -4838,9 +7764,15 @@ Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los
 | `/wallet/verify` | POST | Verificar firma | `{"challengeId":"<id>","signature":"<signature>"}` | Resultado de vinculación; pendiente de prueba con billetera real |
 | `/capabilities` | GET | Consultar capacidades | Sin cuerpo | 200; fragmento `{"assistant":true,"rewards":false}`; habilitación no implica disponibilidad del proveedor |
 
+**Nota.** Elaboración propia.
+
 **OpenAPI / Swagger UI:** revisar configuración `springdoc` del commit publicado y registrar su URL accesible **[PEGAR URL VERIFICADA]**. No se encontró captura local de Swagger que pueda presentarse como evidencia. **Captura y commit de documentación:** **[AGREGAR DESPUÉS DE VERIFICAR]**. Los commits de 7.2.1.3 identifican la implementación consultada, no una publicación específica de Swagger.
 
 #### 7.2.1.7. Software Deployment Evidence for Sprint Review
+
+
+**Tabla N°59**
+*Software Deployment Evidence for Sprint Review*
 
 | Producto | URL / proveedor | Evidencia disponible | Pendiente para entrega |
 |---|---|---|---|
@@ -4850,11 +7782,17 @@ Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los
 | IoT | Simulador externo que consume la API | Código y configuración de simulación | Proceso ejecutándose, lectura reciente y recibos de comandos |
 | Web3 | Ethereum Sepolia, chain ID 11155111 | Contrato y adaptador en código; desafío de firma | Dirección del contrato y transacción confirmada verificable |
 
+**Nota.** Elaboración propia.
+
 GitHub Actions verifica código; Netlify construye el cliente desde su repositorio. No se afirma CD automático de Render, ya que la configuración revisada desactiva su disparador. Falta anexar capturas de paneles cloud: las imágenes C4 existentes no las reemplazan. Las variables privadas se documentan por nombre y propósito en los repositorios, nunca por valor.
 
 #### 7.2.1.8. Team Collaboration Insights during Sprint
 
 La revisión identifica a `ALAYA1803` como autor de los commits recientes de frontend y backend, y a Rodrigo Alaya como autor del merge del informe del 12/11. En el historial previo aparecen otros identificadores, incluido `DekayTheOne`; falta confirmar su correspondencia con integrantes antes de atribuirles tareas. El trabajo de diseño, pruebas, comunicación y revisión no puede medirse únicamente por cantidad de commits.
+
+
+**Tabla N°60**
+*Team Collaboration Insights during Sprint*
 
 | Integrante | Evidencia individual TB2 disponible | Complemento requerido |
 |---|---|---|
@@ -4864,7 +7802,33 @@ La revisión identifica a `ALAYA1803` como autor de los commits recientes de fro
 | Ivan Jeanpierre La Madrid Lozano | Integrante registrado en portada; falta evidencia individual TB2 | Cuenta GitHub, artefactos y exposición TB2 |
 | Diego Sebastian Zuñiga Murillo | Integrante registrado en portada; falta evidencia individual TB2 | Cuenta GitHub, artefactos y exposición TB2 |
 
+**Nota.** Elaboración propia.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°141**
+*GitHub Insights histórico del informe, no actualización TB2*
+
 <p align="center"><img src="Images/insights/insight1.png" alt="GitHub Insights histórico del informe, no actualización TB2" width="650"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
 
 La captura corresponde a la evidencia histórica ya incluida. Para TB2 se debe agregar un corte de Contributors/Pulse que muestre el intervalo de semanas 8–12 y los repositorios pertinentes, sin reasignar autorías ni inventar revisiones.
 
@@ -4873,6 +7837,9 @@ La captura corresponde a la evidencia histórica ya incluida. Para TB2 se debe a
 El segundo bloque de implementación consolida la evolución de los productos digitales para TF1. El corte documental es el **29 de noviembre de 2026** y se apoya en los cuatro repositorios locales indicados por el equipo. Los commits permiten identificar cambios posteriores a TB2; no permiten reconstruir por sí solos reuniones, horas trabajadas, asignaciones ni aceptación de historias completas.
 
 #### 7.2.2.1. Sprint Planning 2
+
+**Tabla N°61**
+*Sprint Planning 2*
 
 | Campo | Registro sustentado |
 |---|---|
@@ -4884,9 +7851,15 @@ El segundo bloque de implementación consolida la evolución de los productos di
 | Reunión, participantes y acuerdos | No se dispone de un acta verificable en los archivos revisados |
 | Velocidad y horas | No calculables sin compromiso inicial, registro de esfuerzo y aceptación de historias |
 
+**Nota.** Elaboración propia.
+
+
 #### 7.2.2.2. Sprint Backlog 2
 
 La siguiente tabla organiza el trabajo observado para su revisión. Los identificadores `TF-Dxx` se crean como referencias documentales; no representan tickets históricos. No se asignan horas ni responsables que no estén registrados. Las capacidades emergentes se describen por su evidencia técnica y no se declaran aceptadas únicamente por existir una pantalla.
+
+**Tabla N°62**
+*Sprint Backlog 2*
 
 | Referencia | Producto / trabajo | Relación con requisitos | Resultado observable al corte |
 |---|---|---|---|
@@ -4898,9 +7871,15 @@ La siguiente tabla organiza el trabajo observado para su revisión. Los identifi
 | TF-D06 | Landing y comunicación del producto | Presentación de beneficios y acceso a la plataforma | HTML/CSS/JavaScript, selector de idioma, formularios de validación e iframe del video del producto |
 | TF-D07 | Documentación de cierre | Sustento técnico y requerimiento docente | Sprint 2 y tecnologías emergentes documentados; propuesta obligatoria de n8n en 4.1.1 |
 
+**Nota.** Elaboración propia.
+
+
 #### 7.2.2.3. Development Evidence for Sprint Review
 
 Se transcriben hashes, fechas y mensajes del historial local. El identificador de autor registrado para estos commits es `ALAYA1803`; no se utiliza ese dato para atribuir todo el trabajo del producto ni para inferir aportes de otros integrantes.
+
+**Tabla N°63**
+*Development Evidence for Sprint Review*
 
 | Repositorio | Commit | Fecha | Mensaje registrado | Evidencia asociada |
 |---|---|---|---|---|
@@ -4912,9 +7891,15 @@ Se transcriben hashes, fechas y mensajes del historial local. El identificador d
 | NaturaTech-mobile-app | `dada009` | 27/11/2026 | `fix: correct design and links for a new backend and new funtions` | Adaptación visual, enlaces e integraciones móviles |
 | NaturaTech-landing-page | `123e03c` | 29/11/2026 | `chore: add new video about the product` | Incorporación del video del producto |
 
+**Nota.** Elaboración propia.
+
+
 Las rutas de código y los repositorios del anexo A permiten localizar los artefactos. La revisión respeta los mensajes originales, aunque algunos no sigan la convención propuesta en 7.1.2.
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+**Tabla N°64**
+*Testing Suite Evidence for Sprint Review*
 
 | Producto / nivel | Evidencia | Resultado y límite |
 |---|---|---|
@@ -4927,6 +7912,9 @@ Las rutas de código y los repositorios del anexo A permiten localizar los artef
 | Móvil — ejecución del 29/11/2026 | `flutter test`, invocando el SDK configurado en package_config.json | **10 pruebas aprobadas**. Verifican los casos de workspace y widgets definidos en la suite; no equivalen a una prueba en teléfono o con proveedores reales. |
 | Landing — inspección estática | `index.html` y `script.js` | Se verificó la presencia de validación de correo, cambio de idioma, enlace a la web e iframe del producto. No se realizó una evaluación visual ni una prueba de recepción de correos. |
 
+**Nota.** Elaboración propia.
+
+
 No se recalcula cobertura global mezclando estos resultados. Las pruebas del navegador, del backend, de Flutter y del contrato verifican unidades distintas; su suma no expresa un porcentaje de funcionalidades completadas.
 
 Los cinco casos omitidos por Maven corresponden a cuatro pruebas de `MySqlMigrationTest` que requieren la propiedad `mysql.it` y una prueba `SepoliaLiveSmokeTest` que requiere `sepolia.live`. No se activaron estas integraciones durante esta revisión: el resultado no se utiliza como evidencia de migraciones sobre MySQL real ni de emisión en Sepolia. Las pruebas de contrato y simulador recién citadas se ejecutaron localmente y por separado.
@@ -4934,6 +7922,9 @@ Los cinco casos omitidos por Maven corresponden a cuatro pruebas de `MySqlMigrat
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
 La evidencia de este corte incluye pruebas y compilación web, Maven verify con control de cobertura, diez pruebas Flutter, inspección del código de los cuatro productos y un APK de desarrollo existente. No se inició una sesión autenticada en producción ni se realizaron acciones sobre dispositivos o billeteras de usuarios durante esta revisión.
+
+**Tabla N°65**
+*Execution Evidence for Sprint Review*
 
 | Flujo | Recorrido implementado | Evidencia revisada y alcance |
 |---|---|---|
@@ -4944,11 +7935,17 @@ La evidencia de este corte incluye pruebas y compilación web, Maven verify con 
 | Medallas móvil | Consulta de billetera y retos → apertura de web para firma → actualización al regresar | `green_rewards_page.dart`; las emisiones `SUBMITTED` se consultan cada 15 segundos sin reenviar la reclamación |
 | Landing | Navegación por secciones → interacción con formulario → acceso a PlantSync | El formulario intercepta `submit`, valida formato y muestra un enlace a la web. No contiene envío HTTP de la suscripción. |
 
+**Nota.** Elaboración propia.
+
+
 El archivo `build/app/outputs/flutter-apk/app-debug.apk` existe en el proyecto móvil: **188 407 708 bytes**, con modificación registrada el **27/11/2026**. Su existencia acredita un artefacto de desarrollo disponible; no una instalación comprobada en teléfono, una firma de distribución ni publicación en tiendas.
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
 La API común concentra las reglas utilizadas por web y móvil. La documentación del backend incluye README, `docs/contrato-integracion-vigente.md`, `docs/configuracion-y-despliegue.md` y `docs/migraciones-mysql.md`. Swagger UI y OpenAPI son los puntos de consulta del contrato publicado; debe contrastarse su versión con el commit que se demuestre.
+
+**Tabla N°66**
+*Services Documentation Evidence for Sprint Review*
 
 | Capacidad | Ruta / operación revisada | Cliente y responsabilidad |
 |---|---|---|
@@ -4961,9 +7958,15 @@ La API común concentra las reglas utilizadas por web y móvil. La documentació
 | Billetera | `GET /api/v1/wallet` | Consulta de la vinculación; la firma Rabby se realiza desde la web |
 | Recompensas | `POST /api/v1/rewards` y `POST /api/v1/rewards/{id}/claim` | Inscripción y reclamación sujetas a autorización, elegibilidad y configuración |
 
+**Nota.** Elaboración propia.
+
+
 Estas rutas se contrastaron con el código y el consumidor móvil. La inspección no sustituye una prueba HTTP autenticada contra el entorno publicado.
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+**Tabla N°67**
+*Software Deployment Evidence for Sprint Review*
 
 | Producto | Configuración / artefacto | Estado que puede sostenerse |
 |---|---|---|
@@ -4973,6 +7976,9 @@ Estas rutas se contrastaron con el código y el consumidor móvil. La inspecció
 | Landing | HTML, CSS y JavaScript; referencia `https://plantsync-landing.netlify.app/` en su README | Sitio implementado en el repositorio; URL y commit publicados requieren comprobación de entrega |
 | Móvil | APK debug del 27/11/2026 y URL API definida con `API_BASE_URL` | Artefacto Android de desarrollo disponible; publicación en tiendas e instalación en dispositivo no acreditadas |
 | IA, IoT y Web3 | Adaptadores, simulador, contrato y opciones de configuración | Implementación en código; cada integración requiere evidencia propia para declararse operativa en el entorno final |
+
+**Nota.** Elaboración propia.
+
 
 La revisión documental no realizó push, despliegues ni emisión de transacciones. Para acreditar la versión final deben adjuntarse el commit desplegado y capturas o grabaciones del recorrido en cada producto, conservando las condiciones reales de habilitación de sus integraciones.
 
@@ -5057,6 +8063,9 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
 
 <br>
 
+**Tabla N°68**
+*Expertos cuidadores de plantas: Entrevista 1*
+
 <table align="center">
   <tr>
     <th colspan="2" style="text-align:center">Entrevista 1</th>
@@ -5094,7 +8103,13 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <br>
+
+**Tabla N°69**
+*Expertos cuidadores de plantas: Entrevista 2*
 
 <table align="center">
   <tr>
@@ -5133,11 +8148,17 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <br>
 
 <h3>Cuidadores de plantas principiantes</h3>
 
 <br>
+
+**Tabla N°70**
+*Cuidadores de plantas principiantes: Entrevista 1*
 
 <table align="center">
   <tr>
@@ -5176,7 +8197,13 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <br>
+
+**Tabla N°71**
+*Cuidadores de plantas principiantes: Entrevista 2*
 
 <table align="center">
   <tr>
@@ -5215,8 +8242,14 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <br>
 
+
+**Tabla N°72**
+*Cuidadores de plantas principiantes: Entrevista 3*
 
 <table align="center">
   <tr>
@@ -5255,6 +8288,9 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <br>
 
 <h2>Aplicación móvil con IoT</h2>
@@ -5262,6 +8298,9 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
 <h3>Expertos cuidadores de plantas</h3>
 
 <br>
+
+**Tabla N°73**
+*Expertos cuidadores de plantas: Entrevista 1*
 
 <table align="center">
   <tr>
@@ -5300,6 +8339,12 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
+**Tabla N°74**
+*Expertos cuidadores de plantas: Entrevista 1*
+
 <table align="center">
   <tr>
     <th colspan="2" style="text-align:center">Entrevista 1</th>
@@ -5337,8 +8382,14 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <h3>Cuidadores de plantas principiantes</h3>
 <br>
+**Tabla N°75**
+*Cuidadores de plantas principiantes: Entrevista 1*
+
 <table align="center">
   <tr>
     <th colspan="2" style="text-align:center">Entrevista 1</th>
@@ -5376,7 +8427,13 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 <br>
+**Tabla N°76**
+*Cuidadores de plantas principiantes: Entrevista 1*
+
 <table align="center">
   <tr>
     <th colspan="2" style="text-align:center">Entrevista 1</th>
@@ -5414,7 +8471,13 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
   </tr>
 </table>
 
+**Nota.** Elaboración propia.
+
+
 **Síntesis cualitativa de los registros de validación.** Los resúmenes aportados convergen en el valor de organizar tareas y consultar orientación. Pedro Vargas destaca recordatorios y propone medir acidez del suelo; Dione Ostos valora la configuración de parámetros y, en el registro móvil, pide seguir probando antes de recomendar. Luz María Jorge solicita orientación sobre abonos. José Gutierrez aprecia el asistente y rechaza alertas sonoras molestas; Maria Fernanda Peña prefiere otra forma de aviso al zumbido. Los comentarios muestran preferencias distintas sobre sonido, por lo que no se deduce una aceptación uniforme de ese canal.
+
+**Tabla N°77**
+*Cuidadores de plantas principiantes*
 
 | Hallazgo del registro | Relación con la solución actual | Interpretación para el cierre |
 |---|---|---|
@@ -5424,6 +8487,9 @@ Preguntas para personas con poca experiencia o iniciantes en el cuidado de plant
 | Solicitudes de pH y orientación de abono | No existe un campo de pH ni un módulo especializado acreditado | Son solicitudes de evolución, no funcionalidades terminadas |
 | Preferencias diferentes sobre buzzer | Configuración de actuadores y avisos locales | Justifica control explícito del usuario; no asumir que un sonido conviene a todos |
 | Problemas de notificaciones y temperatura reportados en el resumen de Marcelo | Flujos de datos y presentación de estados | Mantener trazabilidad del caso y repetirlo antes de afirmar que quedó resuelto |
+
+**Nota.** Elaboración propia.
+
 
 Esta síntesis se basa en los textos del informe, no en una nueva reproducción de las grabaciones. La ficha rotulada Yakeli Apaza menciona Yanina en su resumen; se conserva como inconsistencia de identificación de la fuente y sus observaciones no se atribuyen a una persona distinta sin contrastar el video.
 
@@ -5439,6 +8505,9 @@ Esta evaluación conserva los hallazgos técnicos documentados en TB2. La sínte
 
 **ESCALA DE SEVERIDAD**
 
+**Tabla N°78**
+*Evaluaciones según heurísticas*
+
 | Nivel | Descripción |
 |---|---|
 | 1 | Problema superficial o poco frecuente; corrección si hay disponibilidad |
@@ -5446,7 +8515,13 @@ Esta evaluación conserva los hallazgos técnicos documentados en TB2. La sínte
 | 3 | Problema mayor, frecuente o difícil de resolver; prioridad alta |
 | 4 | Problema muy grave que impide continuar; corregir antes del lanzamiento del flujo afectado |
 
+**Nota.** Elaboración propia.
+
+
 **TABLA RESUMEN**
+
+**Tabla N°79**
+*Evaluaciones según heurísticas*
 
 | # | Problema | Escala de severidad | Heurística / Principio violado |
 |---|---|---|---|
@@ -5455,6 +8530,9 @@ Esta evaluación conserva los hallazgos técnicos documentados en TB2. La sínte
 | H03 | Omitir próximo riego provocaba error 500 al crear planta | 3 | Usability: prevención y explicación de errores |
 | H04 | Vincular nodo puede interpretarse como tener telemetría activa si no se diferencia su estado | 3 | Information Architecture: claridad; Usability: correspondencia con el mundo real — riesgo por validar |
 | H05 | No se cuenta con medición de contraste, teclado y foco de los recorridos completos | Por determinar | Inclusive Design: experiencia comparable — verificación pendiente, no incumplimiento confirmado |
+
+**Nota.** Elaboración propia.
+
 
 **DESCRIPCIÓN DE PROBLEMAS**
 
@@ -5468,8 +8546,45 @@ Esta evaluación conserva los hallazgos técnicos documentados en TB2. La sínte
 
 **H05 — Sin severidad asignada.** Los diseños no permiten certificar accesibilidad del DOM final. **Recomendación:** medir contraste, navegar solo con teclado, comprobar foco en modales y lectura de errores; registrar criterio WCAG, componente, evidencia y severidad únicamente si se detecta una barrera.
 
+**Figura N°142**
+*Referencia de diseño del formulario de planta para evaluar H03*
+
 <p align="center"><img src="Images/mockups/addplant.png" alt="Referencia de diseño del formulario de planta para evaluar H03" width="650"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Figura N°143**
+*Referencia móvil de vinculación IoT para discutir claridad de estados*
+
 <p align="center"><img src="Images/mockups/mobile/iot_connection.png" alt="Referencia móvil de vinculación IoT para discutir claridad de estados" width="300"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
 
 ## 7.4. Video About-the-Product
 
@@ -5545,6 +8660,9 @@ Las referencias técnicas sustentan el diseño y las herramientas utilizadas. La
 
 ## Anexo A: Procedencia de evidencia TF1
 
+**Tabla N°80**
+*Anexo A: Procedencia de evidencia TF1*
+
 | Producto | Repositorio | Referencia del estado local revisado |
 |---|---|---|
 | Web | [NaturaTech-web-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-web-app) | HEAD `b16c301`; 108 pruebas, tipos y build ejecutados el 29/11/2026 |
@@ -5552,9 +8670,15 @@ Las referencias técnicas sustentan el diseño y las herramientas utilizadas. La
 | Móvil | [NaturaTech-mobile-app](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-mobile-app) | HEAD `dada009`; diez pruebas Flutter ejecutadas y APK debug existente |
 | Landing | [NaturaTech-landing-page](https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-landing-page) | HEAD `98da470`; HTML, JavaScript, formularios e iframe del producto |
 
+**Nota.** Elaboración propia.
+
+
 Los identificadores corresponden al historial local, no a una comprobación del commit desplegado. Los resultados ejecutados durante esta revisión se distinguen de los logs históricos y de las descripciones de los README de los proyectos.
 
 ## Anexo B: Evidencias de entrega que requieren cierre
+
+**Tabla N°81**
+*Anexo B: Evidencias de entrega que requieren cierre*
 
 | Requisito | Evidencia disponible | Evidencia adicional necesaria |
 |---|---|---|
@@ -5567,4 +8691,13 @@ Los identificadores corresponden al historial local, no a una comprobación del 
 | Student Outcome y colaboración | Tabla existente e historial de los repositorios | Acciones TF1 por integrante respaldadas por commits, artefactos o intervenciones reales |
 | Artefactos complementarios | Informe Markdown y código de los productos | Exportación PDF, presentación, informe de participación y archivos audiovisuales solicitados |
 
+**Nota.** Elaboración propia.
+
+
 Este cuadro delimita la documentación completada y los materiales que dependen de registros o demostraciones del equipo. No declara cumplidos requisitos cuya evidencia aún no se ha contrastado.
+
+
+
+
+
+
