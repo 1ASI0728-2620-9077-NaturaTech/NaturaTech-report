@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="Images/logotypes/upc-logo.png" alt="Logo de UPC" width="80">
 </p>
 
@@ -57,10 +57,6 @@ Integrantes
       <td style="border: none; padding: 4px;">Almerco Rojas, Jocelyn Damaly</td>
     </tr>
     <tr>
-      <td style="border: none; padding: 4px; font-weight: bold;">U202113432</td>
-      <td style="border: none; padding: 4px;">La Madrid Lozano, Ivan Jeanpierre</td>
-    </tr>
-    <tr>
       <td style="border: none; padding: 4px; font-weight: bold;">U202310636</td>
       <td style="border: none; padding: 4px;">Zuñiga Murillo, Diego Sebastian</td>
     </tr>
@@ -83,21 +79,21 @@ Integrantes
 |-------------|------------|----------------|---------------------------------|
 | 0.1 | 12/09/2026 | Rodrigo Alaya Cabrera | Definición inicial del Solution Profile |
 | 0.1 | 12/09/2026 | Carlos Coca Lavado | Analisis de Competidores y Diseño de las entrevistas |
-| 0.2 | 13/09/2026 | - | Desarrollo del Solution Profile y planteamiento del problema |
-| 0.3 | 14/09/2026 | - | Desarrollo de needfinding, user personas y user task matrix |
+| 0.2 | 13/09/2026 | 	Zuñiga Murillo, Diego Sebastian | Desarrollo del Solution Profile y planteamiento del problema |
+| 0.3 | 14/09/2026 | Almerco Rojas, Jocelyn Damaly | Desarrollo de needfinding, user personas y user task matrix |
 | 0.4 | 15/09/2026 |Rodrigo Alaya Cabrera| Desarrollo de entrevistas y análisis del problema |
-| 0.5 | 16/09/2026 | - | Desarrollo de Impact Mapping y análisis de competidores |
+| 0.5 | 16/09/2026 | 	Zuñiga Murillo, Diego Sebastian | Desarrollo de Impact Mapping y análisis de competidores |
 | 0.6 | 16/09/2026 | Carlos Coca Lavado | Desarrollo de Profile and Preferences Management Context y definición de épicas iniciales |
-| 0.7 | 16/09/2026 | - | Desarrollo del Event Storming colaborativo y definición de bounded contexts |
+| 0.7 | 16/09/2026 | Almerco Rojas, Jocelyn Damaly | Desarrollo del Event Storming colaborativo y definición de bounded contexts |
 | 0.8 | 16/09/2026 | Carlos Coca Lavado | Definición de segmentos objetivos y Startup Profile |
-| 0.9 | 16/09/2026 | - | Desarrollo de diagramas C4 y avance en diseño de base de datos |
-| 0.10 | 16/09/2026 | - | Desarrollo de Lean UX Hypothesis y Technical Stories |
-| 0.11 | 16/09/2026 | - | Redacción y mejora de épicas y User Stories |
+| 0.9 | 16/09/2026 | Almerco Rojas, Jocelyn Damaly | Desarrollo de diagramas C4 y avance en diseño de base de datos |
+| 0.10 | 16/09/2026 | Zuñiga Murillo, Diego Sebastian | Desarrollo de Lean UX Hypothesis y Technical Stories |
+| 0.11 | 16/09/2026 | 	Zuñiga Murillo, Diego Sebastian | Redacción y mejora de épicas y User Stories |
 | 0.12 | 17/09/2026 | Rodrigo Alaya Cabrera | Desarrollo de antecedentes, problemática y entrevistas a empresas mineras |
-| 0.13 | 19/09/2026 |- | Integración final del informe, ajustes de historias de usuario y validación de entregables |
-| 0.14 | 20/09/2026 | - | Desarrollo de Style Guidelines, Information Architecture y sistemas de navegación y búsqueda |
+| 0.13 | 19/09/2026 |	Zuñiga Murillo, Diego Sebastian | Integración final del informe, ajustes de historias de usuario y validación de entregables |
+| 0.14 | 20/09/2026 | Zuñiga Murillo, Diego Sebastian | Desarrollo de Style Guidelines, Information Architecture y sistemas de navegación y búsqueda |
 | 0.15 | 24/09/2026 | Rodrigo Alaya Cabrera | Diseño de wireframes, mockups y user flows para Landing Page, Web App, Mobile App e IoT |
-| 0.16 | 2/10/2026 | - | Desarrollo de prototipos de aplicaciones e integración del diseño UI/UX de la solución |
+| 0.16 | 2/10/2026 | Almerco Rojas, Jocelyn Damaly | Desarrollo de prototipos de aplicaciones e integración del diseño UI/UX de la solución |
 | 0.17 — TB2 | 12/11/2026 | Equipo NaturaTech: Rodrigo Alaya Cabrera; Carlos Andrés Coca Lavado; Jocelyn Damaly Almerco Rojas; Ivan Jeanpierre La Madrid Lozano; Diego Sebastian Zuñiga Murillo. Atribución individual de revisión por confirmar | Actualización documental para semana 12: UX, flujos y prototipos; capítulo VII, SCM, Sprint 1, protocolo y fichas guía de validación, pauta de videos, Student Outcome, conclusiones, bibliografía y anexos. Distingue evidencia real de pendientes de entrega |
 | 0.18 — TF1 | 29/11/2026 | Revisión documental solicitada por Rodrigo Alaya Cabrera | Incorporación del papel de tecnologías emergentes y propuesta obligatoria de n8n en 4.1.1; documentación de Sprint 2 basada en cuatro repositorios, actualización del alcance móvil y landing, conclusiones de cierre y anexo de evidencia y faltantes verificables |
 | 0.19 — TF1 | 29/11/2026 | Revisión integral solicitada por Rodrigo Alaya Cabrera | Cierre de redacción de los siete capítulos en README.md: To-Be, requisitos alineados al contrato, ADD, arquitectura actual, diccionario táctico y diagramas derivados de código/SQL, UX implementada, síntesis de entrevistas y pruebas nuevas web/backend/Flutter. Índice y referencias locales revisados |
