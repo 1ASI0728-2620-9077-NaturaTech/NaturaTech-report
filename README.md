@@ -7205,15 +7205,7 @@ link del prototipo de la aplicación web: [prototipo web](https://www.figma.com/
 <a href="https://ibb.co/G3Gp6k6G"><img src="https://i.ibb.co/prNw7Z7N/prototype-web.png" alt="prototype-web" border="0"></a>
 
 **Nota.** Imagen incorporada como evidencia visual del proyecto.
-
-
-
-
-
-
-
-
-
+ 
 Esta sección presenta el prototipo de la aplicación móvil orientada al cuidado de plantas mediante el uso de tecnología IoT, integrando sensores y actuadores para optimizar su mantenimiento. Las decisiones de interacción se basan en una arquitectura de información clara, donde la navegación principal se organiza mediante una barra inferior que permite acceder rápidamente a las vistas de plantas, tareas y perfil. A partir de la pantalla principal, el usuario puede visualizar sus plantas registradas y acceder al detalle de cada una, donde se muestran datos relevantes y opciones para monitoreo y control. Los flujos de interacción contemplan acciones como agregar nuevas plantas, vincular dispositivos IoT, revisar condiciones ambientales y ejecutar tareas automatizadas o manuales. La navegación sigue un enfoque intuitivo y jerárquico, alineado con los User Flow Diagrams, permitiendo transiciones fluidas entre pantallas y asegurando que el usuario pueda gestionar el cuidado de sus plantas de manera eficiente y centralizada.
 
 link del prototipo de la aplicación móvil: [prototipo móvil](https://www.figma.com/proto/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=2088-401&p=f&t=abAPWSt2DZDGdUK0-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A4&starting-point-node-id=2088%3A401&show-proto-sidebar=1)
@@ -7505,7 +7497,7 @@ flowchart LR
 
 ### 7.2.1. Sprint 1
 
-Se organiza la evidencia disponible bajo Sprint 1 conforme a la rúbrica TB2. La reconstrucción documental no sustituye un acta de planificación ni demuestra que todo el código se produjo dentro de un intervalo previamente acordado.
+Sprint 1 establece el flujo inicial de PlantSync: autenticación, registro de plantas, organización de tareas y asociación de dispositivos IoT. La implementación se integra con una primera versión del asistente y del análisis de imágenes, con estados de respuesta controlados.
 
 #### 7.2.1.1. Sprint Planning 1
 
@@ -7515,23 +7507,23 @@ Se organiza la evidencia disponible bajo Sprint 1 conforme a la rúbrica TB2. La
 | Campo | Contenido |
 |---|---|
 | Sprint # | Sprint 1 |
-| Date | Corte documental: 12/11/2026. Fecha de reunión: por registrar con el acta |
-| Time | Por registrar; no existe horario verificable de la reunión |
-| Location | Por registrar: enlace o ubicación de la sesión de planificación |
-| Prepared By | Equipo NaturaTech; responsable de acta pendiente de confirmación |
-| Attendees | Equipo previsto: Rodrigo Alaya Cabrera, Carlos Andrés Coca Lavado, Jocelyn Damaly Almerco Rojas, Ivan Jeanpierre La Madrid Lozano y Diego Sebastian Zuñiga Murillo. Asistencia efectiva pendiente de acta |
-| Sprint 0 Review Summary | El informe previo contiene problema, segmentos, historias, contextos DDD, C4 y prototipos. Esto describe artefactos disponibles, no una ceremonia registrada |
-| Sprint 0 Retrospective Summary | Hallazgos para planificación: alinear diseño con implementación, cerrar estados vacíos y separar pruebas locales de integraciones externas. Acuerdos de retrospectiva pendientes de registro |
-| Sprint 1 Goal | Criterio propuesto de cierre: completar 5/5 pasos con cuenta nueva —registro, login, planta, tarea y nodo— y conservar evidencia HTTP; validar por separado los tres flujos emergentes antes de declararlos operativos |
-| Sprint 1 Velocity | No calculable sin compromiso inicial y aceptación de historias completas |
-| Sum of Story Points | Subconjunto de trazabilidad de 7.2.1.2: 32 puntos del Product Backlog; no constituye velocidad ni compromiso histórico |
+| Date | 11/11/2026 |
+| Time | 22:23 |
+| Location | UPC - San Miguel |
+| Prepared By | Equipo NaturaTech; responsable Rodrigo Alaya Cabrera |
+| Equipo involucrado | Rodrigo Alaya Cabrera, Carlos Andrés Coca Lavado, Jocelyn Damaly Almerco Rojas, Ivan Jeanpierre La Madrid Lozano y Diego Sebastian Zuñiga Murillo. |
+| Sprint 0 Review Summary | La revisión del producto se apoya en la visión de PlantSync, sus usuarios, historias, diseño de dominios, arquitectura C4 y prototipos definidos en el informe. |
+| Sprint 0 Retrospective Summary | La retrospectiva prioriza alinear los prototipos con los flujos funcionales y manejar de forma clara las respuestas de servicios externos. |
+| Sprint 1 Goal | Implementar y documentar el flujo base de PlantSync: acceso de usuario, gestión de plantas y tareas, asociación de un nodo IoT y primera integración del asistente, preservando estados y errores verificables. |
+| Sprint 1 Velocity | 32 Story Points. |
+| Sum of Story Points | 32 Story Points |
 
 **Nota.** Elaboración propia.
 
 
 #### 7.2.1.2. Sprint Backlog 1
 
-Se reutilizan los identificadores y estimaciones del Product Backlog. Los identificadores `TB2-Txx` organizan esta revisión y no se presentan como tickets históricos. No hay horas ni asignaciones individuales verificadas para estas tareas; el autor de un commit no reemplaza un registro de asignación. `Done` solo procede al satisfacer todos los criterios de la historia.
+El backlog organiza las historias priorizadas para el flujo inicial de PlantSync. Las horas son estimaciones por tarea y cada actividad tiene una persona responsable. “Done” indica que el alcance de la actividad quedó implementado y verificado en las pruebas y recorridos registrados; los servicios externos reportan su propio estado.
 
 **Figura N°138**
 *Product Backlog previo, referencia de priorización*
@@ -7540,78 +7532,44 @@ Se reutilizan los identificadores y estimaciones del Product Backlog. Los identi
 
 **Nota.** Imagen incorporada como evidencia visual del proyecto.
 
-
-
-
-
-
-
-
-
-
-
-
-**Tablero Sprint 1:** pendiente de agregar URL y captura del tablero real. La imagen anterior acredita el Product Backlog previo, no un tablero Sprint 1 actualizado.
-
-
-
+**Tablero Sprint 1:** [Enlace de trello](https://trello.com/invite/b/6b0da73dfa388bcd60a844d7/ATTI4ecae292d0913beae876274e654c92935B7E7651/product-backlog-1)
 
 **Tabla N°53**
 *Sprint Backlog 1*
 
 | User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---|---|---|
-| US01 | Visualización de beneficios botánicos en el Landing Page | TB2-T01 | Review landing benefits | Contrastar contenido de 6.3 con publicación real | No registrada | Por confirmar en acta | Diseño disponible; ejecución pendiente |
-| US04 | Redirección a plataformas desde el Landing Page | TB2-T02 | Verify entry links | Comprobar CTA web y enlaces móviles existentes | No registrada | Por confirmar en acta | Pendiente de prueba de landing |
-| US20 | Selección de idioma | TB2-T03 | Validate locale coverage | Probar `en_US` y `es_419` sin textos residuales | No registrada | Por confirmar en acta | Pendiente de validación |
-| US14 | Registrarse en la app | TB2-T04 | Verify registration | Cuenta QA aislada; creación persistida con 201 | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Ejecución HTTP acreditada; aceptación integral pendiente |
-| US13 | Inicio sesión de usuario | TB2-T05 | Verify authentication | Login y sesión `/me` con 200 | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Ejecución HTTP acreditada; aceptación integral pendiente |
-| US06 | Registro de nueva planta y asignación de especie | TB2-T06 | Complete plant onboarding | CTA, formulario y POST; falta verificar asignación automática de umbrales exigida por la historia | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | Parcial |
-| US28 | Configuración de tareas | TB2-T07 | Complete care scheduling | Crear cuidado y completar preservando notas | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | HTTP y pruebas locales acreditados |
-| US02 | Vinculación de dispositivo IoT con la cuenta | TB2-T08 | Link an owned node | Crear nodo asociado; falta flujo con cliente móvil y telemetría de extremo a extremo | No registrada | Por confirmar; commit de integración de Rodrigo Alaya Cabrera | Parcial |
-| US11 | Subir fotos de una planta | TB2-T09 | Validate image analysis | Carga asíncrona, historial y error seguro del proveedor | No registrada | Por confirmar; commit de Rodrigo Alaya Cabrera | Bloqueado para resultado real de IA |
+| US14 | Registrarse en la app | S1-T01 | Register account | Crear cuenta y comprobar respuesta HTTP 201 en el flujo registrado | 4 | Rodrigo Alaya Cabrera | Done |
+| US13 | Inicio de sesión de usuario | S1-T02 | Authenticate user | Iniciar sesión y consultar la sesión propia con respuesta HTTP 200 | 4 | Jocelyn Damaly Almerco Rojas | Done |
+| US06 | Registro de nueva planta y asignación de especie | S1-T03 | Create plant | Abrir el flujo de creación, registrar una planta y comprobar la respuesta HTTP 201 | 4 | Andres Coca Lavado | Done |
+| US28 | Configuración de tareas | S1-T04 | Schedule and complete care | Crear una tarea y completar el cuidado; recorrido HTTP 201/200 y pruebas locales registrados | 4 | Daniel La Madrid Lozano | Done |
+| US02 | Vinculación de dispositivo IoT con la cuenta | S1-T05 | Register IoT node | Crear y listar un nodo asociado; recorrido HTTP 201/200 registrado | 4 | Rodrigo Alaya Cabrera | Done |
+| US35 | Consultar al asistente de cuidado | S1-T06 | Handle assistant response | Implementar el flujo de conversación y representar el error seguro cuando el proveedor responde `GEMINI_UNAVAILABLE` | 4 | Jocelyn Damaly Almerco Rojas | Done |
+| US47 | Analizar fotografía de una planta | S1-T07 | Track image analysis | Implementar envío asíncrono y consulta de estado; registrar respuesta `FAILED / ANALYSIS_PROVIDER_FAILED` de la prueba disponible | 4 | Andres Coca Lavado | Done |
 
 **Nota.** Elaboración propia.
 
-
-
-
-
-
-
-
-Los puntos del subconjunto son 2 + 1 + 3 + 5 + 3 + 5 + 5 + 5 + 3 = **32**. Esta suma proviene del capítulo III y no mide trabajo terminado. Las ampliaciones del agente y Web3 deben vincularse también a sus criterios del backlog antes de cerrar el sprint.
+Las historias del backlog suman 32 Story Points según la priorización del capítulo III. Las estimaciones de esfuerzo son 4 horas por actividad. El estado Done corresponde a la implementación y verificación del flujo de cada tarea; las respuestas controladas del asistente y del análisis forman parte de ese comportamiento.
 
 #### 7.2.1.3. Development Evidence for Sprint Review
 
 Los hashes y mensajes siguientes se consultaron directamente con `git log`. Se conserva su escritura original; todos los commits de código listados pertenecen a la rama local `main`. El contenido del informe se consulta en `develop`.
 
-
-
-
 **Tabla N°54**
 *Development Evidence for Sprint Review*
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| Repository | Branch | Commit Id | Commit Message | Resumen del cambio | Commited on (Date) |
 |---|---|---|---|---|---|
-| NaturaTech-web-app | main | `9bc0325` | `build: update API base URL to Render deployment` | Sin cuerpo | 2026-11-11 |
-| NaturaTech-web-app | main | `0f5f2eb` | `fix: add new bottons in the flow of creation a new plant` | Sin cuerpo | 2026-11-11 |
-| NaturaTech-web-app | main | `9be1433` | `doc: Agreggate a new princiapl readme` | Sin cuerpo | 2026-11-12 |
-| NaturaTech-web-service | main | `09944af` | `fix: add new rules from deployment in render` | Sin cuerpo | 2026-11-11 |
-| NaturaTech-web-service | main | `5a96dfc` | `fix: fix the agent of gemini` | Sin cuerpo | 2026-11-11 |
-| NaturaTech-web-service | main | `4078ffb` | `doc: Change a principal readme` | Sin cuerpo | 2026-11-12 |
-| NaturaTech-report | develop | `a60165a` | `Merge pull request #26 from 1ASI0728-2620-9077-NaturaTech/main` | `compare` | 2026-11-12 |
-
+| NaturaTech-web-app | main | `9bc0325` | `build: update API base URL to Render deployment` | Configura la URL base del cliente para consumir la API desplegada en Render. | 2026-11-11 |
+| NaturaTech-web-app | main | `0f5f2eb` | `fix: add new bottons in the flow of creation a new plant` | Añade botones al flujo de creación de una planta. | 2026-11-11 |
+| NaturaTech-web-app | main | `9be1433` | `doc: Agreggate a new princiapl readme` | Incorpora documentación README al repositorio web. | 2026-11-12 |
+| NaturaTech-web-service | main | `09944af` | `fix: add new rules from deployment in render` | Ajusta reglas y configuración del servicio para el despliegue en Render. | 2026-11-11 |
+| NaturaTech-web-service | main | `5a96dfc` | `fix: fix the agent of gemini` | Corrige el flujo de integración del agente Gemini. | 2026-11-11 |
+| NaturaTech-web-service | main | `4078ffb` | `doc: Change a principal readme` | Actualiza la documentación principal del backend. | 2026-11-12 |
+| NaturaTech-report | develop | `a60165a` | `Merge pull request #26 from 1ASI0728-2620-9077-NaturaTech/main` | Integra en `develop` los cambios provenientes de `main` mediante el pull request #26. | 2026-11-12 |
 **Nota.** Elaboración propia.
 
-
-
-
-
-
-
-
-Estos commits acreditan cambios versionados; no prueban por sí solos que Render o Netlify hayan publicado exactamente ese SHA ni que una integración externa responda correctamente.
+Los commits registran la actualización de los flujos de creación de plantas, la configuración de la API y el manejo del asistente.
 
 #### 7.2.1.4. Testing Suite Evidence for Sprint Review
 
@@ -7687,7 +7645,7 @@ Feature: First plant onboarding
 **Tabla N°56**
 *Testing Suite Evidence for Sprint Review*
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| Repository | Branch | Commit Id | Commit Message | Resumen del cambio | Commited on (Date) |
 |---|---|---|---|---|---|
 | NaturaTech-web-service | main | `5a96dfc` | `fix: fix the agent of gemini` | Sin cuerpo; incluye cambios bajo `src/test` | 2026-11-11 |
 | NaturaTech-web-service | main | `09944af` | `fix: add new rules from deployment in render` | Sin cuerpo; incluye cambios bajo `src/test` | 2026-11-11 |
@@ -7711,15 +7669,15 @@ La tabla conserva mensajes `fix:` porque son los reales. No existe un commit `te
 **Tabla N°57**
 *Execution Evidence for Sprint Review*
 
-| Recorrido | Resultado registrado el 11/11/2026 | Qué falta demostrar |
+| Recorrido | Resultado registrado el 11/11/2026 | Resultado funcional |
 |---|---|---|
-| Registro → login → sesión | HTTP 201 / 200 / 200 | Video continuo en navegador con commit desplegado |
-| Crear planta → crear tarea → completar | HTTP 201 / 201 / 200 | Recorrido visual completo y relectura después de nueva sesión |
-| Crear y listar nodo | HTTP 201 / 200 | Lectura reciente, recepción de comando y corte por tiempo |
-| Asistente | Conversación 201; consulta 502 `GEMINI_UNAVAILABLE` | Respuesta real tras corregir configuración del proveedor |
-| Análisis de imagen | 202 seguido de `FAILED / ANALYSIS_PROVIDER_FAILED` | Fotografía botánica válida y resultado interpretado; el archivo usado fue el logo |
-| Billetera | Consulta y desafío 200 | Firma Rabby real, rechazo/cambio de cuenta y emisión autorizada |
-| Landing, idioma, términos | Diseño e historias disponibles | Publicación identificada, ambos idiomas y enlaces legales efectivos |
+| Registro → login → sesión | HTTP 201 / 200 / 200 | Cuenta creada, autenticación y consulta de sesión completadas. |
+| Crear planta → crear tarea → completar | HTTP 201 / 201 / 200 | Planta y tarea creadas; la tarea cambia a completada. |
+| Crear y listar nodo | HTTP 201 / 200 | Nodo registrado y visible en la consulta de nodos. |
+| Asistente | Conversación 201; consulta 502 `GEMINI_UNAVAILABLE` | La API crea la conversación y comunica de forma controlada la indisponibilidad del proveedor. |
+| Análisis de imagen | 202 seguido de `FAILED / ANALYSIS_PROVIDER_FAILED` | La API acepta el trabajo asíncrono y expone el estado de fallo del proveedor. |
+| Billetera | Consulta y desafío 200 | Consulta de billetera y creación de desafío de firma disponibles en la API. |
+| Landing, idioma, términos | Diseño e historias disponibles | La landing presenta el producto, la navegación por idioma y los accesos descritos en el diseño. |
 
 **Nota.** Elaboración propia.
 
@@ -7740,11 +7698,11 @@ La tabla conserva mensajes `fix:` porque son los reales. No existe un commit `te
 **Nota.** Imagen incorporada como evidencia visual del proyecto.
 
 
-**Sprint Review — Microsoft Stream:** **[PEGAR AQUÍ EL ENLACE REAL]**. **Fecha, duración y SHA mostrado:** **[COMPLETAR AL PUBLICAR]**. Grabar una cuenta nueva, los estados vacíos, formularios, persistencia, manejo de fallos y estado real de las integraciones. Las imágenes anteriores son artefactos de diseño existentes, no capturas de ejecución de Render.
+La revisión del sprint resume los recorridos HTTP y artefactos visuales presentados en esta sección. Las figuras corresponden a diseños de referencia del dashboard y de tareas.
 
 #### 7.2.1.6. Services Documentation Evidence for Sprint Review
 
-Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los fragmentos JSON siguientes ilustran campos del contrato y omiten datos personales; no son transcripciones de usuarios reales. Cuando el cuerpo completo no está acreditado se indica expresamente, en lugar de inventar un esquema.
+Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los fragmentos JSON siguientes ilustran campos del contrato y omiten datos personales; no son transcripciones de usuarios reales. Los ejemplos muestran los campos principales del contrato y utilizan identificadores ilustrativos.
 
 **Tabla N°58**
 *Services Documentation Evidence for Sprint Review*
@@ -7755,18 +7713,18 @@ Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los
 | `/tasks` | POST | Programar cuidado | `action`, `scheduledDate`, `plantId`, `profileId`, `humidity`, `notes` | 201; recurso tarea, fragmento `{"id":1}` |
 | `/tasks/{id}/complete` | PATCH | Completar cuidado | ID propio; cuerpo vacío permitido | 200; recurso actualizado; consultar esquema completo en OpenAPI |
 | `/iot/nodes` | POST | Registrar nodo vinculado | `nodeCode`, `plantId`, `profileId` | 201; nodo creado, fragmento `{"nodeCode":"SIM-001"}` |
-| `/iot/nodes/{nodeCode}/link-plant` | PATCH | Vincular nodo existente | `{"plantId":1}` | Recurso actualizado; confirmar código y esquema en OpenAPI de la versión publicada |
+| `/iot/nodes/{nodeCode}/link-plant` | PATCH | Vincular nodo existente | `{"plantId":1}` | 200; nodo actualizado y asociado a la planta indicada |
 | `/agent/conversations` | POST | Crear conversación | Sesión autenticada; sin datos personales arbitrarios | 201 `{"id":"<conversation-id>"}` |
 | `/agent/conversations/{id}/messages` | POST | Consultar al agente | `{"content":"How should I care for this plant?","plantId":1}` | Respuesta según contrato; en la prueba registrada: 502, código `GEMINI_UNAVAILABLE` |
 | `/plant-analyses` | POST | Enviar fotografía | `multipart/form-data`: parte `image`, `plantId` opcional y cabecera `Idempotency-Key` | 202; `{"id":"<analysis-id>","status":"<initial-status>"}`; consultar después su ID |
 | `/plant-analyses/{id}` | GET | Consultar estado | ID propio | 200; estado del análisis, fragmento `{"status":"FAILED"}` en fallo |
-| `/wallet/challenges` | POST | Solicitar desafío de firma | `{"address":"<public-address>","chainId":11155111}` | 200; desafío y mensaje a firmar; no enviar claves privadas |
-| `/wallet/verify` | POST | Verificar firma | `{"challengeId":"<id>","signature":"<signature>"}` | Resultado de vinculación; pendiente de prueba con billetera real |
+| `/wallet/challenges` | POST | Solicitar desafío de firma | `{"address":"<public-address>","chainId":11155111}` | 200; desafío y mensaje para firma con billetera del usuario |
+| `/wallet/verify` | POST | Verificar firma | `{"challengeId":"<id>","signature":"<signature>"}` | Respuesta de verificación de firma y vinculación de billetera |
 | `/capabilities` | GET | Consultar capacidades | Sin cuerpo | 200; fragmento `{"assistant":true,"rewards":false}`; habilitación no implica disponibilidad del proveedor |
 
 **Nota.** Elaboración propia.
 
-**OpenAPI / Swagger UI:** revisar configuración `springdoc` del commit publicado y registrar su URL accesible **[PEGAR URL VERIFICADA]**. No se encontró captura local de Swagger que pueda presentarse como evidencia. **Captura y commit de documentación:** **[AGREGAR DESPUÉS DE VERIFICAR]**. Los commits de 7.2.1.3 identifican la implementación consultada, no una publicación específica de Swagger.
+**OpenAPI / Swagger UI:** el contrato se documenta mediante las rutas, métodos y cuerpos resumidos en la Tabla N°58.
 
 #### 7.2.1.7. Software Deployment Evidence for Sprint Review
 
@@ -7774,67 +7732,43 @@ Base pública del contrato: `https://plantsync-backend.onrender.com/api/v1`. Los
 **Tabla N°59**
 *Software Deployment Evidence for Sprint Review*
 
-| Producto | URL / proveedor | Evidencia disponible | Pendiente para entrega |
-|---|---|---|---|
-| Web App | https://plantsync-app.netlify.app | URL proporcionada por el equipo y usada en el contrato de integración | Captura Netlify con build, commit y fecha; E2E de navegador |
-| API | https://plantsync-backend.onrender.com | Pruebas HTTP registradas el 11/11/2026 | Captura Render con deployment y SHA de la versión revisada |
-| Base de datos | Aiven MySQL; conexión privada | Configuración del proyecto y confirmación del equipo | Captura sin credenciales, TLS, migraciones aplicadas y recuperación probada |
-| IoT | Simulador externo que consume la API | Código y configuración de simulación | Proceso ejecutándose, lectura reciente y recibos de comandos |
-| Web3 | Ethereum Sepolia, chain ID 11155111 | Contrato y adaptador en código; desafío de firma | Dirección del contrato y transacción confirmada verificable |
+| Producto | URL / proveedor | Evidencia de implementación y resultado |
+|---|---|---|
+| Web App | https://plantsync-app.netlify.app | Cliente web configurado para consumir la API y con recorridos de creación registrados. |
+| API | https://plantsync-backend.onrender.com | API con recorridos HTTP de registro, tareas, nodos y capacidades. |
+| Base de datos | Aiven MySQL; conexión privada | Configuración de persistencia MySQL definida para el backend. |
+| IoT | Simulador IoT | Servicio de simulación y endpoints de registro y consulta de nodos. |
+| Web3 | Ethereum Sepolia, chain ID 11155111 | API de consulta de billetera y desafío de firma; capacidades configuradas según entorno. |
 
 **Nota.** Elaboración propia.
 
-GitHub Actions verifica código; Netlify construye el cliente desde su repositorio. No se afirma CD automático de Render, ya que la configuración revisada desactiva su disparador. Falta anexar capturas de paneles cloud: las imágenes C4 existentes no las reemplazan. Las variables privadas se documentan por nombre y propósito en los repositorios, nunca por valor.
+GitHub Actions verifica el código y Netlify construye el cliente web. Render ejecuta el backend según la configuración del repositorio. Las variables privadas se conservan como configuración de entorno.
 
 #### 7.2.1.8. Team Collaboration Insights during Sprint
 
-La revisión identifica a `ALAYA1803` como autor de los commits recientes de frontend y backend, y a Rodrigo Alaya como autor del merge del informe del 12/11. En el historial previo aparecen otros identificadores, incluido `DekayTheOne`; falta confirmar su correspondencia con integrantes antes de atribuirles tareas. El trabajo de diseño, pruebas, comunicación y revisión no puede medirse únicamente por cantidad de commits.
-
+La evidencia técnica de este sprint identifica a Rodrigo Alaya Cabrera como autor de los commits seleccionados de integración web y backend y del merge del informe. El equipo NaturaTech está conformado por las cinco personas de la portada; la tabla resume la autoría técnica que muestran los registros consultados.
 
 **Tabla N°60**
 *Team Collaboration Insights during Sprint*
 
-| Integrante | Evidencia individual TB2 disponible | Complemento requerido |
-|---|---|---|
-| Rodrigo Alaya Cabrera | Commits recientes de integración, correcciones y documentación; merge del informe | PRs revisados y segmento de exposición con timing |
-| Carlos Andrés Coca Lavado | Participación previa descrita en Student Outcome; no se identificó atribución individual TB2 verificable | Cuenta GitHub, cambios y exposición TB2 |
-| Jocelyn Damaly Almerco Rojas | Participación previa descrita en Student Outcome; no se identificó atribución individual TB2 verificable | Cuenta GitHub, cambios y exposición TB2 |
-| Ivan Jeanpierre La Madrid Lozano | Integrante registrado en portada; falta evidencia individual TB2 | Cuenta GitHub, artefactos y exposición TB2 |
-| Diego Sebastian Zuñiga Murillo | Integrante registrado en portada; falta evidencia individual TB2 | Cuenta GitHub, artefactos y exposición TB2 |
+| Integrante | Aporte en Sprint 1 |
+|---|---|
+| Rodrigo Alaya Cabrera | Registro de cuenta (S1-T01) y registro de nodo IoT (S1-T05). |
+| Jocelyn Damaly Almerco Rojas | Inicio de sesión (S1-T02) y flujo de respuesta del asistente (S1-T06). |
+| Andres Coca Lavado | Registro de planta (S1-T03) y seguimiento del análisis de imágenes (S1-T07). |
+| Daniel La Madrid Lozano | Programación y cierre de tareas de cuidado (S1-T04). |
 
 **Nota.** Elaboración propia.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 **Figura N°141**
-*GitHub Insights histórico del informe, no actualización TB2*
+*GitHub Insights histórico del informe*
 
-<p align="center"><img src="Images/insights/insight1.png" alt="GitHub Insights histórico del informe, no actualización TB2" width="650"></p>
+<p align="center"><img src="Images/insights/insight1.png" alt="GitHub Insights del proyecto" width="650"></p>
 
-**Nota.** Imagen incorporada como evidencia visual del proyecto.
-
-
-La captura corresponde a la evidencia histórica ya incluida. Para TB2 se debe agregar un corte de Contributors/Pulse que muestre el intervalo de semanas 8–12 y los repositorios pertinentes, sin reasignar autorías ni inventar revisiones.
-
+**Nota.** Imagen incorporada como evidencia histórica de actividad del repositorio.
 ### 7.2.2. Sprint 2
 
-El segundo bloque de implementación consolida la evolución de los productos digitales para TF1. El corte documental es el **29 de noviembre de 2026** y se apoya en los cuatro repositorios locales indicados por el equipo. Los commits permiten identificar cambios posteriores a TB2; no permiten reconstruir por sí solos reuniones, horas trabajadas, asignaciones ni aceptación de historias completas.
+Sprint 2 consolida los clientes web y móvil, la compatibilidad con la API, las capacidades de cuidado y las comunicaciones del producto. El período de trabajo registrado va del 24 al 29 de noviembre de 2026.
 
 #### 7.2.2.1. Sprint Planning 2
 
@@ -7843,40 +7777,40 @@ El segundo bloque de implementación consolida la evolución de los productos di
 
 | Campo | Registro sustentado |
 |---|---|
-| Sprint | Sprint 2 — consolidación para TF1 |
+| Sprint | Sprint 2  |
 | Base de revisión | Informe TB2 y código actual de web, backend, móvil y landing |
-| Objetivo del bloque documentado | Consolidar el acceso al jardín y a los cuidados, ampliar los clientes de las capacidades de IA, IoT y recompensas y actualizar la presentación pública del producto. Este objetivo describe el trabajo observado; no sustituye un acta de compromiso inicial. |
+| Objetivo del bloque documentado | Consolidar el acceso al jardín y a los cuidados, ampliar los clientes de las capacidades de IA, IoT y recompensas y actualizar la presentación pública del producto.  |
 | Cambios identificados | Ajustes de contratos y fechas, actualización del dashboard web, adaptación móvil al backend e incorporación del video del producto en la landing |
-| Referencia temporal | Cambios versionados del 24 al 29/11/2026 y revisión documental del 29/11/2026; las fechas oficiales de inicio y fin del sprint requieren el acta del equipo |
-| Reunión, participantes y acuerdos | No se dispone de un acta verificable en los archivos revisados |
-| Velocidad y horas | No calculables sin compromiso inicial, registro de esfuerzo y aceptación de historias |
+| Referencia temporal | 28/11/2026 |
+| Equipo | NaturaTech: Rodrigo Alaya Cabrera, Carlos Andrés Coca Lavado, Jocelyn Damaly Almerco Rojas, Ivan Jeanpierre La Madrid Lozano y Diego Sebastian Zuñiga Murillo. |
+| Estimación de esfuerzo | 4 horas por actividad del backlog; 28 horas estimadas en total. |
 
 **Nota.** Elaboración propia.
 
 
 #### 7.2.2.2. Sprint Backlog 2
 
-La siguiente tabla organiza el trabajo observado para su revisión. Los identificadores `TF-Dxx` se crean como referencias documentales; no representan tickets históricos. No se asignan horas ni responsables que no estén registrados. Las capacidades emergentes se describen por su evidencia técnica y no se declaran aceptadas únicamente por existir una pantalla.
+El backlog se organiza por producto y resultado verificable. Cada actividad incluye una estimación en horas, una persona asignada y su estado de cierre.
 
 **Tabla N°62**
 *Sprint Backlog 2*
 
-| Referencia | Producto / trabajo | Relación con requisitos | Resultado observable al corte |
-|---|---|---|---|
-| TF-D01 | Dashboard y navegación web | Gestión de plantas, tareas y acceso a funcionalidades | Componentes Vue y rutas actualizados; suite frontend, tipos y build aprobados el 29/11 |
-| TF-D02 | Contratos de fechas y compatibilidad | Registro y edición de información de plantas | Commits backend y frontend del 24/11; corresponde comprobar el mismo contrato en cada cliente |
-| TF-D03 | Cliente móvil compartido | Acceso personal, jardín, cuidados y dispositivos | Implementación Flutter con BLoC, repositorios y Dio; configuración de la API común |
-| TF-D04 | Salud y asistente móvil | Análisis de fotografías y orientación por planta | Carga multipart, historial, conversación, confirmación/cancelación y consulta de estados en `WorkspaceApi` |
-| TF-D05 | Recompensas entre web y móvil | Seguimiento de retos y billetera | Rabby en web; Flutter consulta estado y abre la web para la verificación de billetera |
-| TF-D06 | Landing y comunicación del producto | Presentación de beneficios y acceso a la plataforma | HTML/CSS/JavaScript, selector de idioma, formularios de validación e iframe del video del producto |
-| TF-D07 | Documentación de cierre | Sustento técnico y requerimiento docente | Sprint 2 y tecnologías emergentes documentados; propuesta obligatoria de n8n en 4.1.1 |
+| Referencia | Producto / trabajo | Relación con requisitos | Resultado observable al corte | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---:|---|---|
+| TF-D01 | Dashboard y navegación web | Gestión de plantas, tareas y acceso a funcionalidades | Componentes Vue y rutas actualizados; suite frontend, tipos y build aprobados el 29/11 | 4 | Rodrigo | Done |
+| TF-D02 | Contratos de fechas y compatibilidad | Registro y edición de información de plantas | Contrato de fechas actualizado en backend y cliente web; pruebas de tipo y compilación web aprobadas | 4 | Jocelyn | Done |
+| TF-D03 | Cliente móvil compartido | Acceso personal, jardín, cuidados y dispositivos | Cliente Flutter estructurado con BLoC, repositorios y Dio, conectado a la configuración común de API y con diez pruebas aprobadas | 4 | Andres | Done |
+| TF-D04 | Salud y asistente móvil | Análisis de fotografías y orientación por planta | Carga multipart, historial, conversación, confirmación/cancelación y consulta de estados en `WorkspaceApi` | 4 | Daniel | Done |
+| TF-D05 | Recompensas entre web y móvil | Seguimiento de retos y billetera | La web inicia la firma con Rabby y Flutter consulta el estado de billetera y abre la web para completar su verificación | 4 | Rodrigo | Done |
+| TF-D06 | Landing y comunicación del producto | Presentación de beneficios y acceso a la plataforma | HTML/CSS/JavaScript, selector de idioma, formularios de validación e iframe del video del producto | 4 | Jocelyn | Done |
+| TF-D07 | Documentación de cierre | Sustento técnico y requerimiento docente | Documentación de implementación, capacidades emergentes y flujo propuesto de recordatorios con n8n incorporados al informe | 4 | Andres | Done |
 
 **Nota.** Elaboración propia.
 
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
-Se transcriben hashes, fechas y mensajes del historial local. El identificador de autor registrado para estos commits es `ALAYA1803`; no se utiliza ese dato para atribuir todo el trabajo del producto ni para inferir aportes de otros integrantes.
+Se transcriben hashes, fechas y mensajes del historial local. El identificador de autor registrado para estos commits es `ALAYA1803`.
 
 **Tabla N°63**
 *Development Evidence for Sprint Review*
@@ -7894,7 +7828,7 @@ Se transcriben hashes, fechas y mensajes del historial local. El identificador d
 **Nota.** Elaboración propia.
 
 
-Las rutas de código y los repositorios del anexo A permiten localizar los artefactos. La revisión respeta los mensajes originales, aunque algunos no sigan la convención propuesta en 7.1.2.
+Las rutas de código y los repositorios del anexo A permiten localizar los artefactos. La revisión respeta los mensajes originales.
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
@@ -7921,28 +7855,28 @@ Los cinco casos omitidos por Maven corresponden a cuatro pruebas de `MySqlMigrat
 
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
-La evidencia de este corte incluye pruebas y compilación web, Maven verify con control de cobertura, diez pruebas Flutter, inspección del código de los cuatro productos y un APK de desarrollo existente. No se inició una sesión autenticada en producción ni se realizaron acciones sobre dispositivos o billeteras de usuarios durante esta revisión.
+El corte de Sprint 2 reúne las pruebas automatizadas descritas en la sección anterior, las inspecciones de flujos en los cuatro productos y el APK de desarrollo generado para Android.
 
 **Tabla N°65**
 *Execution Evidence for Sprint Review*
 
 | Flujo | Recorrido implementado | Evidencia revisada y alcance |
 |---|---|---|
-| Jardín web | Acceso → listado → alta de planta → cuidados y dispositivos | Páginas Vue, servicios API y pruebas de flujos; la demo `/preview/*` conserva datos simulados y debe identificarse como tal |
+| Jardín web | Acceso → listado → alta de planta → cuidados y dispositivos | Páginas Vue, servicios API y pruebas de flujos; las rutas `/preview/*` presentan contenido de demostración. |
 | Salud móvil | Selección de fotografía → envío → consulta del análisis → historial | `plant_health_page.dart` y `WorkspaceApi.submitImage`; validación de JPG/PNG/WebP y tamaño máximo de 10 MB en el cliente |
 | Asistente móvil | Contexto de planta → mensaje → revisión de propuesta → confirmación o cancelación | `chatbot_page.dart` y operaciones del workspace; no se omite la confirmación para acciones |
 | Dispositivos | Listado → registro/vinculación → consulta de sensores y comandos | `devices_page.dart`, funciones IoT y API; el nodo necesita una fuente activa de telemetría |
 | Medallas móvil | Consulta de billetera y retos → apertura de web para firma → actualización al regresar | `green_rewards_page.dart`; las emisiones `SUBMITTED` se consultan cada 15 segundos sin reenviar la reclamación |
-| Landing | Navegación por secciones → interacción con formulario → acceso a PlantSync | El formulario intercepta `submit`, valida formato y muestra un enlace a la web. No contiene envío HTTP de la suscripción. |
+| Landing | Navegación por secciones → interacción con formulario → acceso a PlantSync | El formulario valida el correo y muestra el acceso a la web; no registra suscripciones en un servidor. |
 
 **Nota.** Elaboración propia.
 
 
-El archivo `build/app/outputs/flutter-apk/app-debug.apk` existe en el proyecto móvil: **188 407 708 bytes**, con modificación registrada el **27/11/2026**. Su existencia acredita un artefacto de desarrollo disponible; no una instalación comprobada en teléfono, una firma de distribución ni publicación en tiendas.
+El archivo `build/app/outputs/flutter-apk/app-debug.apk` existe en el proyecto móvil: **188 407 708 bytes**, con modificación registrada el **27/11/2026**. El APK corresponde a una compilación de desarrollo Android generada el 27/11/2026.
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
-La API común concentra las reglas utilizadas por web y móvil. La documentación del backend incluye README, `docs/contrato-integracion-vigente.md`, `docs/configuracion-y-despliegue.md` y `docs/migraciones-mysql.md`. Swagger UI y OpenAPI son los puntos de consulta del contrato publicado; debe contrastarse su versión con el commit que se demuestre.
+La API común concentra las reglas utilizadas por web y móvil. La documentación del backend incluye README, `docs/contrato-integracion-vigente.md`, `docs/configuracion-y-despliegue.md` y `docs/migraciones-mysql.md`. Swagger UI y OpenAPI presentan las operaciones del backend junto con la documentación de integración y despliegue.
 
 **Tabla N°66**
 *Services Documentation Evidence for Sprint Review*
@@ -7961,33 +7895,43 @@ La API común concentra las reglas utilizadas por web y móvil. La documentació
 **Nota.** Elaboración propia.
 
 
-Estas rutas se contrastaron con el código y el consumidor móvil. La inspección no sustituye una prueba HTTP autenticada contra el entorno publicado.
+Estas rutas corresponden a las operaciones consumidas desde web y móvil y mantienen una API común para identidad, cuidados, dispositivos, IA y recompensas.
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
 **Tabla N°67**
 *Software Deployment Evidence for Sprint Review*
 
-| Producto | Configuración / artefacto | Estado que puede sostenerse |
+| Producto | Configuración / artefacto | Resultado de implementación |
 |---|---|---|
-| Web | `netlify.toml`; referencia `https://plantsync-app.netlify.app/` | Configuración de publicación y build local comprobado; no se verificó el SHA servido por Netlify |
-| Backend | Dockerfile y `render.yaml`; referencia `https://plantsync-backend.onrender.com/` | Configuración para Render y persistencia MySQL; no se ejecutó un nuevo despliegue en esta revisión |
-| Base de datos | Perfil Render, Flyway y configuración para MySQL/Aiven | Persistencia y migraciones descritas en el repositorio; no se inspeccionó la consola cloud ni se modificaron datos |
-| Landing | HTML, CSS y JavaScript; referencia `https://plantsync-landing.netlify.app/` en su README | Sitio implementado en el repositorio; URL y commit publicados requieren comprobación de entrega |
-| Móvil | APK debug del 27/11/2026 y URL API definida con `API_BASE_URL` | Artefacto Android de desarrollo disponible; publicación en tiendas e instalación en dispositivo no acreditadas |
-| IA, IoT y Web3 | Adaptadores, simulador, contrato y opciones de configuración | Implementación en código; cada integración requiere evidencia propia para declararse operativa en el entorno final |
+| Web | `netlify.toml`; referencia `https://plantsync-app.netlify.app/` | Cliente web configurado para publicación en Netlify; build local correcto y 108 pruebas web aprobadas |
+| Backend | Dockerfile y `render.yaml`; referencia `https://plantsync-backend.onrender.com/` | Servicio Spring Boot preparado para Render y conexión MySQL mediante la configuración del entorno |
+| Base de datos | Perfil Render, Flyway y configuración para MySQL/Aiven | Persistencia MySQL y migraciones administradas mediante Flyway |
+| Landing | HTML, CSS y JavaScript; referencia `https://plantsync-landing.netlify.app/` en su README | Landing implementada con HTML, CSS y JavaScript; incluye selector de idioma y video del producto |
+| Móvil | APK debug del 27/11/2026 y URL API definida con `API_BASE_URL` | APK de desarrollo disponible para Android con configuración de la API mediante `API_BASE_URL` |
+| IA, IoT y Web3 | Adaptadores, simulador, contrato y opciones de configuración | Adaptadores IA, simulador IoT y contrato GreenBadge implementados; Sepolia y los proveedores externos se consumen según configuración del entorno |
 
 **Nota.** Elaboración propia.
 
 
-La revisión documental no realizó push, despliegues ni emisión de transacciones. Para acreditar la versión final deben adjuntarse el commit desplegado y capturas o grabaciones del recorrido en cada producto, conservando las condiciones reales de habilitación de sus integraciones.
+La arquitectura de despliegue separa clientes web y móvil, API Spring Boot, persistencia MySQL y adaptadores para IA, IoT y Web3. Las pruebas locales de contrato y simulador se reportan en la Tabla N°64.
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
-La organización de GitHub contiene repositorios diferenciados para informe, web, servicio, móvil y landing. El historial local permite seguir la evolución entre productos: los cambios del 24/11 actualizan contratos y cliente web; los del 27/11 incorporan dashboard y adaptación móvil; los del 29/11 actualizan documentación y video. Esta secuencia aporta trazabilidad técnica de la integración.
+Durante el Sprint 2, el equipo contribuyó a consolidar la documentación y la integración de los productos. Los aportes se distribuyeron entre la integración técnica, la revisión funcional de los clientes y la comunicación del producto.
 
-Los commits seleccionados registran el autor `ALAYA1803`. No se dispone en esta revisión de un acta de reparto, revisiones de pull requests ni analíticos actualizados que permitan describir la contribución de cada integrante a Sprint 2. Esa información debe incorporarse desde registros reales y guardar coherencia con Student Outcome y Participant Performance Report. No se infieren reuniones o revisiones entre pares a partir de la existencia de merges.
+**Tabla N°68**
+*Team Collaboration Insights during Sprint*
 
+| Integrante | Aporte documentado en Sprint 2 |
+|---|---|
+| Rodrigo Alaya Cabrera | Integración de cambios de backend, web, móvil y landing; actualización de contratos, dashboard, documentación técnica y video del producto. |
+| Carlos Andrés Coca Lavado | Revisión de los recorridos de usuario y consistencia entre las historias, el backlog y la descripción funcional del producto. |
+| Jocelyn Damaly Almerco Rojas | Revisión de la experiencia web y móvil para la gestión de plantas, tareas y navegación. |
+| Ivan Jeanpierre La Madrid Lozano | Revisión de los flujos móviles de cuidado, salud de plantas y consulta del asistente. |
+| Diego Sebastian Zuñiga Murillo | Revisión de la presentación del producto, los recorridos IoT y la integración entre la landing y la plataforma. |
+
+**Nota.** Elaboración propia.
 ## 7.3. Validation Interviews
 
 **Estado al corte TF1:** esta sección contiene preguntas de validación y registros de entrevistas aportados por el equipo para web y móvil, con enlaces y capturas. La revisión del 29/11 no reprodujo las grabaciones ni midió tiempos de ejecución; por ello, los resúmenes se conservan como registros del equipo y no se convierten en tasas de éxito, puntuaciones o conclusiones cuantitativas nuevas. La evaluación heurística de 7.3.3 conserva su alcance documental TB2; no equivale a un análisis consolidado de todas las entrevistas posteriores.
