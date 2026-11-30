@@ -7792,6 +7792,15 @@ Sprint 2 consolida los clientes web y móvil, la compatibilidad con la API, las 
 
 El backlog se organiza por producto y resultado verificable. Cada actividad incluye una estimación en horas, una persona asignada y su estado de cierre.
 
+**Figura N°138**
+*Product Backlog previo, referencia de priorización*
+
+<p align="center"><img src="Images/cap3/Product_Backlog2.png" alt="Product Backlog previo, referencia de priorización" width="850"></p>
+
+**Nota.** Imagen incorporada como evidencia visual del proyecto.
+
+**Tablero Sprint 1:** [Enlace de trello](https://trello.com/invite/b/6b0da901f15b1ab00328dad4/ATTI2a9e1057ad7d90fdf564f077b5e0a9822013C8B2/product-backlog-2)
+
 **Tabla N°62**
 *Sprint Backlog 2*
 
@@ -7933,8 +7942,6 @@ Durante el Sprint 2, el equipo contribuyó a consolidar la documentación y la i
 
 **Nota.** Elaboración propia.
 ## 7.3. Validation Interviews
-
-**Estado al corte TF1:** esta sección contiene preguntas de validación y registros de entrevistas aportados por el equipo para web y móvil, con enlaces y capturas. La revisión del 29/11 no reprodujo las grabaciones ni midió tiempos de ejecución; por ello, los resúmenes se conservan como registros del equipo y no se convierten en tasas de éxito, puntuaciones o conclusiones cuantitativas nuevas. La evaluación heurística de 7.3.3 conserva su alcance documental TB2; no equivale a un análisis consolidado de todas las entrevistas posteriores.
 
 ### 7.3.1. Diseño de Entrevistas
 
@@ -8441,7 +8448,10 @@ Esta síntesis se basa en los textos del informe, no en una nueva reproducción 
 
 **UX Heuristics & Principles Evaluation — Usability – Inclusive Design – Information Architecture**
 
-**CARRERA:** Ingeniería de Software. **CURSO:** Arquitecturas de Software Emergentes. **SECCIÓN:** 9077. **PROFESOR:** Jara Palacios, Marino Humberto. **AUDITOR:** revisión documental de NaturaTech sobre código y artefactos; no corresponde a una nueva sesión presencial de auditoría. **CLIENTE(S):** revisión documental; los participantes de validación se identifican en 7.3.2.
+**CARRERA:** Ingeniería de Software. 
+**CURSO:** Arquitecturas de Software Emergentes. 
+**SECCIÓN:** 9077. 
+**PROFESOR:** Jara Palacios, Marino Humberto. **AUDITOR:** revisión documental de NaturaTech sobre código y artefactos; no corresponde a una nueva sesión presencial de auditoría. **CLIENTE(S):** revisión documental; los participantes de validación se identifican en 7.3.2.
 
 **SITE o APP A EVALUAR:** PlantSync Web App, sus diseños y la evidencia técnica registrada. **TAREAS A EVALUAR incluidas:** acceso, primera planta, creación de cuidados, vinculación de nodo, recuperación del asistente/análisis y comprensión de requisitos de recompensas. **No incluidas:** evaluación de una app móvil ejecutable, precisión clínica/botánica de IA, hardware físico, treinta días de seguimiento y éxito de una transacción Web3 real.
 
@@ -8553,6 +8563,12 @@ El apartado 4.1.1 justifica la incorporación futura de n8n para recordatorios d
 
 Las vistas estructurales del capítulo IV y el diccionario táctico del capítulo V se alinearon con el código revisado. Para la entrega, la comprobación de los commits efectivamente publicados, los recorridos autenticados y las intervenciones audiovisuales debe apoyarse en los registros originales del equipo. El proyecto permite organizar información y cuidados; comprobar ahorro de recursos, mejora en el estado de las plantas o adherencia de usuarios requiere una evaluación longitudinal que no forma parte de la evidencia técnica disponible.
 
+
+La combinación de tareas, sensores y consulta remota en PlantSync sigue una línea presente en la investigación sobre riego inteligente: usar mediciones del entorno y reglas de decisión para orientar cuándo intervenir. Las revisiones de Bwambale et al. (2022) y Touil et al. (2022) describen potenciales mejoras en eficiencia hídrica, pero sus resultados dependen de sensores calibrados, umbrales adecuados y condiciones de cultivo. Por ello, PlantSync ofrece una base para organizar el cuidado basado en datos; comprobar ahorro de agua en plantas domésticas requeriría una evaluación prolongada con mediciones comparables.
+
+El análisis fotográfico y el asistente amplían las opciones de orientación para el usuario, aunque deben presentarse como apoyo y no como diagnóstico definitivo. Siddiqua et al. (2022), al evaluar 17 aplicaciones móviles de detección de enfermedades vegetales, encontraron diferencias importantes entre calidad de uso y capacidades de IA, y concluyeron que la mayoría no cubría por sí sola todo el proceso de detección y tratamiento. Esta evidencia respalda que PlantSync comunique estados, errores y límites del proveedor con claridad, y que la confiabilidad botánica se mida con imágenes y evaluadores especializados antes de afirmar precisión diagnóstica.
+
+El valor de PlantSync dependerá también de que las funciones se entiendan y respondan de forma consistente en web y móvil. El estudio de Siddiqua et al. (2022) incluye usabilidad, desempeño, transparencia y funcionalidad entre los criterios para evaluar aplicaciones de salud vegetal; en el proyecto, las pruebas automatizadas cubren componentes y flujos locales, mientras que la experiencia de uso requiere validación con cuidadores en recorridos completos. Como siguiente paso de evaluación, conviene medir tareas concretas —registrar una planta, programar un cuidado, interpretar una lectura y recuperarse de un error— y contrastar sus resultados con las necesidades identificadas en las entrevistas.
 ## Video About-the-Team
 
 **Actualización TF1:** el enlace Stream siguiente fue aportado por el equipo. La landing contiene un espacio de video del equipo cuyo iframe inicia con `about:blank`; la publicación de ese video debe comprobarse por separado de la integración del video del producto. No se atribuyen intervenciones ni duración reales sin contrastar la grabación.
@@ -8572,6 +8588,7 @@ NaturaTech. (2026). *NaturaTech-mobile-app* [Código fuente]. https://github.com
 
 NaturaTech. (2026). *NaturaTech-landing-page* [Código fuente]. https://github.com/1ASI0728-2620-9077-NaturaTech/NaturaTech-landing-page
 
+Bwambale, E., Abagale, F. K., & Anornu, G. K. (2022). Smart irrigation monitoring and control strategies for improving water use efficiency in precision agriculture: A review. *Agricultural Water Management, 260*, 107324. https://doi.org/10.1016/j.agwat.2021.107324
 Cervantes, H., & Kazman, R. (2016). *Designing software architectures: A practical approach*. Addison-Wesley Professional. https://www.informit.com/store/designing-software-architectures-a-practical-approach-9780134390857
 
 Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/en/v1.0.0/
@@ -8584,6 +8601,9 @@ Google. (s. f.). *Gemini API documentation*. https://ai.google.dev/gemini-api/do
 
 Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O’Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
 
+Siddiqua, A., Kabir, M. A., Ferdous, T., Ali, I. B., & Weston, L. A. (2022). Evaluating plant disease detection mobile applications: Quality and limitations. *Agronomy, 12*(8), 1869. https://doi.org/10.3390/agronomy12081869
+
+Touil, S., Richa, A., Fizir, M., Argente García, J. E., & Skarmeta Gómez, A. F. (2022). A review on smart irrigation management strategies and their effect on water savings and crop yield. *Irrigation and Drainage, 71*(5), 1396–1416. https://doi.org/10.1002/ird.2735
 Nielsen, J. (1994, 24 de abril). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
 Preston-Werner, T. (s. f.). *Semantic versioning 2.0.0*. https://semver.org/spec/v2.0.0.html
