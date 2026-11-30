@@ -365,10 +365,10 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
                 <b>Ivan Jeanpierre La Madrid Lozano:</b> Expliqué las contribuciones que realicé al informe y coordiné con el equipo la forma de presentarlas.<br><br>
                 <b>TB1:</b><br><br>
                 <b>Rodrigo Alaya Cabrera:</b> Expliqué la aplicación completa que desarrollé individualmente y su relación con los requisitos y el diseño documentados en el informe.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Presenté los apartados del informe en los que colaboré y expliqué cómo apoyaban la comprensión de la solución. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
-                <b>Carlos Andrés Coca Lavado:</b> Expliqué el contenido del informe que ayudé a preparar y cómo se relacionaba con la propuesta PlantSync. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
-                <b>Diego Sebastian Zuñiga Murillo:</b> Comuniqué los aportes que realicé al informe y expliqué su relación con el proyecto. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
-                <b>Ivan Jeanpierre La Madrid Lozano:</b> Expliqué las partes del informe en las que colaboré. Mi aporte fue documental; no desarrollé la aplicación.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Presenté los apartados del informe en los que colaboré y expliqué cómo apoyaban la comprensión de la solución.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Expliqué el contenido del informe que ayudé a preparar y cómo se relacionaba con la propuesta PlantSync.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Comuniqué los aportes que realicé al informe y expliqué su relación con el proyecto. Mi aporte fue documental.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Expliqué las partes del informe en las que colaboré. Mi aporte fue documental.<br><br>
                 <b>AV2:</b><br><br>
                 <b>Rodrigo Alaya Cabrera:</b> Expliqué los avances de la aplicación que desarrollé y cómo la documentación permitía entender sus componentes y su funcionamiento.<br><br>
                 <b>Jocelyn Damaly Almerco Rojas:</b> Comuniqué los avances y ajustes del informe en los que colaboré, usando los términos del proyecto para que el equipo pudiera revisarlos.<br><br>
@@ -391,28 +391,28 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
             <td>
                 <b>AV1:</b><br><br>
                 <b>Rodrigo Alaya Cabrera:</b> Redacté la base del informe y organicé su estructura inicial. Además, desarrollé individualmente la aplicación; documenté la solución para que sus objetivos y componentes pudieran comprenderse.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la redacción y revisión del informe, aportando contenido y ajustes coordinados con el equipo. No desarrollé la aplicación.<br><br>
-                <b>Carlos Andrés Coca Lavado:</b> Colaboré en la elaboración y revisión del informe, aportando contenido y correcciones acordadas con el equipo. No desarrollé la aplicación.<br><br>
-                <b>Diego Sebastian Zuñiga Murillo:</b> Apoyé la redacción y organización del informe, revisando que mis aportes quedaran claros y relacionados con el proyecto. No desarrollé la aplicación.<br><br>
-                <b>Ivan Jeanpierre La Madrid Lozano:</b> Colaboré en la preparación y revisión del informe, coordinando mis aportes con el resto del equipo. No desarrollé la aplicación.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la redacción y revisión del informe, aportando contenido y ajustes coordinados con el equipo. <br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Colaboré en la elaboración y revisión del informe, aportando contenido y correcciones acordadas con el equipo. <br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Apoyé la redacción y organización del informe, revisando que mis aportes quedaran claros y relacionados con el proyecto.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Colaboré en la preparación y revisión del informe, coordinando mis aportes con el resto del equipo.<br><br>
                 <b>TB1:</b><br><br>
                 <b>Rodrigo Alaya Cabrera:</b> Documenté la aplicación que implementé y preparé la base de las secciones técnicas del informe para comunicar su estructura y funcionamiento.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Revisé y complementé el informe en las partes acordadas con el equipo, procurando que la información fuera comprensible y consistente. No desarrollé la aplicación.<br><br>
-                <b>Carlos Andrés Coca Lavado:</b> Aporté redacción y revisión al informe, coordinando los cambios con el equipo para mantener una presentación coherente. No desarrollé la aplicación.<br><br>
-                <b>Diego Sebastian Zuñiga Murillo:</b> Colaboré en la organización y actualización del informe para facilitar la lectura de los contenidos del proyecto. No desarrollé la aplicación.<br><br>
-                <b>Ivan Jeanpierre La Madrid Lozano:</b> Apoyé la revisión y preparación del informe según las tareas coordinadas con el equipo. No desarrollé la aplicación.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Revisé y complementé el informe en las partes acordadas con el equipo, procurando que la información fuera comprensible y consistente. <br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Aporté redacción y revisión al informe, coordinando los cambios con el equipo para mantener una presentación coherente.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Colaboré en la organización y actualización del informe para facilitar la lectura de los contenidos del proyecto.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Apoyé la revisión y preparación del informe según las tareas coordinadas con el equipo. <br><br>
                 <b>AV2:</b><br><br>
                 <b>Rodrigo Alaya Cabrera:</b> Actualicé la documentación de la aplicación y mantuve la relación entre sus componentes y la base del informe.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la revisión y mejora de la redacción del informe, atendiendo las observaciones acordadas. No desarrollé la aplicación.<br><br>
-                <b>Carlos Andrés Coca Lavado:</b> Revisé y complementé el informe con los aportes que coordiné con el equipo. No desarrollé la aplicación.<br><br>
-                <b>Diego Sebastian Zuñiga Murillo:</b> Apoyé la actualización y organización del informe para que sus secciones mantuvieran continuidad. No desarrollé la aplicación.<br><br>
-                <b>Ivan Jeanpierre La Madrid Lozano:</b> Colaboré en la revisión del informe y en la incorporación de ajustes coordinados. No desarrollé la aplicación.<br><br>
+                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la revisión y mejora de la redacción del informe, atendiendo las observaciones acordadas. <br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Revisé y complementé el informe con los aportes que coordiné con el equipo.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Apoyé la actualización y organización del informe para que sus secciones mantuvieran continuidad.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Colaboré en la revisión del informe y en la incorporación de ajustes coordinados. <br><br>
                 <b>TB2:</b><br><br>
                 <b>Rodrigo Alaya Cabrera:</b> Integré la documentación de cierre de la aplicación y distinguí los resultados comprobados de los pendientes de validación.<br><br>
-                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la revisión y consolidación del informe, cuidando que las afirmaciones estuvieran respaldadas por la evidencia disponible. No desarrollé la aplicación.<br><br>
-                <b>Carlos Andrés Coca Lavado:</b> Apoyé la revisión y consolidación del informe para comunicar con claridad el estado del proyecto. No desarrollé la aplicación.<br><br>
-                <b>Diego Sebastian Zuñiga Murillo:</b> Colaboré en la organización y actualización del informe, procurando mantener la coherencia entre sus secciones. No desarrollé la aplicación.<br><br>
-                <b>Ivan Jeanpierre La Madrid Lozano:</b> Contribuí a la revisión final del informe y a la incorporación de ajustes acordados. No desarrollé la aplicación.
+                <b>Jocelyn Damaly Almerco Rojas:</b> Colaboré en la revisión y consolidación del informe, cuidando que las afirmaciones estuvieran respaldadas por la evidencia disponible.<br><br>
+                <b>Carlos Andrés Coca Lavado:</b> Apoyé la revisión y consolidación del informe para comunicar con claridad el estado del proyecto.<br><br>
+                <b>Diego Sebastian Zuñiga Murillo:</b> Colaboré en la organización y actualización del informe, procurando mantener la coherencia entre sus secciones.<br><br>
+                <b>Ivan Jeanpierre La Madrid Lozano:</b> Contribuí a la revisión final del informe y a la incorporación de ajustes acordados.
             </td>
             <td>
                 <b>Conclusión:</b> Concluimos que el informe permitió comunicar los objetivos, el diseño y el estado del proyecto a lectores técnicos y académicos. Rodrigo desarrolló la aplicación y estableció la base documental; los demás integrantes colaboramos en la preparación y revisión del informe. Esta distribución deja explícita la autoría de la implementación y reconoce el aporte documental del equipo.
