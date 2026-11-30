@@ -7180,8 +7180,7 @@ Los diagramas existentes que siguen detallan los recorridos de plantas, tareas, 
 
 
 
-**Video de demostración web — Microsoft Stream:** **[PEGAR ENLACE REAL]**; mostrar registro, creación de planta, tarea y recuperación ante error. **Video de demostración móvil — Microsoft Stream:** **[PEGAR ENLACE REAL]**; mostrar listado, detalle, vinculación y perfil. Los enlaces interactivos se conservan a continuación. El video de entrevistas iniciales no se reutiliza como demostración de prototipo.
-
+**Video de demostración web — Youtube:** **https://youtu.be/tZwGpv_jcZw**
 Esta sección presenta el prototipo de la aplicación web orientada al cuidado de plantas mediante el uso de tecnología IoT, permitiendo al usuario monitorear y gestionar sus dispositivos desde un entorno más amplio y detallado. Las decisiones de interacción se basan en una arquitectura de información estructurada con un menú lateral persistente que facilita el acceso a módulos como plantas, guías, tareas, chatbot y configuración, así como al control IoT básico (el control total se tiene en la aplicación móvil). La navegación sigue un enfoque jerárquico y consistente con los User Flow Diagrams, permitiendo al usuario desplazarse entre vistas como el registro de plantas, visualización de detalles, historial de datos y control de dispositivos IoT. Asimismo, se integran interacciones como formularios, modales de confirmación y paneles de información que optimizan la gestión de acciones. Los flujos principales contemplan la consulta de información, la automatización de cuidados, la exploración de guías y la asistencia mediante el chatbot, garantizando una experiencia fluida, organizada y alineada con las necesidades del usuario en un entorno de escritorio. Todo esto está conectado con la landing page, a través del botón "Call to Action" que se tiene en el landing.
 
 link del prototipo de la aplicación web: [prototipo web](https://www.figma.com/proto/5cSEKvg4XXUzsXTpOPJySb/PlantSync?node-id=185-4&p=f&t=YaSL2qy6CTbiqSX6-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A4&starting-point-node-id=185%3A4&show-proto-sidebar=1)
@@ -8498,30 +8497,6 @@ Esta evaluación conserva los hallazgos técnicos documentados en TB2. La sínte
 **Nota.** Imagen incorporada como evidencia visual del proyecto.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 **Figura N°143**
 *Referencia móvil de vinculación IoT para discutir claridad de estados*
 
@@ -8536,7 +8511,7 @@ Esta evaluación conserva los hallazgos técnicos documentados en TB2. La sínte
 
 El video del producto comunica la propuesta de PlantSync y acompaña los artefactos de implementación. Se conservan los enlaces aportados por el equipo; no se asignan timings ni testimonios que no hayan sido contrastados en el archivo audiovisual.
 
-**Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20PRODUCT%20-%20NATURATECH.mp4?d=w273c141c09274f70a5dda85fb7e3caf9&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kZ4H0j"**.
+**Youtube:** **"https://www.youtube.com/watch?v=5QurqyYYJQ4"**.
 
 
 # Conclusiones
@@ -8563,7 +8538,7 @@ El valor de PlantSync dependerá también de que las funciones se entiendan y re
 
 **Actualización TF1:** el enlace Stream siguiente fue aportado por el equipo. La landing contiene un espacio de video del equipo cuyo iframe inicia con `about:blank`; la publicación de ese video debe comprobarse por separado de la integración del video del producto. No se atribuyen intervenciones ni duración reales sin contrastar la grabación.
 
-**Microsoft Stream:** **"https://upcedupe-my.sharepoint.com/:v:/r/personal/u202219481_upc_edu_pe/Documents/VIDEO%20ABOUT%20THE%20TEAM%20-%20NATURATECH.mp4?d=w52af4ade7a1b4f47bd02ccf2fee76768&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=uu0wpk"**.
+**Youtube:** **"https://youtu.be/AA5vqtvuNW8"**.
 
 
 # Bibliografía
